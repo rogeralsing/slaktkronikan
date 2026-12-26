@@ -182,7 +182,7 @@ const livSverige = {
     intro: 'Johan Emil lär sig att göra tryckplåtar, tar värvning och rymmer från artilleriet. När vi hittar honom i Kristiania hör han redan till Berntines familj.',
     events: [
       ['1876', '6 september · Gamla stan', 'Sjätte barnet i Klockgjutaregränd',
-        'Johan Emil föds i kvarteret Lychaon i Stockholm. Han är det sjätte barnet till murarearbetaren Carl Fredrik Westman och Anna Margaretha Engren. Båda föräldrarna är fyrtioett år. En vecka efter födelsen döps han i Storkyrkoförsamlingen.',
+        'Johan Emil föds i kvarteret Lychaon i Stockholm. Han är det sjätte barnet till murarearbetaren Carl Fredrik Westman och Anna Margaretha Erngren. Båda föräldrarna är fyrtioett år. En vecka efter födelsen döps han i Storkyrkoförsamlingen.',
         'R12', ''],
       ['1882', 'April · Stockholm', 'En sommar på Luntmakaregatan',
         'Femårige Johan Emil flyttar med familjen till Luntmakaregatan 65. I samma rote, på Kungstensgatan 28, bor en pojke som är tjugosju dagar yngre än han själv. Han heter Carl Evald Jansson. I oktober flyttar familjen Westman tillbaka till Hedvig Eleonora.',

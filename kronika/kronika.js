@@ -316,6 +316,7 @@ const panels = {
     <p>I mars 1922 är Karl Evald Westman 18 år och på fri fot. Gammelmormor Astrid Karlsson är 22 och skriven på Döbelnsgatan i Stockholm. Vi har ingen källa som visar att de träffades. I barnavårdsakten står Erik Jansson, som utredaren inte hittar på angiven adress.</p>
     <p>Varför söker vi då efter Karl Evald? DNA-träffar knyter vår familj till den gren som går genom Berntines bror Bernhard. Karl Evald är en möjlig väg till familjen Baardsen. En av Bernhards bröder är en annan.</p>
     <p>Berntine är Karl Evalds mor oavsett vem hans far var. Just den här DNA-matchningen kan därför inte avgöra om det var Westman eller Jansson.</p>
+    <a class="source" href="#dna">Följ DNA-spåren och jämför släktleden ${svg('right')}</a>
     ${caseYears([1903,1920,1921,1922,1924,1939,1943,1951])}`,
   photo: id => {
     const [title,ref,description] = album[id];

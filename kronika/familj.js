@@ -37,13 +37,15 @@ panels.citation = key=>{
 panels.paternity = () => heading('Maj-Britt · 1922','Spåret till Baardsen') +
   `<p>DNA-träffar knyter Maj-Britts familj till Bernhard Baardsens släktgren. Bernhard var bror till Berntine, Karl Evalds mor.</p>
   <p>Träffarna talar för ett nära släktskap med familjen Baardsen. Vi ser Karl Evald Westman som Maj-Britts förmodade far. Flera grenar kan förklara mängden delat DNA och vi har ännu ingen handling som visar att han och Astrid träffades.</p>
+  <a class="source" href="#dna">Följ DNA-spåren och jämför möjliga fäder ${svg('right')}</a>
   ${bioLink('karl')}${bioLink('bernhard')}
   <h3>Namnet i barnavårdsakten</h3><p>Fadersrutan i födelseboken är tom. I barnavårdsakten står Erik Jansson som uppgiven far. Mannen kunde inte hittas. Vi vet inte vem som lämnade namnet.</p>
   ${imageList(['fadern'])}${bioLink('erik')}
   <h3>Källor</h3>${sourceList(['H','D02','SharedCM','R51','MH2'])}`;
 panels.fatherKarl = () => heading('Karl Evald · 1903','Westman eller Jansson?')+
-  `<p>Karl Evalds födelsenotis namnger bara modern Berntine. DNA-spåret går genom henne och avgör inte vem som var hans far.</p>
+  `<p>Karl Evalds födelsenotis namnger bara modern Berntine. De norska DNA-spåren går genom henne. Fyra andra uppgifter i trädet leder till släkten Erngren på Johan Emils sida. Flera led är ännu osäkra.</p>
   <h3>Johan Emil Westman</h3><p>I Kristiania och Solna räknas Karl Evald som son i Johan Emils hushåll. Vid konfirmationen 1917 står J. E. Vestman i föräldrakolumnen.</p>
+  <a class="source" href="#dna">Läs om det svenska DNA-spåret ${svg('right')}</a>
   ${bioLink('johan')}
   <h3>Carl Evald Jansson</h3><p>Vid systrarnas dop i Kristiania uppgav Berntine körkarlen Evald Janson som far. Vi vet ännu inte om han var Carl Evald Jansson från Stockholm, om Johan Emil använde det namnet eller om det rörde sig om en tredje man.</p>
   ${bioLink('aldre')}${bioLink('evald')}
@@ -53,12 +55,12 @@ function mast(view) {
   const currentPage = view==='person'?'biografier':view;
   $('#paths').innerHTML = view==='start' ?
     `<button data-go="aboutBook">${svg('book')}<span>Om krönikan</span></button>` :
-    [['start','Start'],['slakttrad','Släktträd'],['biografier','Biografier']].map(([path,label])=>
+    [['start','Start'],['slakttrad','Släktträd'],['biografier','Biografier'],['dna','DNA-spåren']].map(([path,label])=>
       `<a href="#${path}" ${currentPage===path?'aria-current="page"':''}>${label}</a>`).join('');
 }
 function cover() {
   const plate = (link,art,title,line) => `<a class="plate" href="#${link}">
-    <img alt="" fetchpriority="high" src="${water(art)}">
+    ${art ? `<img alt="" fetchpriority="high" src="${water(art)}">` : dnaVignette()}
     <h2>${title}</h2><p>${line}</p><span class="enter">${svg('right')}</span>
   </a>`;
   return `<div class="cover">
@@ -71,6 +73,7 @@ function cover() {
     <div class="plates">
       ${plate('slakttrad','slakttrad','Släktträd','Följ Maj-Britts anor bakåt i tiden.')}
       ${plate('biografier','dagbok','Biografier','Lär känna en person i taget.')}
+      ${plate('dna',null,'DNA-spåren','Hur hittade vi familjen Baardsen?')}
     </div>
     <div class="colophon">${ornament('colophon')}</div>
   </div>`;
@@ -148,6 +151,7 @@ function biography(id) {
         <div class="kicker">${years}</div><h1>${name}</h1>
         <div class="where">${svg('pin')}${place}</div><p>${intro}</p>
         <div class="bio-actions"><button class="read-life" data-story>Livsberättelsen ${svg('down')}</button>${albumLink(id)}</div>
+        ${['karl','maj','astrid','berntine','bernhard','bernt','regine','knut','peder'].includes(id)?dnaLink():''}
       </div>
       <div class="circle" role="group" aria-label="Familj och relationer för ${name}" data-family="${id}">${familyRing(id)}</div>
     </div>
@@ -215,6 +219,7 @@ function ancestry(branch) {
       </div>
     </div>
     <div class="tree-key"><span>Belagt släktskap</span><span>Hypotes</span></div>
+    ${dnaLink()}
     <div class="trail-notes">
       <button data-go="paternity"><span>Maj-Britts far ${svg('right')}</span>
         DNA-träffarna pekar mot familjen Baardsen. I barnavårdsakten står namnet Erik Jansson.</button>
@@ -266,11 +271,12 @@ function navigate() {
   }
   const [route,key]=hash.split('/');
   const view=route==='person' && Object.hasOwn(lives,key) ? 'person' :
-    ['slakttrad','biografier'].includes(route)?route:'start';
+    ['slakttrad','biografier','dna'].includes(route)?route:'start';
   const saved=history.state?.page===location.hash ? history.state : null;
   mast(view);
   leaf.innerHTML = view==='person'?biography(key):
-    view==='biografier'?directory():view==='slakttrad'?ancestry(key):cover();
+    view==='biografier'?directory():view==='slakttrad'?ancestry(key):view==='dna'?dnaPage():cover();
+  if (view==='dna') setupDna(leaf);
   if (view==='biografier') {
     $('#find').value=searchText;
     filterNames(searchText);

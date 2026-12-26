@@ -13,7 +13,7 @@ const bookGroups = [
 // Kortare notiser om anhöriga som ännu saknar egen livsberättelse.
 const notices = {
   fredrik: ['Carl Fredrik Westman', 'Murarearbetare och far till Johan Emil. Familjen bodde vid Klockgjutaregränd i Gamla stan 1876.', 'R12'],
-  engren: ['Anna Margaretha Engren', 'Gift med Carl Fredrik Westman 1863. När hon födde Johan Emil i Stockholm 1876 var han hennes sjätte barn.', 'R12'],
+  engren: ['Anna Margaretha Erngren', 'Född i Vendel den 28 mars 1835 enligt tre flyttböcker. Gift med Carl Fredrik Westman 1863. När hon födde Johan Emil i Stockholm 1876 var han hennes sjätte barn.', 'R12 R83'],
   jacob: ['Jacob Erson', 'Sågare vid Christinedal i Fröskog. Troligen Anna Sofias far.', 'R120'],
   stina: ['Stina Larsdotter', 'Troligen Anna Sofias mor. Familjen bodde vid Christinedal i Dalsland.', 'R120'],
   kristina: ['Kristina Jakobsson', 'Strykerska, född 1856. Sannolikt syster till Anna Sofia.', 'R113 R119'],

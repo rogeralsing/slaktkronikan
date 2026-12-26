@@ -1,0 +1,156 @@
+/* Den tredje planschen använder samma akvareller som anträdet. */
+@media(min-width:621px) {
+  .plates {grid-template-columns:repeat(3,minmax(0,1fr));width:min(100%,1340px,158svh);gap:clamp(16px,2.4vw,36px)}
+  .plate p {text-wrap:balance}
+  #book .plate h2 {font-size:clamp(32px,min(3.9vw,6svh),64px)}
+}
+.dna-vignette {
+  display:flex;align-items:center;justify-content:center;isolation:isolate;
+  position:relative;width:94%;height:clamp(184px,26svh,308px);
+  container-type:inline-size;
+}
+.plate .dna-coast {
+  position:absolute;z-index:-1;inset:0;width:100%;height:100%;object-fit:cover;opacity:.68;
+  mask-image:radial-gradient(ellipse,#000 22%, transparent 72%);
+}
+.dna-vignette .likeness {--size:min(41cqw,20svh);padding:4px;box-shadow:0 6px 12px #63481f30}
+.dna-vignette .likeness+.likeness {margin-left:-5%;transform:translateY(7%)}
+.dna-vignette .likeness:first-of-type {transform:translateY(-7%)}
+.plate .likeness img {width:100%;height:100%;object-fit:cover;mix-blend-mode:normal}
+.dna-link {margin:16px 0 0}
+.tree .dna-link {margin:0 auto 16px}
+.tree .tree-key {margin-bottom:10px}
+.dna {width:min(1050px,100% - var(--margin)*2);margin:0 auto;color:var(--body);font-size:clamp(1.2rem,1.55vw,1.4rem);line-height:1.48}
+.dna :is(h1,h2,h3) {color:var(--ink)}
+.dna-opening {text-align:center;max-width:760px;margin:clamp(38px,5.3vw,84px) auto 0}
+#book .dna h1 {margin:.12em 0 .18em;font-size:clamp(56px,6.6vw,104px);font-weight:500;letter-spacing:-.043em}
+.dna-opening p {font:italic clamp(22px,2vw,29px)/1.32 var(--serif);text-wrap:balance;color:#534838}
+.dna section {padding:clamp(38px,5vw,74px) 0}
+.dna section+section {position:relative}
+.dna section+section::before {content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(to right,transparent,var(--rule) 40% 60%,transparent)}
+.dna section+section::after {content:"";position:absolute;top:-4px;left:calc(50% - 4px);width:9px;height:9px;rotate:45deg;background:var(--gold);outline:5px solid var(--paper)}
+.dna-copy {max-width:710px;margin:auto}
+#book .dna h2 {font-size:clamp(35px,3.8vw,52px);margin-bottom:20px}
+#book .dna h3 {font-size:clamp(28px,2.8vw,37px);margin-bottom:14px}
+.dna .kicker {margin-bottom:10px}
+.dna p {text-wrap:pretty}
+.dna p+p,.dna p+.cite,.dna details+.cite,.dna details p,.dna .cite+p {margin-top:16px}
+.dna .cite {text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:5px}
+.dna p a {color:var(--russet);text-decoration:underline;text-underline-offset:3px}
+.dna p a:hover {color:var(--ink)}
+.dna .dna-note {padding:4px 0 4px 21px;border-left:2px solid var(--rule);color:#4d493a}
+.dna-note strong {font-weight:500;color:var(--ink)}
+.dna-start {display:grid;grid-template-columns:2fr 3fr;gap:6%;align-items:center}
+.dna-pair {display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative;isolation:isolate}
+.dna-pair::before {content:"";position:absolute;inset:-22% -15%;z-index:-1;opacity:.34;background:url(bilder/alesund.webp) center/cover;mask-image:radial-gradient(ellipse at 50% 40%,black 14%,transparent 68%)}
+.dna-pair>* {display:flex;flex-direction:column;align-items:center;text-align:center;font:600 clamp(28px,2.6vw,38px)/1 var(--display);color:var(--ink)}
+.dna-pair>*:hover {color:var(--russet)}
+.dna-pair .likeness {--size:clamp(115px,13vw,172px);outline:1px solid var(--rule);outline-offset:4px;margin-bottom:18px;padding:5px}
+.dna small,.dna-key,.dna-nobin {display:block;font:500 1rem/1.35 var(--sans);color:var(--sage)}
+.dna-pair small {margin-top:4px}
+.dna-sides {display:grid;grid-template-columns:1fr 1fr;gap:8%;margin:2em auto;max-width:930px}
+.dna-sides h3 a,.dna-roots>* {display:flex;align-items:center;gap:14px}
+.dna-sides summary,.dna details summary {cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0;color:var(--ink);font:500 1.32rem/1.2 var(--serif)}
+.dna summary::-webkit-details-marker {display:none}
+.dna summary::after {content:"+";font:400 27px/1 var(--serif);color:var(--russet)}
+.dna [open]>summary::after {content:"−"}
+.dna summary:hover {color:var(--russet)}
+.dna summary small {margin-top:3px}
+.dna details {border-block:1px solid var(--line);font-size:1.18rem}
+.dna p+details {margin-top:1.25em}
+.dna details+details {border-top:none}
+.dna details[open] {padding-bottom:18px}
+.dna details summary+p {margin-top:0}
+.dna details>small {margin-top:12px;color:#7a5735}
+.dna-choices {display:flex;flex-wrap:wrap;justify-content:center;padding:0;gap:6px;margin:30px auto 0}
+.dna-choices button {padding:11px 20px;min-height:44px;font:500 1.12rem/1.2 var(--serif);border:1px solid var(--rule);border-radius:3px;color:var(--ink)}
+.dna-choices button:hover {background:#eee5d0}
+.dna-choices [aria-pressed=true],.dna-choices [aria-pressed=true]:hover {background:#2b493e;color:#fff9ed;border-color:#2b493e}
+.dna-model {display:grid;grid-template-columns:1.05fr 1fr;gap:6%;align-items:center;margin:32px auto;min-height:485px}
+.dna-descent {font:600 clamp(19px,1.8vw,24px)/1.06 var(--display);color:var(--ink);text-align:center}
+.dna-roots {display:flex;align-items:center;justify-content:center;gap:26px}
+.dna-roots>* {flex-direction:column;gap:6px}
+.dna-roots .likeness {--size:68px}
+.dna-fork {display:grid;grid-template-columns:1fr 1fr;position:relative;padding-top:18px}
+.dna-fork::before {content:"";height:18px;position:absolute;top:0;left:50%;border-left:1px solid var(--gold)}
+.dna-fork ol {position:relative;list-style:none;padding:0;margin:0}
+.dna-fork ol::before {content:"";position:absolute;top:0;right:0;width:50%;border-top:1px solid var(--gold)}
+.dna-fork ol+ol::before {left:0}
+.dna-fork li {position:relative;display:grid;place-items:center;min-height:83px;padding:26px 4px 0}
+.dna-fork li::before {content:"";position:absolute;top:0;left:50%;height:24px;border-left:1px solid var(--gold)}
+.dna-fork li.dna-uncertain::before {border-left:2px dashed var(--russet)}
+.dna-fork li>* {display:flex;gap:8px;align-items:center;justify-content:center;text-wrap:balance;max-width:100%;min-height:55px}
+.dna-fork .likeness {--size:48px}
+.dna-fork .dna-end {min-height:60px}
+.dna-end>span {font:500 1rem/1.1 var(--sans);color:var(--ink);min-height:0!important;padding:7px 10px;background:#e3e7d8;border-radius:4px}
+.dna-key {margin:18px auto 0;font-size:.95rem;color:var(--russet)}
+.dna-range {border-top:1px solid var(--line);margin-top:24px;padding-top:16px;display:flex;gap:14%;font:500 1rem/1.35 var(--sans);color:var(--sage)}
+.dna-range b {display:block;font:600 1.7rem/1.2 var(--display);color:var(--ink)}
+.dna-stat {margin:0 auto 36px;max-width:820px}
+.dna-plot {margin-top:24px}
+.dna-bar {display:grid;grid-template-columns:32% auto 76px;column-gap:2%;align-items:center;min-height:78px;border-bottom:1px solid var(--faint);font-weight:500;color:var(--ink)}
+.dna-bar>div:first-child {grid-row:1/3;line-height:1.15}
+.dna-bar>small {grid-column:2/4;font-size:.96rem;align-self:start}
+.dna-bar b {text-align:right;font:600 1.18rem/1 var(--sans);font-variant-numeric:tabular-nums}
+.dna-track {height:13px;background:#e8dfcb;border-radius:2px}
+.dna-track i {display:block;height:100%;background:#456854;border-radius:inherit}
+.dna-nobin {grid-column:2/4;grid-row:1/3}
+.dna-interpret {color:#62462e;font-style:italic;margin-top:18px}
+#book .dna-finish h3 {margin-top:32px}
+.dna .endnote {margin-top:28px;padding:0}
+@media(max-width:1080px) {
+  .dna-vignette {height:clamp(145px,22vw,218px)}
+}
+@media(max-width:800px) {
+  .dna-start,.dna-model {display:flex;flex-direction:column;gap:28px;max-width:710px;margin-inline:auto}
+  .dna-pair {width:min(100%,400px)}
+  .dna-model {min-height:0}
+  .dna-descent {width:min(100%,460px)}
+  .dna-sides {gap:6%}
+  .dna-sides .likeness {--size:56px}
+  .dna-choices button {padding-inline:13px}
+}
+@media(max-width:760px) {
+  .dna-vignette {height:21vw}
+}
+@media(max-width:620px) {
+  .mast:has(#paths a) #paths {font-size:clamp(15px,4.2vw,18px);gap:3.3vw}
+  .dna-vignette {height:clamp(116px,16.3svh,165px)}
+  .dna-vignette .likeness {--size:clamp(84px,12.5svh,128px)}
+  .dna-sides {grid-template-columns:1fr;gap:32px}
+  .dna-start {padding-top:32px!important}
+  .dna-pair::before {inset:-16% -4%}
+  .dna-choices {display:grid;grid-template-columns:repeat(2,1fr)}
+  .dna-stat .dna-choices {grid-template-columns:repeat(3,1fr);gap:4px}
+  .dna-stat .dna-choices button {padding:8px 0;font-size:clamp(.93rem,3.8vw,1.06rem)}
+  .dna-bar {grid-template-columns:35% auto 60px;font-size:1.08rem}
+  .dna-bar b {font-size:1rem}
+  .dna-bar>small {font-size:.87rem}
+  .dna-fork li>* {gap:5px}
+  .dna-fork .likeness {--size:42px}
+  .dna-range {gap:10%}
+  .dna-end>span {font-size:.94rem}
+}
+@media(max-width:365px) {
+  .mast:has(#paths a) .wordmark img {width:25px}
+  .mast:has(#paths a) #paths {gap:2.7vw}
+}
+.dna-counts {display:grid;gap:8px;margin:26px 0;padding:20px 0;border-block:1px solid var(--rule);font:500 1rem/1.25 var(--sans);color:var(--ink)}
+.dna-counts figcaption {font:600 1.65rem/1.2 var(--display);margin-bottom:6px}
+.dna-counts>div {display:grid;gap:8px;align-items:center;grid-template-columns: minmax(0,1.15fr) minmax(0,1fr) 1.25em}
+.dna-counts>div>i {display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:5%}
+.dna-counts i i {display:block;width:min(15px,100%);aspect-ratio:1;border:1px solid #536856;background:#536856;border-radius:50%}
+.dna-counts div:nth-of-type(n+4) i i {background:#9e613d;border-color:#9e613d}
+.dna-counts div:last-child i i {background:none;border-style:dashed}
+.dna-counts b {text-align:right}
+.dna .dna-inline {color:var(--russet);font:inherit;text-decoration:underline;text-underline-offset:3px}
+.dna .dna-copy>p+h3,.dna .dna-copy>details+h3 {margin-top:30px}
+.dna details+p {margin-top:18px}
+.dna-private table {border-collapse:collapse;width:100%;margin-bottom:18px;font:400 clamp(.95rem,2vw,1.12rem)/1.35 var(--sans);font-variant-numeric:tabular-nums}
+.dna-private :is(th,td) {text-align:right;padding:10px 0 10px 8px;border-block-end:1px solid var(--line)}
+.dna-private :is(th,td):first-child {text-align:left;padding-left:0;width:49%}
+@media(max-width:390px) {
+  /* På små skärmar fungerar eken redan som länk till startsidan. */
+  #paths a[href="#start"] {display:none}
+  .mast:has(#paths a) #paths {gap:4vw;white-space:nowrap}
+}

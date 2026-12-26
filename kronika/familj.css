@@ -1,0 +1,416 @@
+/* Omslaget och familjens uppslag delar papper, stil och färger med årskrönikan. */
+html:not(.reading) {scroll-snap-type:none;scroll-padding-top:0}
+#book[hidden],#book [hidden],#chronicle[hidden] {display:none}
+#book {
+  --margin:clamp(22px,5vw,110px);
+  --gold:#997336;
+  --rule:#bc9f69;
+  --faint:#e0d2b5;
+  --sage:#516352;
+  --mast:clamp(74px,9vh,94px);
+  min-height:100svh;
+}
+#leaf:focus,.life-story:focus {outline:none}
+.mast {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  height:var(--mast);
+  margin:0 var(--margin);
+  border-bottom:1px solid var(--line);
+  position:relative;
+  z-index:1;
+}
+.wordmark {display:flex;align-items:center;gap:12px;font:600 31px/1 var(--display);letter-spacing:-.04em}
+.wordmark img {width:clamp(38px,3.8vw,56px);height:auto;mix-blend-mode:multiply}
+#paths {display:flex;align-items:center;gap:clamp(25px,3.5vw,72px);height:100%;font:500 19px/1 var(--serif)}
+#paths button,#paths a,.quiet,.where,.cite {display:inline-flex;align-items:center;gap:9px}
+#paths button,#paths a {position:relative;height:100%}
+#paths [aria-current] {color:var(--russet)}
+#paths [aria-current]::after {content:"";position:absolute;inset:auto 0 -1px;height:2px;background:currentColor}
+#paths svg,.quiet svg,.cite svg,.where svg {width:1.04em;height:1.04em}
+#book h1,#book h2,#book h3 {font-family:var(--display);line-height:1.03;font-weight:600;letter-spacing:-.029em;text-wrap:balance;margin:0}
+#book h1 {font-size:clamp(54px,5.4vw,86px)}
+.kicker {font:600 14px/1.35 var(--sans);text-transform:uppercase;letter-spacing:.16em;color:var(--russet)}
+.ruled {display:flex;align-items:center;justify-content:center;gap:15px;letter-spacing:.24em}
+.ruled::before,.ruled::after {content:"";width:64px;height:1px;background:linear-gradient(to right,transparent,var(--rule))}
+.ruled::after {scale:-1 1}
+.ruled i {display:block;width:5px;height:5px;background:var(--gold);rotate:45deg}
+.cover {
+  min-height:calc(100svh - var(--mast));
+  position:relative;
+  overflow:hidden;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:clamp(29px,5.3svh,85px) var(--margin) clamp(20px,4svh,70px);
+}
+.cover-title,.plates,.colophon {position:relative}
+#book .cover h1 {
+  font-size:clamp(72px,min(7.7vw,12svh),132px);
+  letter-spacing:-.042em;
+  font-weight:500;
+  margin:10px 0 14px;
+}
+.panorama {position:absolute;inset:auto 0 0;height:min(46vh,34vw);pointer-events:none;opacity:.68;mix-blend-mode:multiply}
+.panorama img,.horizon {position:absolute;bottom:0;object-fit:cover;width:56%;height:100%;mask-image:linear-gradient(transparent,#000 73%),linear-gradient(to right,#000 8%,transparent 90%);mask-composite:intersect}
+.panorama img:first-child {left:0;object-position:72% 60%}
+.panorama img:last-child {right:0;transform:scaleX(-1);object-position:45% 60%}
+.cover-title>svg,.chapter>svg,.colophon>svg {margin:auto;width:220px;height:auto;color:var(--bronze)}
+.plates {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  width:min(100%,1050px,125svh);
+  gap:clamp(24px,3vw,55px);
+  margin:clamp(24px,4.4svh,64px) 0;
+}
+.plate {
+  --edge:#b99a61;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:clamp(23px,3.2svh,44px) 16px clamp(21px,3.25svh,40px);
+  border:1px solid var(--edge);
+  outline:1px solid #cdb68c;
+  outline-offset:-7px;
+  background:radial-gradient(ellipse at 48% 34%,#fffdf5,#fdf8eb 85%);
+  box-shadow:0 12px 35px -12px #50351b33,0 3px 4px #4c37120a;
+  transition:transform .28s,box-shadow .3s;
+}
+.plate:focus-visible {outline:3px solid var(--russet);outline-offset:3px}
+.plate::before,.plate::after {
+  content:"";
+  position:absolute;
+  inset:10px;
+  background:radial-gradient(ellipse at 0 0,transparent 58%,var(--edge) 60% 62%,transparent 64%) 0 0 / 19px 19px no-repeat,
+             radial-gradient(ellipse at 100% 0,transparent 58%,var(--edge) 60% 62%,transparent 64%) 100% 0 / 19px 19px no-repeat;
+  pointer-events:none;
+}
+.plate::after {transform:rotate(180deg)}
+.plate img {width:85%;height:clamp(184px,26svh,308px);object-fit:contain;mix-blend-mode:multiply;transition:scale .42s}
+#book .plate h2 {font-size:clamp(42px,min(4.3vw,6.25svh),68px);font-weight:500;margin:clamp(8px,2svh,26px) 0 7px}
+.plate p {font:italic clamp(18px,1.5vw,24px)/1.3 var(--serif);color:#594f3e}
+.enter {display:flex;gap:11px;align-items:center;color:var(--russet);margin-top:clamp(10px,2svh,24px)}
+.enter::before,.enter::after {content:"";height:1px;width:26px;background:#d3bea1}
+.enter svg {width:30px;height:30px;stroke-width:1.2}
+.plate:hover {transform:translateY(-4px);color:var(--ink);box-shadow:0 17px 35px -8px #50351b40}
+.plate:hover img {scale:1.025}
+.plate:hover .enter {color:var(--ink)}
+.colophon>svg {width:150px;opacity:.86}
+@keyframes unfold {from {opacity:0;transform:translateY(8px)} to {opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference) {
+  .cover-title,.plate,.introduction,.circle,.canvas,.library {animation:unfold .42s ease-out backwards}
+  .plate:first-child,.circle {animation-delay:.06s}
+  .plate:last-child {animation-delay:.13s}
+}
+
+/* Personregister och miniatyrporträtt */
+.likeness {
+  --size:72px;
+  display:grid;
+  place-items:center;
+  flex:none;
+  width:var(--size);
+  height:var(--size);
+  padding:3px;
+  background:#fffbf0;
+  border-radius:50%;
+  border:1px solid var(--bronze);
+  box-shadow:0 3px 7px #674b1b18;
+  transition:box-shadow .22s,transform .22s;
+}
+.likeness img,.likeness span {width:100%;height:100%;border-radius:inherit;min-height:0;min-width:0;object-fit:cover;object-position:center 32%;filter:none}
+.likeness span {display:grid;place-items:center;background:radial-gradient(ellipse at 44% 34%,#f7f2e3,#d5ddc9);box-shadow:inset 0 0 0 1px #8f916052;font:500 calc(var(--size)*.4)/1 var(--display);color:#3f5b49;letter-spacing:-.06em}
+:is(a,button):hover .likeness {box-shadow:0 0 0 3px #a6834759;transform:translateY(-2px)}
+.tentative .likeness {border:1.5px dashed var(--russet);color:var(--russet)}
+.tentative .likeness span {background:radial-gradient(ellipse at 44% 34%,#fff9ea,#ebd6bc);color:#884529}
+.tentative .caption small {color:var(--russet)}
+.library,.profile {margin:0 auto;width:min(1240px,100% - 2*var(--margin))}
+.library {padding:clamp(38px,6svh,84px) 0}
+.spread,.endnote,.bio-actions {display:flex;align-items:center;flex-wrap:wrap;gap:18px 26px}
+.spread,.endnote {justify-content:space-between}
+.spread {align-items:end}
+.spread p {margin-top:10px;font:italic 22px/1.35 var(--serif);color:#675d4b;text-wrap:pretty}
+.find {display:flex;gap:10px;align-items:center;padding:11px 6px;border-bottom:1px solid var(--rule);width:min(310px,100%);color:var(--sage)}
+.find input {font:400 20px/1.3 var(--serif);background:none;border:none;outline:none;color:var(--ink);min-width:0;width:100%}
+.find:focus-within {box-shadow:0 1px var(--russet)}
+.find input::placeholder {color:#625e52}
+#matches:not(:empty) {margin-top:26px;color:var(--russet)}
+#book .group h2 {display:flex;align-items:center;gap:18px;margin:48px 0 4px;font:600 15px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--russet)}
+.group h2::after {content:"";height:1px;background:var(--line);flex:1}
+.shelf {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(22px,3vw,52px)}
+.entry {display:flex;align-items:center;gap:clamp(12px,1.3vw,22px);padding:22px 4px;border-bottom:1px solid var(--faint);font:600 clamp(23px,1.9vw,30px)/1.07 var(--display);letter-spacing:-.025em}
+.entry small,.lineage-name small {display:block;margin-top:6px;font:500 16px/1.15 var(--sans);letter-spacing:.025em;color:#746344}
+.entry>svg {width:20px;margin-left:auto;color:var(--gold)}
+.entry>span:not(.likeness) {overflow-wrap:anywhere}
+.endnote {margin-top:52px;padding:24px 0}
+.quiet,.cite {font:500 18px/1.3 var(--serif);min-height:36px;color:#794224}
+.quiet:hover,.cite:hover {color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+
+/* Den närmaste kretsen */
+.profile {
+  display:grid;
+  grid-template-columns: minmax(0, .92fr) minmax(0, 1fr);
+  align-items:center;
+  gap:4%;
+  padding:clamp(23px,3.8vh,64px) 0;
+}
+.introduction {padding-left:4%}
+.introduction>.quiet {margin-bottom:clamp(24px,5svh,64px)}
+.introduction .kicker {letter-spacing:.13em;font-size:17px}
+#book .introduction h1 {margin:9px 0 16px;font-size:clamp(52px,5vw,82px);overflow-wrap:anywhere}
+.where {font:500 17px/1.35 var(--sans);color:var(--sage);margin-bottom:22px}
+.introduction p {max-width:28em;font-size:clamp(21px,1.67vw,26px);line-height:1.42;text-wrap:pretty}
+.bio-actions {margin-top:32px;gap:14px 24px}
+.read-life {gap:16px;padding:13px 20px;background:#284937;color:#fff9ed;font:500 19px/1.3 var(--serif);border-radius:3px}
+.read-life:hover {background:#3e614b;color:white}
+.read-life svg {width:18px}
+.circle {container-type:inline-size}
+.orbit {position:relative;width:100%;aspect-ratio:1}
+.orbit::before,.orbit::after {
+  content:"";
+  position:absolute;
+  inset:14%;
+  border-radius:50%;
+  border:1px solid var(--rule);
+}
+.orbit::after {inset:calc(14% + 6px);border:1px dashed #c3ad80;pointer-events:none}
+.orbit>* {position:absolute;transform:translate(-50%,-50%);z-index:1}
+.seal {left:50%;top:50%}
+.seal .likeness {
+  --size:32cqw;
+  padding:1.1cqw;
+  box-shadow:0 0 0 4px #f8f3e7,0 0 0 5px var(--rule),0 8px 20px #4e391a2b;
+}
+.seal:is(button) {cursor:zoom-in}
+.relative {display:flex;flex-direction:column;align-items:center;font:600 clamp(17px,4cqw,25px)/1.08 var(--display);text-align:center}
+.relative .likeness {--size:15cqw}
+.caption {position:absolute;top:calc(100% + 4px);width:29cqw;display:block;padding:2px 0;font-weight:600;background:radial-gradient(ellipse closest-side,#fcf8ee 86%,transparent 103%);text-shadow:0 0 3px #fffbee,0 0 6px #fffbee}
+.caption small {display:block;margin:auto;font:500 clamp(13px,3cqw,17px)/1.14 var(--sans);color:var(--sage);margin-top:2px;text-wrap:balance}
+.turns {display:flex;align-items:center;justify-content:center;gap:15px;margin-top:22px;font:500 16px/1 var(--sans);color:#745729}
+.turns button {width:40px;height:40px;border-radius:50%;background:#fffcf3;border:1px solid var(--line)}
+.turns button:hover {border-color:var(--russet)}
+
+/* En levnadsbana i taget */
+.life-story {width:min(1060px,100% - 2*var(--margin));margin:28px auto 0;padding:24px 0 40px}
+.chapter {text-align:center;margin-bottom:clamp(38px,6svh,80px)}
+#book .chapter h2 {font-size:clamp(43px,4vw,70px);margin-top:16px}
+.moment {display:grid;grid-template-columns:15% 1fr 22%;column-gap:4%;position:relative;padding-bottom:65px;align-items:start}
+.moment::before {content:"";position:absolute;left:15%;height:100%;width:1px;background:var(--line);top:13px}
+.moment::after {content:"";position:absolute;left:15%;top:11px;width:9px;height:9px;transform:translateX(-4px) rotate(45deg);background:var(--gold);box-shadow:0 0 0 4px var(--paper),0 0 0 5px var(--line)}
+.moment:has(+.endnote)::before {display:none}
+.when {padding-right:clamp(18px,2.4vw,40px);font:500 clamp(26px,3vw,44px)/1 var(--display);text-align:right;color:var(--russet);font-variant-numeric:lining-nums;overflow-wrap:anywhere}
+.memory .kicker {margin:6px 0 9px}
+#book .memory h3 {font-size:clamp(30px,2.65vw,44px);margin-bottom:14px}
+.memory p {font-size:clamp(21px,1.65vw,25px);line-height:1.48;text-wrap:pretty}
+.cite {font-size:17px;margin-top:9px}
+.evidence {display:block;background:#fffcf3;border:1px solid #d5c7a8;padding:9px 9px 12px;box-shadow:0 6px 10px #60441d20;transform:rotate(1.7deg);transition:transform .25s;cursor:zoom-in;width:100%;margin-top:18px}
+.moment:nth-child(odd) .evidence {transform:rotate(-1.6deg)}
+.evidence img {width:100%;max-height:210px;object-fit:contain;display:block}
+.evidence span {display:block;margin-top:10px;font:italic 17px/1.17 var(--serif);text-wrap:balance}
+.moment .evidence:hover {transform:rotate(0) scale(1.03)}
+.life-story .endnote {border-top:1px solid var(--line);margin-top:0}
+.source .likeness {--size:55px;margin-right:8px}
+
+.find input {margin:0;padding:0}
+@media(min-width:761px) {
+  .plates {margin:clamp(20px,3.55svh,54px) 0}
+  .panorama img:first-child {left:-11%}
+  .panorama img:last-child {right:-11%}
+  .panorama {opacity:.76;height:min(50vh,37vw)}
+}
+@media(max-width:1080px) {
+  .shelf {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .introduction {padding-left:0}
+  .introduction>.quiet {margin-bottom:20px}
+  .bio-actions {margin-top:20px}
+  .caption {width:31cqw}
+  .plate {padding-inline:13px}
+  .plate img {height:clamp(145px,22vw,218px)}
+}
+@media(max-width:900px) {
+  .spread {display:block}
+  .find {margin-top:20px}
+  .profile {grid-template-columns:1fr;gap:12px;width:min(610px,100% - 2*var(--margin))}
+  .circle {width:min(100%,520px);margin:0 auto}
+  .introduction p {max-width:none}
+  .where {margin-bottom:16px}
+}
+@media(max-width:760px) {
+  #book {--mast:66px;--margin:5vw}
+  .mast .wordmark {font-size:26px;gap:8px}
+  .wordmark img {width:36px}
+  #paths {gap:19px;font-size:17px}
+  #book .cover h1 {font-size:clamp(50px,11vw,72px);margin:6px 0 8px}
+  .cover {justify-content:center;padding-block:25px 20px}
+  .cover-title>svg,.chapter>svg {width:152px}
+  .cover .kicker {letter-spacing:.18em;font-size:12px}
+  .plates {gap:16px;margin-block:22px;width:100%}
+  .plate {padding:23px 10px 19px}
+  .plate img {width:78%;height:21vw}
+  #book .plate h2 {font-size:38px;margin-block:6px 4px}
+  .plate p {font-size:17px;max-width:90%;text-wrap:balance}
+  .panorama {height:46vh}
+  .panorama img {width:80%;opacity:.58}
+  .enter {margin-top:6px}
+  .enter svg {width:24px;height:24px}
+  .colophon>svg {width:114px}
+  .spread p {font-size:20px}
+  .group .entry {font-size:22px}
+  .entry .likeness {--size:60px}
+  .entry>svg {width:17px}
+  .moment {grid-template-columns:15% 1fr;column-gap:5%;padding-bottom:44px}
+  .moment .when {font-size:25px}
+  .evidence {grid-column:2;max-width:280px}
+  .memory .kicker {margin-top:4px;font-size:13px}
+  .life-story {margin:14px auto 0}
+  .life-story .endnote {gap:8px}
+}
+@media(max-width:620px) {
+  .mast:has(#paths a) .wordmark {font-size:0;gap:0}
+  #paths {gap:5vw}
+  .plates {grid-template-columns:1fr;max-width:390px;margin:18px auto 20px}
+  .plate {padding:15px 8px 13px}
+  .plate img {height:clamp(116px,16.3svh,165px)}
+  .cover {padding-block:24px;min-height:calc(100svh - var(--mast))}
+  .shelf {grid-template-columns:minmax(0,1fr)}
+  .group .entry {gap:17px;font-size:24px;padding:15px 3px}
+  .entry small {font-size:15px}
+  #book .group h2 {font-size:13px;letter-spacing:.11em;margin-top:32px;gap:12px}
+  .library {padding-block:24px}
+  .find {width:100%;margin-top:15px}
+  .spread p {margin-top:6px}
+  .profile {padding-block:10px 24px;gap:12px}
+  .introduction>.quiet {margin-bottom:13px;font-size:17px}
+  .introduction .kicker {font-size:14px}
+  #book .introduction h1 {font-size:clamp(37px,10.5vw,53px);margin:4px 0 8px}
+  .introduction p {font-size:19px;line-height:1.35}
+  .bio-actions {gap:14px;margin-top:16px}
+  .bio-actions .quiet {font-size:16px;gap:6px}
+  .read-life {font-size:17px;padding:11px 12px;gap:7px}
+  .where {margin-bottom:11px;font-size:15px}
+  .circle {margin-block:4px 16px}
+  .seal .likeness {--size:28cqw}
+  .relative .likeness {--size:15cqw;padding:2px}
+  .caption {top:calc(100% + 2px);width:29cqw;font-size:clamp(15px,4.7cqw,20px)}
+  .caption small {font-size:clamp(12px,3.6cqw,16px);line-height:1.04}
+  .turns {margin-top:34px}
+  .moment {display:block;padding:0 0 44px 24px}
+  .moment::before,.moment::after {left:2px}
+  .when {text-align:left;padding:0 0 3px}
+  .moment .when {font-size:30px}
+  .memory .kicker {margin:6px 0 7px;font-size:12px;letter-spacing:.11em}
+  .memory p {font-size:20px}
+  .chapter {margin-bottom:26px}
+  #book .chapter h2 {margin-top:10px;font-size:38px}
+  .evidence {margin:14px auto 0;max-width:255px}
+  .endnote .quiet {font-size:16px}
+}
+@media(max-width:384px) {
+  .mast .wordmark {font-size:23px;gap:6px}
+  .wordmark img {width:30px}
+  #paths {font-size:16px}
+  .bio-actions {gap:10px}
+  .bio-actions .quiet svg {display:none}
+  .read-life {padding:9px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .plate,.plate img,.likeness,.evidence {transition:none}
+  .plate:hover,.plate:hover img,.moment .evidence:hover {scale:none;transform:none}
+}
+
+/* Plats för långa relationsnamn i små kretsar. */
+.orbit[data-count="6"] .caption {width:27cqw}
+@container (max-width:455px) {
+  .seal .likeness {--size:27cqw}
+  .orbit[data-count="6"] .caption {width:28cqw}
+  .relative:nth-child(2) .caption {width:35cqw}
+}
+
+
+/* Anträdet har en rad per generation. Namnen styr radens höjd. */
+.tree {padding:clamp(16px,2.4svh,42px) 0 42px;text-align:center;overflow:hidden}
+#book .tree h1 {font-size:clamp(44px,min(5vw,6.6svh),76px)}
+.tree-heading a {display:inline-flex;align-items:center;gap:7px;min-height:36px;font:500 17px/1.2 var(--serif);color:var(--russet)}
+.tree-heading svg {width:17px}
+.tree-heading a:hover {color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.grove {position:relative;margin:clamp(14px,1.9svh,24px) auto 0}
+.horizon {position:absolute;width:55%;height:min(78%,31vw);left:0;object-position:55% center;opacity:.5;pointer-events:none;mix-blend-mode:multiply;mask-image:linear-gradient(transparent,#000 55%,#000 85%,transparent),linear-gradient(to right,#000 28%,transparent 92%);mask-composite:intersect}
+.opposite {left:auto;right:0;transform:scaleX(-1)}
+.canvas {
+  width:min(98%,1310px);
+  display:grid;
+  grid-template-columns:repeat(20,minmax(0,1fr));
+  row-gap:clamp(32px,4.1svh,62px);
+  align-items:start;
+  margin:auto;
+  position:relative;
+  container-type:inline-size;
+}
+.branches {position:absolute;inset:0;height:100%;width:100%;fill:none;stroke:#857144;pointer-events:none}
+.branches path {stroke-width:1.55px;vector-effect:non-scaling-stroke}
+.branches .unproven {stroke:var(--russet);stroke-dasharray:5 5}
+.ancestor {display:flex;flex-direction:column;align-items:center;position:relative;min-width:0;justify-self:center;gap:9px}
+.ancestor .likeness {--size:clamp(64px,min(8cqw,8.35svh),104px);padding:3px;box-shadow:0 0 0 2px #fff9ea,0 0 0 3px #c2ab77,0 5px 16px #674b1b2b}
+.ancestor.parent .likeness {--size:clamp(76px,min(10cqw,9.6svh),116px)}
+.ancestor.root .likeness {--size:clamp(88px,min(12cqw,11svh),133px);box-shadow:0 0 0 3px #fcf8f0,0 0 0 5px var(--bronze),0 8px 18px #60461b40}
+.ancestor.tentative .likeness {border:1.5px dashed var(--russet);box-shadow:0 3px 7px #674b1b18}
+.ancestor .letters span {background-image:var(--texture),radial-gradient(ellipse at 42% 34%,#f9eed2,#c7c9a9);color:#44543b}
+.ancestor.tentative .letters span {background-image:var(--texture),radial-gradient(ellipse at 44% 34%,#fff5dc,#e3c59c);color:#884529}
+.ancestor:hover .likeness {box-shadow:0 0 0 4px #b58b576e}
+.lineage-name {width:19.6cqw;font:600 clamp(18px,1.71cqw,24px)/1.02 var(--display);letter-spacing:-.02em;color:inherit;text-wrap:balance;text-shadow:0 1px 3px white,0 0 7px white}
+.lineage-name small {font-size:14px;margin-top:3px;line-height:1.1}
+.lineage-name em {font:600 12px/1.15 var(--sans);color:var(--russet);letter-spacing:.085em;text-transform:uppercase;display:block;margin-bottom:3px}
+.ancestor.parent .lineage-name {width:36cqw;font-size:clamp(22px,2cqw,29px)}
+.ancestor.parent .lineage-name em {font-size:14px}
+.ancestor.root .lineage-name {width:max-content;margin-top:2px;font-size:clamp(25px,2.4cqw,36px)}
+.familiar {display:none}
+.tree-key {display:flex;align-items:center;justify-content:center;gap:26px;font:500 15px/1.3 var(--sans);color:var(--sage);margin:24px 0}
+.tree-key span {display:inline-flex;align-items:center;gap:8px}
+.tree-key span::before {content:"";width:32px;border-top:2px solid #857144}
+.tree-key span+span::before {border-top:2px dashed var(--russet)}
+.trail-notes {margin:auto;display:grid;grid-template-columns:1fr 1fr;width:min(92%,950px);border-top:1px solid var(--line);gap:clamp(20px,5vw,60px);padding:25px 0}
+.trail-notes button {flex-direction:column;justify-content:start;gap:7px;font:italic 19px/1.35 var(--serif);text-wrap:balance;color:var(--body)}
+.trail-notes button span {display:inline-flex;align-items:center;gap:8px;color:var(--russet);font:600 25px/1.1 var(--display)}
+.trail-notes button:hover span {color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.trail-notes svg {width:19px}
+@media(max-width:980px) {
+  .ancestor:not(.root,.parent) .formal {display:none}
+  .ancestor:not(.root,.parent) .familiar {display:block}
+  .lineage-name {font-size:clamp(16px,2.6cqw,20px)}
+  .lineage-name small {font-size:13px}
+  .ancestor:not(.root,.parent) .likeness {--size:clamp(43px,12cqw,74px)}
+  .ancestor .likeness {padding:2px}
+  .horizon {height:45%;width:72%;opacity:.39}
+  .horizon:not(.opposite) {left:-12%}
+  .opposite {right:-12%}
+}
+@media(max-width:620px) {
+  .lineage-name {font-size:clamp(14px,3.8cqw,18px);overflow-wrap:anywhere;letter-spacing:-.035em}
+  .lineage-name small {font-size:clamp(11px,3cqw,14px);letter-spacing:0}
+  .lineage-name em {font-size:clamp(10px,2.7cqw,12px);letter-spacing:0;margin-bottom:4px}
+  .ancestor.parent .lineage-name {width:39cqw;font-size:clamp(19px,5.25cqw,23px)}
+  .ancestor.parent .lineage-name em {font-size:12px;letter-spacing:.045em}
+  .ancestor.parent .likeness {--size:clamp(65px,18vw,82px)}
+  .ancestor.root .likeness {--size:clamp(82px,22vw,98px)}
+  .ancestor.parent small,.ancestor.root small {font-size:14px}
+  .canvas {row-gap:31px}
+  .tree-heading a {font-size:16px}
+  .tree-key {font-size:14px;gap:16px}
+  .trail-notes {grid-template-columns:1fr;padding-block:20px}
+  .trail-notes button {font-size:18px}
+}
+
+.compare-portraits {display:flex;justify-content:center;gap:26px;margin:0 auto 15px;font:500 19px/1.2 var(--serif)}
+.compare-portraits button {padding:8px 0;border-bottom:2px solid transparent}
+.compare-portraits [aria-pressed=true] {border-color:var(--russet);color:var(--russet)}
+@media(min-width:960px) {
+  .tree-heading {position:relative}
+  .tree-heading a {position:absolute;right:var(--margin);top:50%;transform:translateY(-50%)}
+  .tree {padding-top:2svh}
+  .tree .canvas {row-gap:clamp(28px,3.8svh,64px)}
+}

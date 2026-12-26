@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6eb">
+  <title>Mormors släkt · Släktkrönikan</title>
+  <link rel="icon" href="kronika/bilder/ek.webp">
+  <link rel="stylesheet" href="kronika/stil.css">
+  <link rel="stylesheet" href="kronika/familj.css">
+  <script defer src="kronika/handelser.js"></script>
+  <script defer src="kronika/kallor.js"></script>
+  <script defer src="kronika/album.js"></script>
+  <script defer src="kronika/kronika.js"></script>
+  <script defer src="kronika/liv-sverige.js"></script>
+  <script defer src="kronika/liv-norge.js"></script>
+  <script defer src="kronika/liv-jansson.js"></script>
+  <script defer src="kronika/slakt.js"></script>
+  <script defer src="kronika/familj.js"></script>
+</head>
+<body>
+  <div id="book">
+    <div class="mast">
+      <a class="wordmark" href="#start"><img src="kronika/bilder/ek.webp" width="46" height="46" alt="">Släktkrönikan</a>
+      <div id="paths" role="navigation" aria-label="Huvudmeny"></div>
+    </div>
+    <div role="main" id="leaf" tabindex="-1">
+      <noscript>Slå på JavaScript för att läsa släktkrönikan.</noscript>
+    </div>
+  </div>
+  <div id="chronicle" hidden>
+  <a class="skip" href="#tidslinje">Till berättelsen</a>
+  <header>
+    <a class="brand" href="#start"><img src="kronika/bilder/ek.webp" width="60" height="60" alt="">Släktkrönikan</a>
+    <nav aria-label="Huvudmeny">
+      <button data-reading="toggle"><i data-icon="timeline"></i><span>Följ de fem</span></button>
+      <button data-go="mysteries" title="Två tomma rutor"><i data-icon="clues"></i><span>Gåtorna</span></button>
+      <button data-go="people"><i data-icon="people"></i><span>Personer</span></button>
+      <button data-go="sources"><i data-icon="book"></i><span>Källor</span></button>
+    </nav>
+    <div class="tools">
+      <button id="yearMenu" data-go="years" aria-haspopup="dialog"><i data-icon="calendar"></i><span>Gå till år</span><b>1890</b><i data-icon="chev"></i></button>
+      <button data-go="search" aria-label="Sök i krönikan" title="Sök i krönikan"><i data-icon="search"></i></button>
+    </div>
+  </header>
+  <aside aria-label="Årtal">
+    <button class="step" data-step="-1" aria-label="Föregående år"><i data-icon="up"></i></button>
+    <div class="scale"></div>
+    <button class="step" data-step="1" aria-label="Nästa år"><i data-icon="chev"></i></button>
+  </aside>
+  <main id="tidslinje" aria-label="Släktkrönikan år för år">
+    <noscript>Slå på JavaScript för att läsa tidslinjen.</noscript>
+  </main>
+  </div>
+  <dialog aria-labelledby="dialogTitle">
+    <div class="close-bar">
+      <button id="back" aria-label="Tillbaka"><i data-icon="left"></i></button>
+      <button id="close" aria-label="Stäng"><i data-icon="close"></i></button>
+    </div>
+    <div id="contents"></div>
+  </dialog>
+</body>
+</html>

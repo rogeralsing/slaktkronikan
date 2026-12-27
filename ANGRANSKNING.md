@@ -1,8 +1,10 @@
 # Granskning av Doris antavla
 
-Utgångspunkt är [Johansson på MyHeritage](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500002). Doris, Maj-Britt och John Bertil är givna. Karl Evald Westmans gren är undantagen. Uppgifter från GEDCOM-exporten 2018 används som sökingångar. Kyrkbokslänkarna går till lästa originalbilder hos Riksarkivet.
+Utgångspunkt är [Johansson på MyHeritage](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500002). Doris, Maj-Britt och John Bertil är givna. Karl Evald Westmans gren är undantagen. Uppgifter från GEDCOM-exporten 2018 används som sökingångar. Kyrkbokslänkarna går till originalbilder hos Riksarkivet. För de äldsta leden anger jag när uppgifterna kommer från register eller andra släktforskares sammanställningar.
 
-**Läget i granskningen.** Uppgifterna från 2018 omfattar 174 personer. Personavsnitten innehåller även möjliga föräldrar och namnar. [Astrids antavla](index.html#slakttrad/astrid) visar de släktled som har stöd i källorna.
+**Läget i granskningen.** Rapporten har 294 personavsnitt. Jag har gått igenom de 174 posterna i 2018 års export inom den avgränsade antavlan och jämfört dem med tillgängliga grenar i MyHeritage. Avsnitten omfattar även namnvarianter, möjliga föräldrar, personer som behöver skiljas åt och två platshållare för okända mödrar. För flera äldre släktled saknas ännu belägg. MyHeritage visar vissa namn som privata.
+
+MyHeritage anger Hindrik Hindriksson som far till Hindrich Brandt. Födelsenotisen för Hindrich saknar fadersnamn. De äldre leden på den sidan är därför villkorade. [Hindrichs antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500287)
 
 ## Maj-Britts mor
 
@@ -642,9 +644,25 @@ I Askersunds stad föddes Anders Peter 3 juli 1818 och döptes den 5:e. Han stå
 
 **Belagd som Gustava Charlottas mor.** Eva Lotta föddes 6 maj 1822, döptes den 9:e och var dotter till korpralen Hindric Brandt och Maja Lisa Carlsdotter i Slätmon. I vigselnotis 21 år 1847 är Eva Lotta 25 år. Hennes far, förre korpralen H. Brandt, gav sitt samtycke. I Ilarstorp står hennes födelsedatum och inflyttning från Slätmon 1847. Hon dog 16 februari 1851 enligt husförhöret. [Godegård C/4 s. 389](https://sok.riksarkivet.se/bildvisning/C0015741_00199) · [E I/1 nr 21](https://sok.riksarkivet.se/bildvisning/C0015746_00023) · [A I/10 s. 238](https://sok.riksarkivet.se/bildvisning/C0015727_00259) · [A I/11 s. 176](https://sok.riksarkivet.se/bildvisning/C0015728_00192)
 
-### Peter Andersson
+### Peter Andersson Eklund
 
-Drängen Peter Andersson är utpekad som far till Anders Peter år 1818. Formuleringen anger en uppgift om faderskap. Identiteten och eventuellt erkännande återstår att belägga. [Askersunds stad C/4 s. 21](https://sok.riksarkivet.se/bildvisning/C0000102_00019)
+MyHeritage anger födelsedatum 7 september 1790. [Peters antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500268) Drängen Peter Andersson är utpekad som far till Anders Peter år 1818. Formuleringen anger en uppgift om faderskap. Identiteten och eventuellt erkännande återstår att belägga. [Askersunds stad C/4 s. 21](https://sok.riksarkivet.se/bildvisning/C0000102_00019)
+
+### Anders Andersson, uppgiven far till Peter Eklund
+
+MyHeritage anger född 1760. Peters patronymikon stöder förnamnet Anders. Sambandet kräver en födelsenotis eller ett husförhör. [Peters antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500268)
+
+### Maria Persdotter, uppgiven mor till Peter Eklund
+
+MyHeritage anger född 1765. Jag saknar en källa som namnger henne som Peters mor. [Peters antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500268)
+
+### Anders Nilsson, uppgiven far till Anders Andersson
+
+MyHeritage anger Anders Nilsson som far till Anders född 1760. Patronymikonet stöder förnamnet. Jag saknar belägg för släktskapet. [Peters antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500268)
+
+### Maria Nilsdotter, uppgiven mor till Anders Andersson
+
+MyHeritage anger Maria Nilsdotter. Jag saknar födelseort och belägg för moderskapet. [Peters antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500268)
 
 ### Anna Greta Persdotter
 
@@ -664,17 +682,147 @@ Modern i födelsenotisen 1818 är 31 år. Det stämmer med exportens Anna Greta 
 
 **Två andra barn förklarar exportens motstridiga datum.** Anna som döptes 3 mars föddes 2 mars och hade en far som hette Anders. Anna som föddes 16 maj döptes 19 maj och var dotter till Johan Pehrsson och Sara Olofsdotter. Ingen av dessa notiser anger föräldraparet i exporten. Tillägget Dorotea saknar fortfarande belägg. [Godegård C/3 a s. 170–171](https://sok.riksarkivet.se/bildvisning/C0015739_00096)
 
+### Soldat Anders Engman i Dammetorp
+
+**Far till tvillingarna Johan och Hans.** Den 13 juni 1708 döptes två barn till soldaten Anders Engman och hans hustru i Dammetorp. Den ene fick namnet Johan, den andre Hans. Det stämmer med MyHeritages uppgift om fadern. Datumet gäller dopet. Moderns namn är öppet. [Godegård C/1 b bild 79](https://sok.riksarkivet.se/bildvisning/C0015737_00079)
+
 ### Jan Johan Andersson i Näset
 
-**Möjlig morfar till Hindrich.** I födelseboken den 21 april 1751 står Johan Andersson i Näset som far till Anna. Det är samma föräldrapar och gård som vid Lisas födelse 1765. Exporten har ett eget avsnitt för Jan Johan Andersson, född 1708. Om Anna i Näset är Hindrichs mor kan det röra sig om samma man som Lisas far, registrerad med två olika födelseår. [Godegård C/3 a bild 96](https://sok.riksarkivet.se/bildvisning/C0015739_00096) · [s. 229](https://sok.riksarkivet.se/bildvisning/C0015739_00126)
+**Möjlig morfar till Hindrich.** MyHeritages datum 13 juni 1708 stämmer med dopet för Johan i Dammetorp. Sambandet med Johan i Näset 1751 återstår. [Godegård C/1 b bild 79](https://sok.riksarkivet.se/bildvisning/C0015737_00079) I födelseboken den 21 april 1751 står Johan Andersson i Näset som far till Anna. Det är samma föräldrapar och gård som vid Lisas födelse 1765. Exporten har en egen personpost för Jan Johan Andersson, född 1708. Om Anna i Näset är Hindrichs mor kan det röra sig om samma man som Lisas far, registrerad med två olika födelseår. [Godegård C/3 a bild 96](https://sok.riksarkivet.se/bildvisning/C0015739_00096) · [s. 229](https://sok.riksarkivet.se/bildvisning/C0015739_00126)
 
 ### Anna Pehrsdotter i Näset, möjlig mormor till Hindrich
 
 **Möjlig dubbelregistrering.** Anna Pehrsdotter står som mor till Anna 1751 och Lisa 1765. Båda notiserna anger Näset och Johan Andersson. Exporten har två kvinnor med födelseåren 1721 och 1720. Dödsåret 1766 stämmer med den rättade dödsnotisen för Lisas mor. Kopplingen till Hindrich beror på om dottern Anna kan följas till bruket. [Godegård C/3 a bild 96](https://sok.riksarkivet.se/bildvisning/C0015739_00096) · [s. 229](https://sok.riksarkivet.se/bildvisning/C0015739_00126) · [C/3 b bild 60](https://sok.riksarkivet.se/bildvisning/C0015740_00060)
 
+**Möjlig dopnotis.** Den 26 december 1720 döptes en Anna med far Per i Näset. Åldern vid Annas död 1766 och gårdsnamnet stämmer. Det är ett möjligt belägg för båda personposterna i exporten. [Godegård C/1 b s. 592](https://sok.riksarkivet.se/bildvisning/C0015737_00108)
+
+### Per Persson i Näset
+
+**Möjlig far till Anna.** Dopnotisen 1720 anger Per i Näset. Patronymikonet Persson behöver styrkas. [Godegård C/1 b s. 592](https://sok.riksarkivet.se/bildvisning/C0015737_00108)
+
+### Helena Persdotter i Stappegården
+
+**Moderskapet är öppet.** Exporten anger Helena från Stappegården. Dopnotisen för Anna i Näset 1720 namnger bara fadern. Vigseln mellan Johan Andersson i Näset och Helena Pehrsdotter 1766 gäller hans omgifte efter Annas död. [Godegård C/1 b s. 592](https://sok.riksarkivet.se/bildvisning/C0015737_00108) · [C/3 a bild 73](https://sok.riksarkivet.se/bildvisning/C0015739_00073)
+
+### Hindrik Hindriksson i Skogabruk
+
+**Möjlig far till Hindrich Brandt enligt dagens MyHeritage.** Den 19 juni 1757 står Hindrik från Skogabruk i Svennevads dopbok. Föräldrarna var hammarsmedsmästaren Hindrik Hindriksson och hustrun Lisa Andersdotter. Det stöder identiteten i trädet. MyHeritage anger ett äktenskap med Anna Dorotea Jansdotter utan vigseldatum. Profilen hänvisar till Hindrichs födelsenotis som stöd för sonen. Den anger endast modern och dopvittnena. Jag saknar ett belägg som förbinder Hindrik med Anna vid Godegårds bruk 1780. [Svennevad C/5 s. 47](https://sok.riksarkivet.se/bildvisning/C0000241_00035) · [Godegård C/3 b s. 297](https://sok.riksarkivet.se/bildvisning/C0015740_00007) · [Hindriks antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500292)
+
+### Hendric Hindriksson Frantz
+
+**Far till Hindrik i Skogabruk.** Dopboken 1757 anger faderns namn och yrke. I Godegård dog änklingen och smeden Hendric Hendriksson Frantz från Nedra bruket den 2 januari 1801. Han begravdes den 4:e. Dödsdagen stämmer med MyHeritage. Åldern 80 år pekar mot 1720–1721. Ett födelsedatum den 19 mars 1724 skulle ge 76 år. I Hällestad föddes Hindrich den 19 mars 1724 och döptes den 22:e. Föräldrarna var hammarsmedsmästaren Hindrich Frantsson och Catharina Ohrling. Födelsen stämmer med trädet. Identiteten behöver följas mellan bruken. [Hällestad C/4 bild 98 nr 27](https://sok.riksarkivet.se/bildvisning/C0016161_00098) [Svennevad C/5 s. 47](https://sok.riksarkivet.se/bildvisning/C0000241_00035) · [Godegård C/4 s. 608](https://sok.riksarkivet.se/bildvisning/C0015741_00312)
+
+### Lisa Andersdotter Körning
+
+**Mor till Hindrik i Skogabruk.** Dopboken anger Lisa Andersdotter. Den 1 augusti 1725 står Elisabet, dotter till Anders och hustrun Elisabet vid Haddebo bruk. Namnformen Lisa kan vara en förkortning av Elisabet. Sambandet och namnet Körning behöver egna belägg. [Svennevad C/4 bild 52](https://sok.riksarkivet.se/bildvisning/C0000240_00052) [Svennevad C/5 s. 47](https://sok.riksarkivet.se/bildvisning/C0000241_00035)
+
+### Henrik Fransson Frantz
+
+**Rättelse av dödsåret i MyHeritage.** Den 11 september 1692 döptes Henrick, född den 3:e, son till Frans hammarsmed vid Folkströmmen. Den 15 september 1715 vigdes mäster Hindrich Frantsson vid Folkströms bruk och Catharina Orling. Samma par fick sonen Hindrich 1724. MyHeritage anger att Henrik dog 1715. Det är hans far Frans som återfinns i dödboken det året. Henriks dödsdag är öppen. [Hällestad C/2 bild 91](https://sok.riksarkivet.se/bildvisning/C0016159_00091) · [C/3 s. 236](https://sok.riksarkivet.se/bildvisning/C0016160_00136) · [C/4 bild 98 nr 27](https://sok.riksarkivet.se/bildvisning/C0016161_00098) · [C/3 bild 205 nr 30](https://sok.riksarkivet.se/bildvisning/C0016160_00205)
+
+### Katarina Persdotter Ohrling
+
+**Två systrar.** Länsman Peter Orlings dotter Catharina föddes den 8 mars 1699 och döptes den 12:e. Den 23 april 1700 föddes hans dotter Stina, döpt den 29:e. Vigseln 1715 och sonens födelse 1724 anger Catharina. I dödboken den 17 juni 1772 står hustrun Stina Orling i Torp, 72 år och 2 månader. Åldern passar systern född 1700. MyHeritage verkar ha kombinerat Catharinas födelse med Stinas död. [Hällestad C/2 bild 120](https://sok.riksarkivet.se/bildvisning/C0016159_00120) · [bild 126](https://sok.riksarkivet.se/bildvisning/C0016159_00126) · [C/3 bild 136](https://sok.riksarkivet.se/bildvisning/C0016160_00136) · [C/4 bild 98](https://sok.riksarkivet.se/bildvisning/C0016161_00098) · [E I/1 bild 343](https://sok.riksarkivet.se/bildvisning/C0016170_00343)
+
+### Peter Mårtensson Ohrling
+
+**Far till Catharina.** Dödboken anger länsmannen Peter Mårtensson Ohrling, född 1675 i Orlunda by, i Vadstena skola 1687 och länsman från 1697. Han gifte sig 13 juni 1698 med änkan Brita Nilsdotter. Paret fick två söner och fyra döttrar. Han dog den 1 december 1728 och begravdes den 15:e. MyHeritage har begravningsdagen som dödsdag. [Hällestad C/3 bild 221](https://sok.riksarkivet.se/bildvisning/C0016160_00221) · [C/2 bild 120](https://sok.riksarkivet.se/bildvisning/C0016159_00120)
+
+### Brita Nilsdotter
+
+**Starkt stöd för moderskapet.** Dödboken för Peter namnger Brita Nilsdotter som hustru och anger vigseln nio månader före Catharinas födelse. Länsman Ohrlings änka Brita Nilsdotter Stark dog den 27 augusti 1737, 65 år. Åldern stöder födelse omkring 1672. Födelseorten Odensvi återstår. [Hällestad C/3 bild 232 nr 62](https://sok.riksarkivet.se/bildvisning/C0016160_00232) [Hällestad C/3 bild 221](https://sok.riksarkivet.se/bildvisning/C0016160_00221) · [C/2 bild 120](https://sok.riksarkivet.se/bildvisning/C0016159_00120)
+
+### Frans Magnusson, registrerad som Frans Peter
+
+**Namn och dödsdag.** I Svennevad står Frans Magnusson från Gryt och Catharina Johansdotter vid en anteckning om brudfolk 1682. I Folkströmmen nämns Frans hammarsmed som far till Henrick 1692. Dödboken anger hammarsmeden mäster Frantz Magnusson, död 27 juli 1715 och begravd den 31:e, 56 år. Åldern stöder födelse omkring 1659. Jag finner inget tilltalsnamn Peter i dessa original. Ett annat träd anger en bror Peter Magnusson. [Svennevad C/2 bild 16](https://sok.riksarkivet.se/bildvisning/C0000238_00016) · [Hällestad C/2 bild 91](https://sok.riksarkivet.se/bildvisning/C0016159_00091) · [C/3 bild 205 nr 30](https://sok.riksarkivet.se/bildvisning/C0016160_00205) · [Uppgift om Peter](https://gw.geneanet.org/nedregryt?lang=en&n=magnusson&p=peter)
+
+### Katarina Johansdotter Schult
+
+**Hustru till Frans.** Svennevad nämner Catharina Johansdotter tillsammans med Frans Magnusson 1682. Hällestads dödbok anger hustrun Catharina Johansdotter i Folkströmmen den 20 oktober 1717, 54 år. Det stöder födelse omkring 1663. Äktenskapet och släkten Schult har stöd i Genealogiska Föreningens personregister. Jag saknar direkt belägg för att hon var Henriks mor. [Svennevad C/2 bild 16](https://sok.riksarkivet.se/bildvisning/C0000238_00016) · [Hällestad C/3 bild 207 nr 55](https://sok.riksarkivet.se/bildvisning/C0016160_00207) · [Personregister, s. 300](https://www.xn--slktforskning-cfb.se/util/prod/gflibris/hitta/sohsgt?exact=t&person=Catharina+Johansdotter+g+m+Frans+Magnusson+i+Folkstr%C3%B6mmen&search=t)
+
+### Magnus Fransson
+
+**Uppgiven far till Frans Magnusson.** Frans patronymikon stöder förnamnet Magnus. Släktutredningen hos Irene Jonsson anger Magnus Fransson, född i december 1635, död 21 maj 1699 i Gryt i Svennevad. MyHeritage anger Godegårds bruk som födelseort. Jag saknar primärbelägg för sambandet. [Hällestad C/3 bild 205](https://sok.riksarkivet.se/bildvisning/C0016160_00205) · [Irene Jonssons träd](https://gw.geneanet.org/nedregryt?lang=en&n=fransson&p=magnus)
+
+### Okänd Fransson
+
+**Uppgiven mor till Frans.** MyHeritage använder en platshållare. Uppgifterna om modern i jämförelseträden varierar och saknar här stöd i en originalnotis. [Hindriks antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500292) · [Magnus Fransson hos Robert Henry](https://gw.geneanet.org/bobnvic?lang=sv&n=fransson&p=magnus)
+
+### Frans Fransson
+
+**Möjlig far till Magnus.** Patronymikonet Fransson stöder förnamnet Frans. Jag saknar en källa som anger faderns eget patronymikon och knyter honom till Magnus i Godegårds bruk. [Hindriks antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500292)
+
+### NN, uppgiven mor till Magnus
+
+MyHeritage saknar namn på modern. Hennes identitet är öppen. [Hindriks antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500292)
+
+### Johan Henriksson Schult
+
+**Namn och yrke har stöd.** Genealogiska Föreningens register till Bertil Kjelldorffs artikel anger hammarsmedsmästaren Johan Hindrichsson Scholle, född omkring 1643, död 1681 i Hallingeberg. Uppgifterna passar profilen. Ett jämförelseträd anger Johan som far till Katarina. Faderskapet behöver stöd i en primärkälla. [Personregister, s. 291–292 och 299](https://www.xn--slktforskning-cfb.se/util/prod/gflibris/hitta/sohsgt?exact=t&person=Scholle+%28Sch%C3%A5ll+Sk%C3%A5l%29+Johan+Hindrichsson+hammarsmedsm%C3%A4stare+f+ca+1643+d+1681+Hallingeberg&search=t) · [Katarina hos Irene Jonsson](https://gw.geneanet.org/nedregryt?lang=sv&n=magnusson+f+schult+johansdotter&p=katarina)
+
+### Brita Kolmodin
+
+**Möjlig mor till Katarina.** Registret anger Brita Colmodina, gift Scholle, död 1673 i Hallingeberg. Ett annat släktträd anger födelse 1645 och vigsel 1666, tre år efter Katarinas uppgivna födelse. Moderskapet behöver beläggas. [Personregister, s. 299](https://www.xn--slktforskning-cfb.se/util/prod/gflibris/hitta/sohsgt?exact=t&person=Colmodina+Brita+d+1673+Hallingeberg+g+Scholle&search=t) · [Brita hos Irene Jonsson](https://gw.geneanet.org/nedregryt?lang=sv&n=kolmodin&p=brita)
+
+### Henrik Hansson Schult
+
+**Motstridiga patronymikon.** Smedskivan 8 återges med namnet Henrik Hansson Schult som far till Johan. Genealogiska Föreningens register anger Hindrich Hindrichsson för smeden som dog 1694 vid Virå bruk. Uppgiften om fadern Hans behöver därför särskilt stöd. [Smedskivan 8 återgiven](https://andre-fam.info/view_link.php?id=fam%3AOL952) · [Personregister, s. 291–292 och 307–308](https://www.xn--slktforskning-cfb.se/util/prod/gflibris/hitta/sohsgt?exact=t&person=Hindrich+%28Hindrichsson%29+d+1694+m%C3%A4stersmed+Vir%C3%A5+bruk+Bj%C3%B6rkvik&search=t)
+
+### Margareta Herfvesdotter
+
+**Möjlig mor till Johan.** Återgivningen av Smedskivan 8 anger Margareta som Johans mor. MyHeritages födelseår omkring 1620 saknar belägg där. [Familjeuppgifter](https://andre-fam.info/view_link.php?id=fam%3AOL952)
+
+### Hans Hindrich Schult
+
+**Uppgiven far till Henrik.** Det motstridiga patronymikonet för smeden vid Virå gör förnamnet Hans osäkert. Jag saknar en källa som namnger fadern. [Personregister](https://www.xn--slktforskning-cfb.se/util/prod/gflibris/hitta/sohsgt?exact=t&person=Hindrich+%28Hindrichsson%29+d+1694+m%C3%A4stersmed+Vir%C3%A5+bruk+Bj%C3%B6rkvik&search=t) · [Helena Wijk](https://helenawijk.com/2022/07/28/schult-en-tysk-smedsslakt/)
+
+### Gertrud Götriksdotter
+
+**Uppgiven mor till Henrik.** Helena Wijk anger Maria Götriksdotter i sin genomgång av släkten. Båda förnamnen behöver prövas mot originalkällor. [Helena Wijk](https://helenawijk.com/2022/07/28/schult-en-tysk-smedsslakt/)
+
+### Mårten Persson i Piltorp
+
+**Möjlig far till Peter Ohrling.** Peters dödsnotis anger patronymikonet Mårtensson och födelse i Orlunda by 1675. Det stöder förnamnet Mårten. MyHeritage anger Mårten Persson, 1645–1704, som slottslänsman. Jag saknar direkt belägg för faderns identitet. [Hällestad C/3 bild 221](https://sok.riksarkivet.se/bildvisning/C0016160_00221) · [Hindriks antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500292)
+
+### Ramborg Eriksdotter
+
+**Uppgiven mor till Peter.** MyHeritage anger både dop den 14 juni 1645 och födelse i augusti samma år. Datumen går inte ihop. Peters dödsnotis saknar moderns namn. [Hällestad C/3 bild 221](https://sok.riksarkivet.se/bildvisning/C0016160_00221) · [Hindriks antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500292)
+
+### Per Månsson i Orlunda
+
+**Uppgiven far till Mårten.** MyHeritage anger häradslänsman i Aska härad, född 1615, död 1670. Faderskapet till Mårten har stöd för förnamnet Per genom patronymikonet. Jag saknar oberoende belägg för hela namnet och datumen. [Hindriks antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500292)
+
+### Karin Månsdotter Pijlträä
+
+**Möjlig dotter till Måns och Elisabet.** Ett jämförelseträd anger samma föräldrar och datum som MyHeritage, 1626–6 juli 1683. Jag saknar ett eget belägg för hennes föräldrar och för att hon var mor till Mårten. [Genvägar](https://genvagar.nu/show.asp?PersonId=151305) · [Karins antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14504575)
+
+### Måns Mårtensson Pilträd
+
+**Belagd som Elisabets make.** Claes Westlings register till domstolsprotokollen anger Måns som kornett i Piltorp 1638 och löjtnant 1647. Den 28 maj 1639 tvistade han om hustruns arv i Tistorp. Bo Lindwall anger dödsåret 1663. Födelseåret 1594 behöver beläggas. [Westling, s. 32](https://liu.diva-portal.org/smash/get/diva2%3A20705/ATTACHMENT07.pdf#page=32) · [Bo Lindwall, nr 1642](https://www.rotter.se/2013-03-18-08-38-44/167-rotterarkivet/forskningsresultat/1145-bo-lindwall-min-mammas-anor)
+
+### Mårten Mårtensson
+
+**Uppgiven far till Måns.** Sonens patronymikon stöder förnamnet Mårten. Jag saknar belägg för faderns patronymikon och årtalen 1568–1595. [Westlings register, s. 32](https://liu.diva-portal.org/smash/get/diva2%3A20705/ATTACHMENT07.pdf#page=32) · [Karins antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14504575)
+
+### Elisabet Larsdotter i Piltorp
+
+**Stöd för både far och make.** Enligt Westlings register till Vadstenas stadsprotokoll var Elisabet gift med Måns Mårtensson den 6 augusti 1638. Den 3 mars 1646 bjöd hon ut sin andel i arvet efter fadern Lars Uddsson. Lindwall anger födelse omkring 1600 och död 1687. MyHeritages exakta födelseår 1599 är öppet. [Westling, s. 26](https://liu.diva-portal.org/smash/get/diva2%3A20705/ATTACHMENT05.pdf#page=26) · [Bo Lindwall, nr 1643](https://www.rotter.se/2013-03-18-08-38-44/167-rotterarkivet/forskningsresultat/1145-bo-lindwall-min-mammas-anor)
+
+### Lars Uddsson i Vadstena
+
+**Far till Elisabet enligt arvshandlingen.** Westlings register anger sambandet uttryckligen. Lindwall anger borgmästaren Lars Uddsson, född omkring 1550, död 30 augusti 1618. [Westling, s. 26](https://liu.diva-portal.org/smash/get/diva2%3A20705/ATTACHMENT05.pdf#page=26) · [Bo Lindwall, nr 3286](https://www.rotter.se/2013-03-18-08-38-44/167-rotterarkivet/forskningsresultat/1145-bo-lindwall-min-mammas-anor)
+
+### Hansdotter, uppgiven mor till Elisabet
+
+MyHeritage visar bara patronymikonet. Bo Lindwall anger Ingegärd Hansdotter, född omkring 1575. Jag saknar direkt belägg för moderskapet. [Bo Lindwall, nr 3287](https://www.rotter.se/2013-03-18-08-38-44/167-rotterarkivet/forskningsresultat/1145-bo-lindwall-min-mammas-anor)
+
+### Anders Körning
+
+**Uppgiven far till Lisa.** Lisas patronymikon stöder förnamnet Anders. Uppgifterna om namnet Körning och födelsen omkring 1700 vid Haddebo bruk är öppna. [Svennevad C/5 s. 47](https://sok.riksarkivet.se/bildvisning/C0000241_00035) · [Hindriks antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500292)
+
 ### Jean Schiloth
 
-**Faderskapet är öppet.** Jean eller Jan Schildt, född 1729, är en konkret kandidat. Han bodde på bruket med hustrun Sara och barnen Anna Maja och Jan Abraham. Anna var piga i deras hushåll före Hindrichs födelse. Födelsenotisen anger Johan Jansson Schildt som dopvittne och saknar namngiven far. I längden 1782–1783 står Hendrich kvar hos Schildts efter att Anna försvunnit från uppslaget. Hushållet visar en nära anknytning. Faderskap kräver ytterligare belägg, exempelvis ett erkännande eller en dom. [Godegård A I/2 s. 70](https://sok.riksarkivet.se/bildvisning/C0015719_00043) · [s. 138](https://sok.riksarkivet.se/bildvisning/C0015719_00077) · [s. 273](https://sok.riksarkivet.se/bildvisning/C0015719_00146) · [C/3 b s. 297](https://sok.riksarkivet.se/bildvisning/C0015740_00007)
+**Faderskapet är öppet.** Denne man står som far i exporten från 2018. I dagens MyHeritage står Hindrik Hindriksson. Jean eller Jan Schildt, född 1729, är en konkret kandidat. Han bodde på bruket med hustrun Sara och barnen Anna Maja och Jan Abraham. Anna var piga i deras hushåll före Hindrichs födelse. Födelsenotisen anger Johan Jansson Schildt som dopvittne och saknar namngiven far. I längden 1782–1783 står Hendrich kvar hos Schildts efter att Anna försvunnit från uppslaget. Hushållet visar en nära anknytning. Faderskap kräver ytterligare belägg, exempelvis ett erkännande eller en dom. [Godegård A I/2 s. 70](https://sok.riksarkivet.se/bildvisning/C0015719_00043) · [s. 138](https://sok.riksarkivet.se/bildvisning/C0015719_00077) · [s. 273](https://sok.riksarkivet.se/bildvisning/C0015719_00146) · [C/3 b s. 297](https://sok.riksarkivet.se/bildvisning/C0015740_00007)
 
 ### Maja Lisa Carlsdotter
 
@@ -706,11 +854,27 @@ Den 25 februari 1794 vigdes änkan Lisa Pehrsdotter på Slätmon med korpralen M
 
 ### Pehr Hansson i Kämpelandet
 
-**Far till Lisa född 1756.** Namnet och bostaden framgår av dotterns födelsenotis. Exporten anger födelse den 6 mars 1715 i Tybble. Den uppgiften är ännu öppen. [Godegård C/3 a s. 193](https://sok.riksarkivet.se/bildvisning/C0015739_00108)
+**Far till Lisa född 1756.** Namnet och bostaden framgår av dotterns födelsenotis. Den 6 mars 1715 döptes Pehr, son till Hans Svensson i Tybble. Namn och ort stöder exporten. Dagen avser dopet. Sambandet med Pehr i Kämpelandet behöver följas i husförhören. [Godegård C/1 b bild 95](https://sok.riksarkivet.se/bildvisning/C0015737_00095) [Godegård C/3 a s. 193](https://sok.riksarkivet.se/bildvisning/C0015739_00108)
+
+### Hans Svensson i Tybble
+
+**Far till Pehr i dopboken.** Han står som Hans Svensson i Tybble 1715. I oktober 1737 står Hans Svensson i Tybble, 65 år, direkt efter soldaten Anders Engman. MyHeritage anger 18 oktober för Hans. Det överstrukna datumet står på raden ovanför och Hans har endast en upprepningsmarkering. Jag läser namnet som Hans Svensson. [Godegård C/1 b bild 95](https://sok.riksarkivet.se/bildvisning/C0015737_00095) · [C/2 bild 115](https://sok.riksarkivet.se/bildvisning/C0015738_00115)
+
+### Elisabeth Ericsdotter i Tybble
+
+**Möjlig mor till Pehr.** Jag läser en begravningsnotis för hustrun Elisabet Eriksdotter i Tybble, 55 år. Raden står efter den 16 juni 1727 och före 23 juli. MyHeritage anger 16 juli. Den 16:e är angiven för föregående person i juni. Dopnotisen för Pehr 1715 saknar moderns namn. [Godegård C/1 b bild 141](https://sok.riksarkivet.se/bildvisning/C0015737_00141) · [bild 95](https://sok.riksarkivet.se/bildvisning/C0015737_00095)
 
 ### Maria Hemmingsdotter i Kämpelandet
 
-**Mor till Lisa född 1756.** Födelsenotisen anger Maria Hemmingsdotter. Exporten anger födelse i Tostebacka 1725. Den uppgiften återstår att belägga. [Godegård C/3 a s. 193](https://sok.riksarkivet.se/bildvisning/C0015739_00108)
+**Mor till Lisa född 1756.** Födelsenotisen anger Maria Hemmingsdotter. Exporten anger födelse i Tostebacka 1725. Jag fann ingen Maria Hemmingsdotter i det årets dopnotiser. Den 19 september står en son till familjen i Tostebacka med patronymikonet Hemmingsson. Det ger en ledtråd till gården. [Godegård C/2 bild 10](https://sok.riksarkivet.se/bildvisning/C0015738_00010) · [bild 11](https://sok.riksarkivet.se/bildvisning/C0015738_00011) [Godegård C/3 a s. 193](https://sok.riksarkivet.se/bildvisning/C0015739_00108)
+
+### Hemming Jönsson
+
+**Uppgiven far till Maria.** Hennes patronymikon stöder förnamnet Hemming. Notisen om en Hemmingsson i Tostebacka 1725 ger stöd för förnamnet på gården. Namnet Jönsson och sambandet med Maria återstår. [Godegård C/2 bild 11](https://sok.riksarkivet.se/bildvisning/C0015738_00011) · [Maja Lisas antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500294)
+
+### Maria Andersdotter, uppgiven mor till Maria Hemmingsdotter
+
+MyHeritage anger Maria Andersdotter. Lisas födelsenotis namnger modern Maria Hemmingsdotter. Jag saknar belägg för mormoderns identitet. [Godegård C/3 a bild 108](https://sok.riksarkivet.se/bildvisning/C0015739_00108) · [Maja Lisas antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500294)
 
 ### Petter Persson
 
@@ -726,15 +890,33 @@ I Stappegården står vigselåret 1794. Den 5 oktober det året vigdes drängen 
 
 **Belagd som far till Peter född 1766.** Vigselboken anger Peter Carlsson och Lisken Johansdotter den 23 september 1766. Två månader senare står de som föräldrar till Peter. Husförhöret 1778–1779 anger Peter 1739 med hustrun Lisken 1737. Där står de yngre barnen Maja, Jean och Anna. Födelseåret 1739 stämmer med exporten. [Godegård C/3 a bild 73 nr 5](https://sok.riksarkivet.se/bildvisning/C0015739_00073) · [C/3 a s. 235](https://sok.riksarkivet.se/bildvisning/C0015739_00129) · [A I/2 s. 59](https://sok.riksarkivet.se/bildvisning/C0015719_00037)
 
+### Carl Fahlberg, uppgiven far till Peter Carlsson
+
+**Möjlig far.** Den 15 augusti 1739 finns en Petter med far Carl Fahlberg i Godegårds dopbok. Namn och år stämmer med MyHeritage. År 1766 står Peter Carlsson vid vigseln och sonens födelse. Jag saknar en källa som följer barnet fram till vigseln. Jag fann ingen tydlig dödsnotis för Carl Fahlberg under 1742. [Godegård C/2 bild 36](https://sok.riksarkivet.se/bildvisning/C0015738_00036) · [C/2 bild 119](https://sok.riksarkivet.se/bildvisning/C0015738_00119) · [C/3 a bild 73](https://sok.riksarkivet.se/bildvisning/C0015739_00073) · [Peters antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500724)
+
+### Joensdotter, uppgiven mor till Peter Carlsson
+
+MyHeritage visar bara patronymikonet. Dopnotisen för Petter 1739 namnger fadern och vittnena. Moderns identitet är öppen. [Godegård C/2 bild 36](https://sok.riksarkivet.se/bildvisning/C0015738_00036) · [Peters antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500724)
+
 ### Lisken Johansdotter
 
 **Belagd som mor till Peter född 1766.** Vigseln och sonens födelse anger hennes patronymikon. Längden 1778–1779 anger Lisken, född 1737 i Godegård. Där finns även en äldre Anna född 1690. Den uppgiften räcker inte för att identifiera Liskens föräldrar. Exportens Johan saknar efternamn och datum. [Godegård C/3 a bild 73](https://sok.riksarkivet.se/bildvisning/C0015739_00073) · [C/3 a s. 235](https://sok.riksarkivet.se/bildvisning/C0015739_00129) · [A I/2 s. 59](https://sok.riksarkivet.se/bildvisning/C0015719_00037)
+
+### Johan Persson, uppgiven far till Lisken
+
+**Förnamnet har stöd.** Lisken Johansdotters patronymikon stöder Johan. Jag fann ingen säker dopnotis för Lisken med far Johan i Godegård 1737. De två Elisabeth som jag hittade, 13 mars och 28 augusti, har andra fäder. Liskens födelseår kommer från husförhöret. **MyHeritages år 1736 ger en bättre träff.** Den 18 juli 1736 står en Elisabeth med far Johan Persson i Godegårds dopbok. Namnet och patronymikonet passar Lisken. Jag saknar en följd av husförhör som knyter henne till bruden 1766. Faderns uppgivna födelseår 1690 är öppet. [Godegård C/2 bild 29](https://sok.riksarkivet.se/bildvisning/C0015738_00029) · [Peters antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500724) [Godegård C/2 bild 30](https://sok.riksarkivet.se/bildvisning/C0015738_00030) · [bild 31](https://sok.riksarkivet.se/bildvisning/C0015738_00031) · [bild 32](https://sok.riksarkivet.se/bildvisning/C0015738_00032) · [A I/2 s. 59](https://sok.riksarkivet.se/bildvisning/C0015719_00037)
+
+### Karlsdotter, uppgiven mor till Lisken
+
+MyHeritage visar bara patronymikonet. Dopnotisen för Elisabeth 1736 anger fadern och vittnena. Moderns identitet är öppen. [Godegård C/2 bild 29](https://sok.riksarkivet.se/bildvisning/C0015738_00029) · [Peters antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500724)
 
 ### Lisa Jansdotter
 
 Modern till Petter född 1802 står som Lisa Jansdotter i Stappegården, född 5 januari 1765. Födelseboken anger Lisa, född den dagen och döpt den 6:e, dotter till Johan Andersson och Anna Pehrsdotter i Näset. Uppgifterna stämmer med exportens föräldrar. Den äldre längden i Äspe anger 1768 även för Lisa. [Godegård C/3 a s. 229](https://sok.riksarkivet.se/bildvisning/C0015739_00126) · [A I/4 s. 63](https://sok.riksarkivet.se/bildvisning/C0015721_00073) · [A I/5 s. 123](https://sok.riksarkivet.se/bildvisning/C0015722_00072) Vigselnotisen 5 oktober 1794 använder formen Lisa Johansdotter, liksom sonens födelsenotis. [Godegård C/3 a s. 152](https://sok.riksarkivet.se/bildvisning/C0015739_00085)
 
 ### Jan Andersson i Näset
+
+MyHeritage anger 1708 och soldaten Anders Engman som far. Den 13 juni 1708 döptes en Johan med den fadern i Dammetorp. Lisas och Annas födelsenotiser anger samma föräldrapar i Näset. Den uppgivna åldern vid Johans död passar födelse omkring 1713. [Lisas antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500725) · [Godegård C/1 b bild 79](https://sok.riksarkivet.se/bildvisning/C0015737_00079) · [C/3 b bild 65](https://sok.riksarkivet.se/bildvisning/C0015740_00065)
 
 **Belagd som Lisas far under namnet Johan Andersson.** Lisas födelsenotis anger honom och Anna Pehrsdotter i Näset. Den 5 oktober 1766 gifte sig änklingen Johan Andersson i Näset med Helena Pehrsdotter. I samma vigselbok står en annan Johan Andersson med Karin Larsdotter i Fnasbyn i december. De två familjerna går att skilja åt genom gårdarna och hustrurnas namn. [Godegård C/3 a s. 229](https://sok.riksarkivet.se/bildvisning/C0015739_00126) · [C/3 a bild 73 nr 6 och 13](https://sok.riksarkivet.se/bildvisning/C0015739_00073)
 
@@ -750,7 +932,7 @@ Johan Andersson i Näset dog 28 februari 1776 och begravdes den 10 mars. Dödbok
 
 Den 8 november 1821 vigdes Maja Andersdotter från Fnasbyn med Jan Jansson i Stappegården. Prästen anger att hennes far Anders Jansson i Fnasbyn gav sitt samtycke. Jan dog den 7 mars 1829. Dödboken anger hustrun Maja Andersdotter, vigselåret 1821 och hemmet i Stappegården. Den 16 april 1830 vigdes änkan Maja Andersdotter där med Peter Persson. Husförhöret i Bagge eller Stappegården anger båda vigselåren, änkeåret 1829 och födelsedatumet 4 november 1801. [Godegård C/4 s. 163 nr 15](https://sok.riksarkivet.se/bildvisning/C0015741_00087) · [s. 674](https://sok.riksarkivet.se/bildvisning/C0015741_00346) · [s. 189 nr 6](https://sok.riksarkivet.se/bildvisning/C0015741_00100) · [A I/13 s. 12](https://sok.riksarkivet.se/bildvisning/C0015730_00022)
 
-**Förslag till rättelse i exporten.** Använd Maja Andersdotter. Födelsenotisen, båda vigslarna och sonen Jakob Viktors födelsenotis saknar namnet Greta. I Fnasbyn finns en annan Maja Greta på raden direkt under Maja. Hon var brodern Jan Anderssons andra hustru, Maja Greta Jacobsdotter, född 1803. Det kan förklara sammanblandningen. [Godegård A I/7 s. 155](https://sok.riksarkivet.se/bildvisning/C0015724_00104) · [C/4 vigsel nr 15 år 1823](https://sok.riksarkivet.se/bildvisning/C0015741_00089) · [C/5 s. 4](https://sok.riksarkivet.se/bildvisning/C0015742_00010)
+**Förslag till rättelse i MyHeritage och exporten.** Använd Maja Andersdotter. Födelsenotisen, båda vigslarna och sonen Jakob Viktors födelsenotis saknar namnet Greta. I Fnasbyn finns en annan Maja Greta på raden direkt under Maja. Hon var brodern Jan Anderssons andra hustru, Maja Greta Jacobsdotter, född 1803. Det kan förklara sammanblandningen. [Godegård A I/7 s. 155](https://sok.riksarkivet.se/bildvisning/C0015724_00104) · [C/4 vigsel nr 15 år 1823](https://sok.riksarkivet.se/bildvisning/C0015741_00089) · [C/5 s. 4](https://sok.riksarkivet.se/bildvisning/C0015742_00010)
 
 ### Anders Jansson i Fnasbyn
 
@@ -768,11 +950,57 @@ I Anderstorp föddes en Johan den 3 december 1743, döpt den 4:e. Fadern anges s
 
 ### Anders Andersson i Anderstorp
 
-**Belagd som far till Johan född 1743 i Anderstorp.** Födelsenotisen anger Anders Andersson. Dödboken anger Anders Andersson i Anderstorp, död 30 maj 1762 och begravd den 6 juni, 64 år. Dödsdagen stämmer med exporten. Den uppgivna födelsedagen 4 mars 1700 skulle ge 62 år vid dödsfallet. Kopplingen till Fnasbyn beror på om sonen Johan är rätt person. [Godegård C/2 bild 43](https://sok.riksarkivet.se/bildvisning/C0015738_00043) · [C/3 b bild 59](https://sok.riksarkivet.se/bildvisning/C0015740_00059)
+**Belagd som far till Johan född 1743 i Anderstorp.** Födelsenotisen anger Anders Andersson. Dödboken anger Anders Andersson i Anderstorp, död 30 maj 1762 och begravd den 6 juni, 64 år. Dödsdagen stämmer med exporten. Dopboken anger ett barn Anders till Anders i Anderstorp **4 mars 1700**. Dagen gäller dopet. Åldern vid dödsfallet avviker med två år från dopåret. [Godegård C/1 b s. 473](https://sok.riksarkivet.se/bildvisning/C0015737_00048) Kopplingen till Fnasbyn beror på om sonen Johan är rätt person. [Godegård C/2 bild 43](https://sok.riksarkivet.se/bildvisning/C0015738_00043) · [C/3 b bild 59](https://sok.riksarkivet.se/bildvisning/C0015740_00059)
+
+### Anders Larsson i Anderstorp
+
+**Starkt stöd för identiteten.** Dödboken anger Anders Larsson från Anderstorp, död den 11 maj 1747 och begravd den 17:e, 83 år. Det stöder födelseåret 1664. Vid Anders dop 1700 anges endast faderns förnamn och gård. En vigselnotis för Anders Larsson och Anna Persdotter den 17 juni 1700 gäller Kämpelandet och ligger efter dopet. Den kan därför inte ensam belägga föräldraparet i Anderstorp. [Godegård C/2 bild 121](https://sok.riksarkivet.se/bildvisning/C0015738_00121) · [C/1 b s. 473](https://sok.riksarkivet.se/bildvisning/C0015737_00048) · [s. 387](https://sok.riksarkivet.se/bildvisning/C0015737_00016)
+
+### Anna Persdotter i Anderstorp
+
+**Moderskapet är öppet.** Exporten anger 1667–1701. Dopet i Anderstorp den 4 mars 1700 saknar moderns namn. Vigseln med Anders Larsson i Kämpelandet i juni samma år behöver följas för att skilja familjerna åt. [Godegård C/1 b s. 473](https://sok.riksarkivet.se/bildvisning/C0015737_00048) · [s. 387](https://sok.riksarkivet.se/bildvisning/C0015737_00016)
+
+I dödboken står hustrun Anna i Anderstorp, begravd den **30 maj 1701**, 34 år. Åldern stöder 1667. Den 26 december 1701 vigdes Anders Larsson i Anderstorp med en annan kvinna. Det stärker sambandet mellan Anna och gårdens Anders Larsson. Patronymikonet Persdotter behöver ännu belägg. [Godegård C/1 b s. 631](https://sok.riksarkivet.se/bildvisning/C0015737_00127) · [s. 390](https://sok.riksarkivet.se/bildvisning/C0015737_00018)
 
 ### Karin Thyrsdotter i Anderstorp
 
 Dopboken anger den 11 augusti 1717 ett barn Karin med far Thyr i Käringskogen. Dödboken anger hustrun Carin Thyrsdotter i Anderstorp, död 25 maj 1758 och begravd den 3 juni, 40 år. Namn, datum och ålder stöder exporten. **Moderskapet till Johan är ännu osäkert.** Födelsenotisen för Johan anger fadern. En vigselnotis eller en längd med hela familjen skulle kunna styrka sambandet. [Godegård C/1 b s. 578](https://sok.riksarkivet.se/bildvisning/C0015737_00101) · [C/3 b bild 56](https://sok.riksarkivet.se/bildvisning/C0015740_00056) · [C/2 bild 43](https://sok.riksarkivet.se/bildvisning/C0015738_00043)
+
+### Tyres Persson i Käringskogen
+
+**Namn och ålder har stöd.** I Karins dopnotis den 11 augusti 1717 står Thyr i Käringskogen. Begravningsnotisen i augusti 1726 anger en man som jag läser som Thyr Persson i Käringskogen, 57 år. Åldern stöder födelse omkring 1669. Datumet gäller begravning. [Godegård C/1 b bild 141](https://sok.riksarkivet.se/bildvisning/C0015737_00141) [Godegård C/1 b s. 578](https://sok.riksarkivet.se/bildvisning/C0015737_00101)
+
+### Nils Törsson i Käringskogen
+
+**Begravningen är belagd.** Den 28 mars 1697 begravdes Nils i Käringskogen, 95 år. Jag läser patronymikonet som Törsson. Åldern stöder födelse omkring 1602. Exporten anger begravningsdagen som dödsdag. Släktledet via Per Nilsson och Tyres Persson kräver egna belägg. [Godegård C/1 b s. 620–621](https://sok.riksarkivet.se/bildvisning/C0015737_00122)
+
+### Per Nilsson i Käringskogen
+
+**Möjlig far till Tyres.** Patronymikonet i begravningsnotisen för Tyres stöder förnamnet Per. Nils Törsson bodde i Käringskogen. Jag saknar en källa som binder samman de tre männen. Födelseåret 1629 är öppet. [Godegård C/1 b bild 141](https://sok.riksarkivet.se/bildvisning/C0015737_00141) · [bild 122](https://sok.riksarkivet.se/bildvisning/C0015737_00122)
+
+### Sicilla Nilsdotter
+
+**Uppgiven mor till Per Nilsson.** Exporten anger födelse omkring 1607. Notisen för Nils Törsson i Käringskogen namnger varken hustru eller barn. Sicillas identitet och moderskap saknar belägg. [Godegård C/1 b bild 122](https://sok.riksarkivet.se/bildvisning/C0015737_00122)
+
+### Persson, uppgiven mor till Tyres
+
+Modern står i exporten med enbart namnet Persson. Samma namn förekommer som sonens patronymikon. Begravningsnotisen för Tyres saknar uppgift om modern. Jag kan inte fastställa hennes namn. [Godegård C/1 b bild 141](https://sok.riksarkivet.se/bildvisning/C0015737_00141)
+
+### Kerstin Jönsdotter i Käringskogen
+
+**Dödsdagen har stöd.** Dödboken anger hustrun Kerstin Jönsdotter från Käringskogen, död den 3 mars 1742. Det stämmer med exporten. Karins dopnotis anger fadern Thyr. Jag saknar en källa som namnger Kerstin som Karins mor. [Godegård C/2 bild 119](https://sok.riksarkivet.se/bildvisning/C0015738_00119) · [C/1 b s. 578](https://sok.riksarkivet.se/bildvisning/C0015737_00101)
+
+### Lars Olofsson i Fnasbyn
+
+**Möjlig far till Karin Larsdotter.** Den 24 juni 1699 döptes Lars, son till Olof Svensson. Jag läser orten som Fnasbyn. Året, faderns namn och orten stämmer med exporten. Dödboken anger Lars Olofsson från Fnasbyn, död 14 mars 1746 och begravd den 22:e. Åldern 49 år skulle ge födelse omkring 1697. Dopet 1699 ger en ålder på 46 år. Karins dop och sambandet med den äldre Lars återstår att belägga. [Godegård C/2 bild 121](https://sok.riksarkivet.se/bildvisning/C0015738_00121) [Godegård C/1 b s. 470](https://sok.riksarkivet.se/bildvisning/C0015737_00047)
+
+### Olof Svensson i Fnasbyn
+
+**Far till Lars 1699.** Dopnotisen anger Olof Svensson. Dödboken anger att Olof Svensson från Fnasbyn **begravdes** den 18 februari 1728, 75 år gammal. Åldern stöder födelse omkring 1653. Exporten anger begravningsdagen som dödsdag. [Godegård C/2 bild 110](https://sok.riksarkivet.se/bildvisning/C0015738_00110) [Godegård C/1 b s. 470](https://sok.riksarkivet.se/bildvisning/C0015737_00047)
+
+### Ingeborg Larsdotter
+
+**Möjlig mor till Karin Larsdotter.** Exporten anger 1696. Jag har sökt efter Karin i dopboken kring 1727–1728. Jag kan ännu inte knyta henne till Lars Olofsson i Fnasbyn och Ingeborg Larsdotter. [Godegård C/2 bild 13](https://sok.riksarkivet.se/bildvisning/C0015738_00013) · [bild 14](https://sok.riksarkivet.se/bildvisning/C0015738_00014) · [bild 15](https://sok.riksarkivet.se/bildvisning/C0015738_00015)
 
 ### Karin Larsdotter i Fnasbyn
 
@@ -794,7 +1022,7 @@ Dessa fyra födelsenotiser stämmer med namn och datum i exporten från 2018. Ko
 
 ### Peter Larsson i Askersunds by
 
-**Stöd för faderskapet i födelsenotisen.** På raden med dopvittnen står Peter Larsson och hans hustru Anna. Ovanför Peters namn står ”fadren” med en förkortning. Därför är det viktigt att läsa hela notisen. Peter står som vittne och pekas samtidigt ut som far. I Askersunds by finns ett par med samma namn, Petter Larsson född 1750 och Anna Olofsdotter född 1749. De är möjliga dopvittnen. Ett självständigt belägg för faderskapet återstår. [Askersunds landsförsamling A I/1 s. 301](https://sok.riksarkivet.se/bildvisning/C0000054_00163) · [Askersunds landsförsamling C/4 bild 30 nr 25](https://sok.riksarkivet.se/bildvisning/C0000080_00030)
+**Stöd för faderskapet i födelsenotisen.** MyHeritage anger bara Per med frågetecken. [Anna Gretas antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500267) På raden med dopvittnen står Peter Larsson och hans hustru Anna. Ovanför Peters namn står ”fadren” med en förkortning. Därför är det viktigt att läsa hela notisen. Peter står som vittne och pekas samtidigt ut som far. I Askersunds by finns ett par med samma namn, Petter Larsson född 1750 och Anna Olofsdotter född 1749. De är möjliga dopvittnen. Ett självständigt belägg för faderskapet återstår. [Askersunds landsförsamling A I/1 s. 301](https://sok.riksarkivet.se/bildvisning/C0000054_00163) · [Askersunds landsförsamling C/4 bild 30 nr 25](https://sok.riksarkivet.se/bildvisning/C0000080_00030)
 
 ### Anna Brita Andersdotter i Askersunds by
 
@@ -804,13 +1032,39 @@ Dessa fyra födelsenotiser stämmer med namn och datum i exporten från 2018. Ko
 
 **Starkt stöd för identiteten.** I dopboken står Erich Joakimsson i Nedre Klämman den 3 december 1732, nr 53. I marginalen står död den 22 oktober 1790, precis som i exporten. Det är dopdagen som är belagd. I Stinas födelsenotis 1766 står fadern i Lofallet. Flytten mellan gårdarna och uppgiften om Övre Knalla vid dödsfallet behöver kontrolleras. [Hammar C/1 s. 96](https://sok.riksarkivet.se/bildvisning/C0000629_00113) · [C/2 bild 99 nr 23](https://sok.riksarkivet.se/bildvisning/C0000630_00099)
 
+### Joachum Joachimsson
+
+**Förnamnet har stöd.** I dopboken står Erich Joakimsson i Nedre Klämman 1732. Patronymikonet stöder Joakim som far. Två andra dop i Nedre Klämman, Anders 1729 och Maria 1731, har liknande patronymikon. Barnens koppling till samma far behöver styrkas. Faderns eget patronymikon saknas på Erichs rad. [Hammar C/1 bild 110](https://sok.riksarkivet.se/bildvisning/C0000629_00110) · [bild 112](https://sok.riksarkivet.se/bildvisning/C0000629_00112) · [bild 113](https://sok.riksarkivet.se/bildvisning/C0000629_00113)
+
 ### Kerstin Persdotter i Lofallet
 
 **Stöd för dopdatum och ort.** I Hammars dopbok står Kerstin Persdotter i Lofallet den 25 oktober 1730, nr 51. Namn och ort stämmer med Stinas mor 1766. Dopboken anger varken födelsedag eller föräldrar på denna rad. Vigsel och dödsår 1774 behöver kontrolleras. [Hammar C/1 s. 94](https://sok.riksarkivet.se/bildvisning/C0000629_00111) · [C/2 bild 99 nr 23](https://sok.riksarkivet.se/bildvisning/C0000630_00099)
 
+### Petter Pettersson i Lofallet
+
+**Möjlig far till Kerstin.** Patronymikonet i dopboken stöder Per eller Petter. Jag kan inte fastställa vilket patronymikon fadern hade. [Hammar C/1 s. 94 nr 51](https://sok.riksarkivet.se/bildvisning/C0000629_00111)
+
+### Karin Larsdotter i Lofallet
+
+**Moderskapet är öppet.** Kerstins doprad anger barnets namn och ort. Den saknar moderns namn. Exportens Karin Larsdotter behöver stöd från ett hushåll, en vigsel eller ett annat barns dopnotis. [Hammar C/1 s. 94 nr 51](https://sok.riksarkivet.se/bildvisning/C0000629_00111)
+
 ### Carl Fredrik Larsson
 
 **Född 12 november 1778 i Hulta, Hammar.** Dopet skedde 15 november. Födelseboken anger Lars Jansson och Maja Nilsdotter som föräldrar. Den äldre längden i Carlholma anger 1773. I nästa längd står 1778, med samma hustru Stina och son Carl Adam. Dödsnotisen bekräftar 12 november 1778 i Hammar och vigseln med Stina Jansdotter 1801. Carl Fredric dog den 29 december 1828 i Carlholma. Exportens födelse- och dödsdatum stämmer. [Hammar C/2 s. 132 nr 52](https://sok.riksarkivet.se/bildvisning/C0000630_00155) · [Godegård A I/5 s. 537](https://sok.riksarkivet.se/bildvisning/C0015722_00288) · [A I/7 s. 545](https://sok.riksarkivet.se/bildvisning/C0015724_00334) · [C/4 s. 673](https://sok.riksarkivet.se/bildvisning/C0015741_00346)
+
+### Lars Jansson eller Jonsson i Hulta
+
+**Far till Carl Fredrik.** Födelseboken 1778 anger Lars Jansson. Den 26 december 1791 vigdes Lars Jonsson i Hulta med pigan Maria Jansdotter i Hulta. Jag läste först Lars som änkling. Vid förstoring läser jag ”Dr.” för dräng. I husförhöret står Lars Jonsson med Maria. Gården och namnet ger en möjlig koppling. Vigseln anger Lars som dräng. Födelsenotisen för Carl Fredrik anger Lars Jansson. I ett annat hushåll i Hulta står Carl Fredrik med rätt födelsedag bland fosterbarn. Det gör att jag vill se en bouppteckning innan jag fastställer att Lars i vigseln var hans far. [Hammar C/2 s. 132 nr 52](https://sok.riksarkivet.se/bildvisning/C0000630_00155) · [C/2 bild 206 nr 18](https://sok.riksarkivet.se/bildvisning/C0000630_00206) · [A I/1 a bild 149](https://sok.riksarkivet.se/bildvisning/C0000605_00149) · [bild 152](https://sok.riksarkivet.se/bildvisning/C0000605_00152)
+
+### Maja Nilsdotter i Hulta
+
+**Sökning i Johansson-trädet.** Den enda träffen på Maja Nilsdotter var Sara Maja Nilsdotter, född 1792. Hon föddes efter Carl Fredrik. Två Maria Nilsdotter utan årtal har barn födda 1714 respektive 1760. En tredje föddes 1762 i Hagen och står med Peter Larsson och en dotter född 1788. Jag fann ingen säker träff på modern i Hulta. [Maria i Skalltorp](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14501804) · [Maria med sonen Anders](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14504244) · [Maria från Hagen](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14504962)
+
+**Mor till Carl Fredrik enligt födelseboken.** På raden för Carl Fredrik Larsson står ”Mod. Maja Nilsdr”. Jag saknar säkra uppgifter om hennes födelse och död. [Hammar C/2 s. 132 nr 52](https://sok.riksarkivet.se/bildvisning/C0000630_00155)
+
+### Maria Jansdotter i Hulta
+
+**MyHeritage anger fel mor.** Maria står som hustru till Lars Jonsson i Hulta. Deras vigsel ägde rum 26 december 1791, drygt 13 år efter Carl Fredriks födelse. Födelseboken anger Maja Nilsdotter. Maria kan ha varit Carl Fredriks styvmor om Lars i vigseln var hans far. [Karl Fredriks antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500114) · [Hammar C/2 bild 206 nr 18](https://sok.riksarkivet.se/bildvisning/C0000630_00206) · [C/2 s. 132 nr 52](https://sok.riksarkivet.se/bildvisning/C0000630_00155) · [A I/1 a bild 149](https://sok.riksarkivet.se/bildvisning/C0000605_00149)
 
 ### Stina Jansdotter
 
@@ -830,13 +1084,17 @@ Efter Carl Fredriks död gifte Stina om sig med Eric Jonsson den 18 februari 183
 
 **Mor till Stina enligt husförhöret.** I Tillefärd står Catharina Persdotter 1742 som Jan Pärssons hustru med dottern Stina 1776. Året stämmer med exporten. Dödsåret 1795 återstår att kontrollera. [Lerbäck A I/1 s. 60](https://sok.riksarkivet.se/bildvisning/C0000828_00047)
 
+### Pär Larsson, uppgiven far till Catharina i Tillefärd
+
+MyHeritage anger Pär Larsson. Catharinas patronymikon stöder förnamnet Pär. Jag saknar belägg för hans patronymikon och släktskapet. [Stinas antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500115) · [Lerbäck A I/1 s. 60](https://sok.riksarkivet.se/bildvisning/C0000828_00047)
+
 ### Carl Jansson
 
 Född 11 juni 1787, döpt 13 juni i Norra Svaldre. Fadern anges som åldermannen Jan Jansson. I husförhöret 1791–1795 står åldermannen Jan Jansson, hustrun Cajsa Eriksdotter och sonen Carl 1787. Samma födelsedatum står för Beata Lottas far i Norra Svaldre. Föräldraparet stämmer med exporten. Jan har ett avvikande födelseår i den äldre längden, som jag läser som 1747. Exporten anger 1743. [Lerbäck C/2 bild 115](https://sok.riksarkivet.se/bildvisning/C0000858_00115) · [A I/2 s. 428](https://sok.riksarkivet.se/bildvisning/C0000829_00229) · [A I/7 b s. 169](https://sok.riksarkivet.se/bildvisning/C0000839_00189)
 
 ### Beata Jansdotter
 
-Född 3 mars 1783, döpt 4 mars i Runsala. Fadern är Jan Ersson. Husförhöret i Runsala anger Jan Ersson, hustrun Anna Olofsdotter och dottern Beata 1783. År och dag stämmer med Beata Lottas mor i Norra Svaldre. **Beata och Lovisas mor Anna var systrar.** Båda står som döttrar i familjen i Runsala. Det förklarar kopplingen till dopvittnena från Södra Dalskogen. [Lerbäck C/2 bild 100](https://sok.riksarkivet.se/bildvisning/C0000858_00100) · [A I/1 s. 84](https://sok.riksarkivet.se/bildvisning/C0000828_00060) · [A I/7 b s. 169](https://sok.riksarkivet.se/bildvisning/C0000839_00189)
+Född 3 mars 1783, döpt 4 mars i Runsala. Dödboken anger hustrun Beata Jansdotter i Norra Svaldre, död 15 oktober 1840 och begravd den 18:e, 57 år, 7 månader och 12 dagar. Åldern stämmer med födelsedatumet. [Lerbäck F/1 bild 62](https://sok.riksarkivet.se/bildvisning/C0000862_00062) Fadern är Jan Ersson. Husförhöret i Runsala anger Jan Ersson, hustrun Anna Olofsdotter och dottern Beata 1783. År och dag stämmer med Beata Lottas mor i Norra Svaldre. **Beata och Lovisas mor Anna var systrar.** Båda står som döttrar i familjen i Runsala. Det förklarar kopplingen till dopvittnena från Södra Dalskogen. [Lerbäck C/2 bild 100](https://sok.riksarkivet.se/bildvisning/C0000858_00100) · [A I/1 s. 84](https://sok.riksarkivet.se/bildvisning/C0000828_00060) · [A I/7 b s. 169](https://sok.riksarkivet.se/bildvisning/C0000839_00189)
 
 ### Pehr Gustaf Gustafsson
 
@@ -844,11 +1102,27 @@ Född 3 mars 1783, döpt 4 mars i Runsala. Fadern är Jan Ersson. Husförhöret 
 
 ### Gustaf Persson
 
-**Födelsemånaden behöver rättas.** Födelseboken anger Gustaf, son till Pehr Pehrsson i Löckna, född **12 november 1766**, döpt 16 november. Hushållet i Löckna anger sonen Gustaf 1766 och hustrun Stina Gustafsdotter. I den senare längden läser jag 12/12 för Pehr Gustafs far, vilket stämmer med exportens decemberdatum. Födelseboken har en tydlig månadshänvisning till november. [Lerbäck C/2 bild 48](https://sok.riksarkivet.se/bildvisning/C0000858_00048) · [A I/1 s. 92](https://sok.riksarkivet.se/bildvisning/C0000828_00064) · [A I/7 a s. 167](https://sok.riksarkivet.se/bildvisning/C0000838_00178)
+**MyHeritages födelsemånad stämmer.** Födelseboken anger Gustaf, son till Pehr Pehrsson i Löckna, född **12 november 1766**, döpt 16 november. Hushållet i Löckna anger sonen Gustaf 1766 och hustrun Stina Gustafsdotter. I den senare längden läser jag 12/12 för Pehr Gustafs far, vilket stämmer med exportens decemberdatum. Födelseboken har en tydlig månadshänvisning till november. [Lerbäck C/2 bild 48](https://sok.riksarkivet.se/bildvisning/C0000858_00048) · [A I/1 s. 92](https://sok.riksarkivet.se/bildvisning/C0000828_00064) · [A I/7 a s. 167](https://sok.riksarkivet.se/bildvisning/C0000838_00178)
+
+### Pehr Pehrsson i Löckna
+
+**Far till Gustaf.** Dopnotisen 1766 anger Pehr Pehrsson. Husförhöret anger samma familj. MyHeritage anger 1736. [Lerbäck C/2 bild 48](https://sok.riksarkivet.se/bildvisning/C0000858_00048) · [A I/1 s. 92](https://sok.riksarkivet.se/bildvisning/C0000828_00064)
+
+### Stina Gustafsdotter i Löckna
+
+**Stöd för moderskapet.** Husförhöret anger Stina Gustafsdotter som hustru i hushållet med sonen Gustaf född 1766. MyHeritage anger 1744. Dopnotisen anger bara fadern. [Lerbäck A I/1 s. 92](https://sok.riksarkivet.se/bildvisning/C0000828_00064) · [C/2 bild 48](https://sok.riksarkivet.se/bildvisning/C0000858_00048)
+
+### Per Jansson, uppgiven far till Pehr
+
+MyHeritage anger Per Jansson. Patronymikonet Pehrsson stöder förnamnet. Sambandet är öppet. [Gustafs antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500760)
+
+### Gustaf Larsson, uppgiven far till Stina
+
+MyHeritage anger Gustaf Larsson. Patronymikonet Gustafsdotter stöder förnamnet. Sambandet är öppet. [Gustafs antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500760)
 
 ### Kajsa Andersdotter
 
-**Föräldrarna är belagda i Norra Nyckelhult.** Födelseboken anger Cajsa, dotter till Anders Jönsson, född 1 juli 1778 och döpt 5 juli. Husförhöret anger Anders Jönsson, hustrun Maria Månsdotter och dottern Cajsa 1778. I Löckna läser jag 1 juli 1778 för Pehr Gustafs mor. Uppgifterna stämmer med exporten. Anders födelseår anges som 1745 i denna längd och 1744 i exporten. [Lerbäck C/2 bild 82](https://sok.riksarkivet.se/bildvisning/C0000858_00082) · [A I/1 s. 210](https://sok.riksarkivet.se/bildvisning/C0000828_00124) · [A I/7 a s. 167](https://sok.riksarkivet.se/bildvisning/C0000838_00178)
+**Föräldrarna är belagda i Norra Nyckelhult.** Dödboken anger änkan Cajsa Andersdotter i Löckna efter bergsmannen Gustaf Pehrsson. Hon dog 1 augusti 1849 och begravdes den 5:e, 71 år och 1 månad. [Lerbäck F/1 bild 75](https://sok.riksarkivet.se/bildvisning/C0000862_00075) Födelseboken anger Cajsa, dotter till Anders Jönsson, född 1 juli 1778 och döpt 5 juli. Husförhöret anger Anders Jönsson, hustrun Maria Månsdotter och dottern Cajsa 1778. I Löckna läser jag 1 juli 1778 för Pehr Gustafs mor. Uppgifterna stämmer med exporten. Anders födelseår anges som 1745 i denna längd och 1744 i exporten. [Lerbäck C/2 bild 82](https://sok.riksarkivet.se/bildvisning/C0000858_00082) · [A I/1 s. 210](https://sok.riksarkivet.se/bildvisning/C0000828_00124) · [A I/7 a s. 167](https://sok.riksarkivet.se/bildvisning/C0000838_00178)
 
 ### Anders Jönsson i Norra Nyckelhult
 
@@ -896,15 +1170,105 @@ I Södra Dalskogen står Carl 1768 i familjen med Magnus Persson och Kerstin Lar
 
 ### Anna Jansdotter i Södra Dalskogen
 
+**Rättelse av dödsmånaden.** MyHeritage anger 3 oktober 1856. Dödboken anger **3 november 1856** och begravning den 9:e för Carl Månssons änka Anna Jansdotter i Södra Dalskogen. Åldern 82 år, 2 månader och 11 dagar stämmer med 22 augusti 1774. [Lerbäck F/1 bild 91](https://sok.riksarkivet.se/bildvisning/C0000862_00091) · [Annas antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14502429)
+
 **Belagd som Lovisas mor.** Husförhöret anger Anna Jansdotter, född 22 augusti 1774. I Runsala föddes **Annica** samma dag, döpt 24 augusti, dotter till Jan Ersson. I Runsalas husförhör står Jan Ersson, hustrun Anna Olofsdotter och dottern Annika 1774. Föräldrarna stämmer med exporten. Den exakta födelsedagen och gårdshistoriken stöder att Anna och Annica är samma person. [Lerbäck C/2 bild 70](https://sok.riksarkivet.se/bildvisning/C0000858_00070) · [A I/1 s. 84](https://sok.riksarkivet.se/bildvisning/C0000828_00060) · [A I/7 a s. 88](https://sok.riksarkivet.se/bildvisning/C0000838_00097) · [Norra och Södra Dalskogen, s. 3–4](https://filer.hembygd.se/lerback/uploads/files/2020/11/01/Information%20om%20S%C3%B6dra%20Dalskogen%201.2%20B%C3%A4ckstr%C3%B6ms.pdf#page=3)
 
 ### Magnus Persson i Södra Dalskogen
 
-**Far till Carl född 1768.** Husförhöret anger 1726. Dödboken anger Magnus Persson från Södra Dalskogen, död 31 juli 1808 och begravd 7 augusti, 83 år. Dopboken har en Magnus, son till Per Olofsson i Dalskogen, i december 1725. Det stöder exportens år. Den exakta dagen och sambandet med den vuxne Magnus behöver styrkas. [Lerbäck C/1 s. 33](https://sok.riksarkivet.se/bildvisning/C0000857_00041) · [C/2 bild 53](https://sok.riksarkivet.se/bildvisning/C0000858_00053) · [A I/1 s. 57](https://sok.riksarkivet.se/bildvisning/C0000828_00045) · [F/1 bild 19](https://sok.riksarkivet.se/bildvisning/C0000862_00019)
+**Far till Carl född 1768.** Husförhöret anger 1726. Dödboken anger Magnus Persson från Södra Dalskogen, död 31 juli 1808 och begravd 7 augusti, 83 år. Dopboken anger Magnus, son till Per Olofsson i Dalskogen, på annandag jul 1725. MyHeritages 19 december behöver en egen källa. Mariedamms Förening anger samma far för den vuxne Magnus. [Norra och Södra Dalskogen, s. 2](https://filer.hembygd.se/lerback/uploads/files/2020/11/01/Information%20om%20S%C3%B6dra%20Dalskogen%201.2%20B%C3%A4ckstr%C3%B6ms.pdf#page=2) [Lerbäck C/1 s. 33](https://sok.riksarkivet.se/bildvisning/C0000857_00041) · [C/2 bild 53](https://sok.riksarkivet.se/bildvisning/C0000858_00053) · [A I/1 s. 57](https://sok.riksarkivet.se/bildvisning/C0000828_00045) · [F/1 bild 19](https://sok.riksarkivet.se/bildvisning/C0000862_00019)
 
 ### Kerstin Larsdotter i Södra Dalskogen
 
 **Mor till Carl enligt husförhöret.** Hon står som Magnus Perssons hustru med födelseåret 1733. I dopboken den 21 januari 1733 står Kerstin, dotter till Lars Olofsson i Södra Björnfallet. Året, namnet och gården stämmer med exporten. Dagen avser dopet. [Lerbäck C/1 s. 60](https://sok.riksarkivet.se/bildvisning/C0000857_00068) · [A I/1 s. 57](https://sok.riksarkivet.se/bildvisning/C0000828_00045)
+
+## Äldre led i Dalskogen
+
+Uppgifterna om föräldrar och årtal kommer från [Carl Magnussons antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500295). För de äldsta leden har jag jämfört med Mariedamms Förenings gårdshistorik. Flera släktled saknar ännu stöd i originalhandlingar.
+
+### Per Olofsson i Södra Dalskogen
+
+**Starkt stöd för faderskapet till Magnus.** Dopboken anger Per Olssons barn Magnus i Dalskogen. Mariedamms Förenings genomgång av mantalslängderna anger att Per Olsson brukade hemmanet 1718–1738. Föreningen anger uttryckligen att Måns eller Magnus Persson var hans son. MyHeritages datum 3 april 1698 och dödsåret 1772 behöver andra källor. Lerbäcks bevarade dopbok börjar 1716. [Lerbäck C/1 s. 33](https://sok.riksarkivet.se/bildvisning/C0000857_00041) · [Norra och Södra Dalskogen, s. 2](https://filer.hembygd.se/lerback/uploads/files/2020/11/01/Information%20om%20S%C3%B6dra%20Dalskogen%201.2%20B%C3%A4ckstr%C3%B6ms.pdf#page=2)
+
+### Karin Töresdotter, uppgiven mor till Magnus
+
+MyHeritage anger 1697–1756. Dopnotisen för Magnus saknar moderns namn. Föreningens genomgång av gården nämner Per som far. Karin behöver beläggas genom vigsel, mantalslängd eller bouppteckning. [Lerbäck C/1 s. 33](https://sok.riksarkivet.se/bildvisning/C0000857_00041) · [Norra och Södra Dalskogen, s. 2](https://filer.hembygd.se/lerback/uploads/files/2020/11/01/Information%20om%20S%C3%B6dra%20Dalskogen%201.2%20B%C3%A4ckstr%C3%B6ms.pdf#page=2)
+
+### Olof Persson i Södra Dalskogen
+
+**Stöd för faderskapet till Per.** Mariedamms Förening anger att Olof Persson brukade gården 1710–1715 och att hans son Per tog över. MyHeritage anger Olof Olof/Persson, född 1677 och död 1710. Dödsåret strider mot föreningens uppgifter om brukaren fram till 1715. [Norra och Södra Dalskogen, s. 1–2](https://filer.hembygd.se/lerback/uploads/files/2020/11/01/Information%20om%20S%C3%B6dra%20Dalskogen%201.2%20B%C3%A4ckstr%C3%B6ms.pdf#page=1)
+
+### Elin Svensdotter, uppgiven mor till Per
+
+MyHeritage anger född 1673. Föreningens gårdshistorik namnger Olofs son Per. Moderns identitet är öppen. [Norra och Södra Dalskogen, s. 2](https://filer.hembygd.se/lerback/uploads/files/2020/11/01/Information%20om%20S%C3%B6dra%20Dalskogen%201.2%20B%C3%A4ckstr%C3%B6ms.pdf#page=2)
+
+### Per Olofsson Hög, uppgiven far till Olof
+
+**Dödsåret avviker.** MyHeritage anger 1610–1696. Föreningen anger Per Olsson, ägare från 1661. Sonen Olof tog över ett av hemmanen 1685. Föreningen bedömer att Per dog omkring 1708–1709 eftersom hustrun står som ägare 1709. Tillägget Hög saknar stöd i den uppgiften. [Norra och Södra Dalskogen, s. 1](https://filer.hembygd.se/lerback/uploads/files/2020/11/01/Information%20om%20S%C3%B6dra%20Dalskogen%201.2%20B%C3%A4ckstr%C3%B6ms.pdf#page=1)
+
+### Inger Olofsdotter, uppgiven mor till Olof
+
+MyHeritage anger 1652–1678. Gårdshistoriken namnger varken Olofs mor eller den hustru som stod för gården 1709. Om Inger dog 1678 kan hon ha varit en tidigare hustru. [Norra och Södra Dalskogen, s. 1](https://filer.hembygd.se/lerback/uploads/files/2020/11/01/Information%20om%20S%C3%B6dra%20Dalskogen%201.2%20B%C3%A4ckstr%C3%B6ms.pdf#page=1)
+
+### O Jepsön eller Jeppason, uppgiven far till Per Hög
+
+MyHeritage visar en förkortning. Namnet Olof är möjligt utifrån Pers patronymikon. Sambandet, namnformen och hemorten är öppna.
+
+### Elin Elna Jeppsdotter, uppgiven mor till Per Hög
+
+Namnet kommer från MyHeritage. Jag saknar en källa som knyter henne till Per i Dalskogen.
+
+### Olof Björnsson, uppgiven far till Inger
+
+Ingers patronymikon stöder förnamnet Olof. Kopplingen till Olof Björnsson är öppen.
+
+### Olofsdotter, uppgiven mor till Inger
+
+MyHeritage visar bara patronymikonet. Jag saknar underlag för att identifiera henne.
+
+### Jonas Töres Jonsson, uppgiven far till Karin
+
+MyHeritage anger 1670–1742. Karins patronymikon pekar på en far som hette Töre. Jag saknar stöd för namnformen Jonas Töres och för att just denne man var hennes far.
+
+### Jonas Jonsson, uppgiven far till Jonas Töres
+
+MyHeritage anger död 1696. Patronymikonet Jonsson ger stöd för Jon. Jag saknar en källa som styrker släktledet.
+
+### Elin Jonsson, uppgiven mor till Jonas Töres
+
+**Årtalen är oförenliga.** MyHeritage anger Elin född 1706 och sonen född 1670. Hon skulle ha fötts 36 år efter sonen. Minst en person, ett årtal eller en föräldrakoppling behöver rättas.
+
+### Elisabet Kättilsdotter, kallad Lisken
+
+MyHeritage anger 17 februari 1675–17 februari 1760. Släktskapet med Karin Töresdotter och de båda datumen är öppna. Hon är en annan person än Lisken Johansdotter i Godegård.
+
+### Kättil Töresson, uppgiven far till Elisabet
+
+MyHeritage anger ryttare, född 1635. Elisabets patronymikon stöder förnamnet Kättil. Jag saknar belägg för hans fullständiga namn och tjänst.
+
+### Töres Andersson, uppgiven far till Kättil
+
+MyHeritage har frågetecken vid namnet. Kättils patronymikon ger stöd för förnamnet Töre. Släktledet är öppet.
+
+### K N Nilsdotter Boander, uppgiven mor till Elisabet
+
+MyHeritage anger 1640–1722. Jag saknar en källa som binder den namngivna kvinnan till Elisabet.
+
+### Nicolaus L N Boander, uppgiven far till Nilsdotter
+
+Namnet kommer från MyHeritage. Kopplingen kräver belägg för både kvinnans identitet och hennes far.
+
+### Britta H Undenia, uppgiven mor till Nilsdotter
+
+MyHeritage visar ett förkortat namn. Identiteten och släktledet är öppna.
+
+### Olsson, uppgiven far till Kerstin Larsdotter
+
+**Stöd för namnet Lars Olofsson.** Dopnotisen i Södra Björnfallet 1733 anger Lars Olsson som far till Kerstin. MyHeritage visar enbart Olsson. Sambandet med den vuxna Kerstin i Dalskogen behöver följas. [Lerbäck C/1 s. 60](https://sok.riksarkivet.se/bildvisning/C0000857_00068)
+
+### Elisabet Jansdotter, uppgiven mor till Kerstin
+
+MyHeritage anger född omkring 1700 och död 1772. Kerstins dopnotis anger fadern och vittnena. Moderns namn är öppet. [Lerbäck C/1 s. 60](https://sok.riksarkivet.se/bildvisning/C0000857_00068)
 
 ## Föräldrarna i Runsala och Norra Svaldre
 
@@ -912,7 +1276,11 @@ I Södra Dalskogen står Carl 1768 i familjen med Magnus Persson och Kerstin Lar
 
 **Belagd som far till både Anna och Beata Jansdotter.** I Runsala står Jan Ersson 1749 och Anna Olofsdotter 1747 med barnen Stina, Annika, Eric, Maria Lisa och Beata. I Bengtstorp 1801–1805 finns samma par med sonen Eric 1777 och dottern Maja Lisa 1780. Båda barnens år stämmer med Runsala. I Bengtstorp 1815–1820 står änklingen Jan Ersson med födelsedatum 26 januari 1749. [Lerbäck A I/1 s. 84](https://sok.riksarkivet.se/bildvisning/C0000828_00060) · [A I/4 b s. 144](https://sok.riksarkivet.se/bildvisning/C0000833_00155) · [A I/6 b s. 155](https://sok.riksarkivet.se/bildvisning/C0000837_00169)
 
-Födelseboken anger Johan i Håkantorp, född 26 januari 1749 och döpt 2 februari. Faderns förnamn är Erik. Födelsedatumet och patronymikonet stöder identiteten. Dödboken anger bergsmannen Jan Ersson från Bengtstorp, död 6 januari 1818 och begravd den 11:e, 68 år. Åldern stämmer med födelsedatumet. [Lerbäck C/1 s. 117](https://sok.riksarkivet.se/bildvisning/C0000857_00133) · [F/1 bild 30](https://sok.riksarkivet.se/bildvisning/C0000862_00030)
+Födelseboken anger Johan i Håkantorp, född 26 januari 1749 och döpt 2 februari. Fadern anges som **Erik Eliasson**. Födelsedatumet och patronymikonet stöder identiteten. Dödboken anger bergsmannen Jan Ersson från Bengtstorp, död 6 januari 1818 och begravd den 11:e, 68 år. Åldern stämmer med födelsedatumet. [Lerbäck C/1 s. 117](https://sok.riksarkivet.se/bildvisning/C0000857_00133) · [F/1 bild 30](https://sok.riksarkivet.se/bildvisning/C0000862_00030)
+
+### Erik Eliasson i Håkantorp
+
+**Far till Johan född 1749.** Dopboken anger Erik Eliassons barn Johan. Födelsedatumet stämmer med änklingen Jan Ersson i Bengtstorp. Jag saknar belägg för Eriks födelse- och dödsår. [Lerbäck C/1 s. 117](https://sok.riksarkivet.se/bildvisning/C0000857_00133) · [Beatas antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500126)
 
 ### Anna Olofsdotter i Runsala
 
@@ -924,14 +1292,26 @@ Födelseboken anger Johan i Håkantorp, född 26 januari 1749 och döpt 2 februa
 
 **Födelseåret 1743 har starkast stöd.** I husförhöret 1791–1795 läser jag 1747. Åldermannen Jan Jansson står med hustrun Cajsa Eriksdotter och sonen Carl 1787. Samma familj finns 1801–1805 med årtalet 1743. Båda följande längder anger 17 juli 1743. På samma sida står sonen Carl med hustrun Beata Jansdotter. [Lerbäck A I/2 s. 428](https://sok.riksarkivet.se/bildvisning/C0000829_00229) · [A I/4 b s. 147](https://sok.riksarkivet.se/bildvisning/C0000833_00158) · [A I/5 b s. 156](https://sok.riksarkivet.se/bildvisning/C0000835_00169) · [A I/6 b s. 160](https://sok.riksarkivet.se/bildvisning/C0000837_00174)
 
-Dopboken anger Jan i Norra Svaldre den 17 juli 1743. För den här perioden förde prästen dopdatum. Födelsedagen är därför osäker. Dödboken anger sexmannen Jan Jansson från Svaldre, död 14 mars 1819 och begravd den 21:e, 76 år. Åldern stöder 1743. [Lerbäck C/1 s. 95](https://sok.riksarkivet.se/bildvisning/C0000857_00104) · [F/1 bild 31](https://sok.riksarkivet.se/bildvisning/C0000862_00031)
+Dopboken anger Jan i Norra Svaldre den 17 juli 1743. Fadern står som Johan Persson. För den här perioden förde prästen dopdatum. Födelsedagen är därför osäker. Dödboken anger sexmannen Jan Jansson från Svaldre, död 14 mars 1819 och begravd den 21:e, 76 år. Åldern stöder 1743. [Lerbäck C/1 s. 95](https://sok.riksarkivet.se/bildvisning/C0000857_00104) · [F/1 bild 31](https://sok.riksarkivet.se/bildvisning/C0000862_00031)
+
+### Johan Persson i Norra Svaldre
+
+**Far till Jan född 1743.** Dopboken anger Johan Persson. MyHeritage anger 1708–1788. De årtalen är öppna. [Lerbäck C/1 s. 95](https://sok.riksarkivet.se/bildvisning/C0000857_00104) · [Carl Janssons antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500116)
+
+### Maria, uppgiven mor till Jan i Norra Svaldre
+
+MyHeritage anger förnamnet Maria. Dopnotisen 1743 anger fadern och vittnena. Moderns identitet är öppen. [Lerbäck C/1 s. 95](https://sok.riksarkivet.se/bildvisning/C0000857_00104) · [Carl Janssons antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500116)
 
 ### Cajsa Eriksdotter i Norra Svaldre
 
 **Belagd som Carls mor.** Hon står med Jan Jansson och sonen Carl 1787 i tre längder. I den sista står även sonens hustru Beata. De två senare längderna anger 6 september 1752, samma datum som i exporten. Födelseorten är ännu osäker. Den bevarade födelseboken går från april till september i 1752 års notiser. Där saknas september månads första dagar. [Lerbäck A I/2 s. 428](https://sok.riksarkivet.se/bildvisning/C0000829_00229) · [A I/5 b s. 156](https://sok.riksarkivet.se/bildvisning/C0000835_00169) · [A I/6 b s. 160](https://sok.riksarkivet.se/bildvisning/C0000837_00174) · [C/1 s. 135](https://sok.riksarkivet.se/bildvisning/C0000857_00151)
 
+### Erik Eriksson, uppgiven far till Cajsa
+
+MyHeritage anger Erik Eriksson. Cajsas patronymikon stöder förnamnet Erik. Luckan i födelseboken 1752 hindrar kontroll av den angivna födelsedagen. [Lerbäck C/1 s. 135](https://sok.riksarkivet.se/bildvisning/C0000857_00151) · [Carl Janssons antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500116)
+
 ## Återstående kontroller
 
-Granskningen pågår. Kontrollera häradsrättens utslag, flyttningen från Rappåsen till Snavlunda och Maria Josefinas faderskap. För Hindrich Brandt behövs ett självständigt belägg för faderskapet. I Godegårds vigselbok 1781–1796 fann jag ingen säker vigsel mellan Anna Jansdotter och Olof Jansson. I Tostebacka står ett överstruket par med namnen Olof Jansson och Anna Jansdotter, men kvinnans födelseår anges som 1749. Sambandet med änkan i Slätmon behöver styrkas. [Godegård C/3 a s. 138–155](https://sok.riksarkivet.se/bildvisning/C0015739_00078) · [A I/4 s. 46](https://sok.riksarkivet.se/bildvisning/C0015721_00056)
+De viktigaste öppna frågorna gäller häradsrättens utslag om Christinas lägersman, flyttningen från Rappåsen till Snavlunda och Maria Josefinas faderskap. För Hindrich Brandt behövs ett självständigt belägg för faderskapet. I Godegårds vigselbok 1781–1796 fann jag ingen säker vigsel mellan Anna Jansdotter och Olof Jansson. I Tostebacka står ett överstruket par med namnen Olof Jansson och Anna Jansdotter, men kvinnans födelseår anges som 1749. Sambandet med änkan i Slätmon behöver styrkas. [Godegård C/3 a s. 138–155](https://sok.riksarkivet.se/bildvisning/C0015739_00078) · [A I/4 s. 46](https://sok.riksarkivet.se/bildvisning/C0015721_00056)
 
-I Lerbäck behöver de vuxna barnen följas från födelsehemmen till sina egna hushåll. Äldre led, dödsdatum och föräldrar som ännu saknar egna belägg återstår. 
+I Lerbäck behöver flera vuxna barn följas från födelsehemmen till sina egna hushåll. I Hulta återstår frågan om Lars Jonsson var Carl Fredriks far och vem som tog hand om Carl Fredrik när han var liten. I Godegård behöver Petter 1739 och Elisabeth 1736 följas fram till vigseln 1766. För grenen via Hindrik Hindriksson är faderskapet till Hindrich Brandt avgörande. Uppgifterna om äldre smedssläkter och Pilträd bygger delvis på publicerade släktutredningar och register.

@@ -28,6 +28,16 @@ for (const id of daughters) assert.deepEqual(children(id),[]);
 const parents = id=>links.filter(e=>e.b===id && e.type==='förälder');
 assert.deepEqual(parents(view('betty')).map(e=>e.a).sort(),[view('ane'),view('andreas')].sort());
 assert.equal(parents(view('maj')).find(e=>e.a===view('karl')).status,'öppen');
+// Kontrollera att två namnar och en make inte blir föräldrar genom en felaktig koppling.
+const parentIds = child=>parents(child).map(link=>link.a).sort();
+assert.deepEqual(parentIds(view('astrid')), [view('amanda'),view('ferdinand')].sort());
+assert.deepEqual(parentIds('ana-maria-josefina-andersdotter'), ['ana-sara-andersdotter-i-sanntorp']);
+assert.deepEqual(parentIds('ana-sara-andersdotter-i-sanntorp'), ['ana-anders-andersson','ana-sara-persdotter']);
+assert(nodes.find(node=>node.id==='ana-sara-andersdotter-i-sanntorp').archive.length>0);
+assert.deepEqual(parentIds('ana-sara-persdotter'), []);
+assert.deepEqual(parentIds('ana-peter-pehrsson-i-winnasjon'), []);
+assert.equal(parents(view('amanda')).find(link=>link.a==='ana-carl-gustaf-ersson').status,'öppen');
+assert.equal(parents('ana-magnus-andersson-i-ryttartorp').find(link=>link.a==='ana-anders-mansson-i-ryttartorp').status,'sannolik');
 assert.notEqual(view('anneNelly'),view('annePaulsen'));
 assert(!links.some(e=>e.type==='dna' && [e.a,e.b].includes(view('bengtMyrstad'))));
 for (const [,name] of read('ANGRANSKNING.md').matchAll(/^### (.+)$/gm)) {

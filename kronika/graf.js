@@ -49,6 +49,12 @@ function grafPage() {
   </section>`;
 }
 
+const onPages=location.hostname==='rogeralsing.github.io';
+function grafSourceUrl(url) {
+  return onPages && !url.startsWith('https://')
+    ? 'https://github.com/rogeralsing/slaktkronikan/blob/main/'+url : url;
+}
+
 function setupGraf(leaf, key) {
   const root=leaf.querySelector('.graf'), find=selector=>root.querySelector(selector);
   const canvas=find('canvas'), ctx=canvas.getContext('2d'), reader=find('.graf-reader');
@@ -91,10 +97,8 @@ function setupGraf(leaf, key) {
   const pointers=new Map();
   const posX=x=>(x-cx)*scale+width/2, posY=y=>(y-cy)*scale+height/2;
   const worldX=x=>(x-width/2)/scale+cx, worldY=y=>(y-height/2)/scale+cy;
-  const onPages=location.hostname==='rogeralsing.github.io';
   const source=(url,title)=>{
-    const href=onPages && !url.startsWith('https://')
-      ? 'https://github.com/rogeralsing/slaktkronikan/blob/main/'+url : url;
+    const href=grafSourceUrl(url);
     return `<a href="${safe(href)}" target="_blank" rel="noopener noreferrer">${safe(title)}</a>`;
   };
   function showPerson() {

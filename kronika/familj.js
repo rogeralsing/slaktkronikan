@@ -169,8 +169,52 @@ function biography(id) {
 }
 
 // Varje led upptar en egen rad. Båda fadershypoteserna syns från början.
+panels.ana = id=>{
+  const person = grafData.nodes.find(node=>node.id===id);
+  const evidence = person.evidence.map(text=>`<p>${treeText(text)}</p>`).join('');
+  const images = person.archive.map(([url,label])=>`<a class="source" href="${treeText(url)}"
+    target="_blank" rel="noopener noreferrer"><span>${treeText(label)}</span>${svg('out')}</a>`).join('');
+  return heading('Angranskning',treeText(person.name))+evidence+
+    (images ? '<h3>Riksarkivet</h3>'+images : '')+
+    `<a class="source" href="${treeText(grafSourceUrl(person.review || person.source))}"
+      target="_blank" rel="noopener noreferrer">Hela granskningen ${svg('out')}</a>`;
+};
+
+// Följ föräldrar bakåt. Ett osäkert led påverkar alla anor ovanför det.
+function astridAnor() {
+  const people = new Map(grafData.nodes.map(person=>[person.id,person]));
+  const parents = grafData.links.filter(link=>link.type==='förälder');
+  const root = people.get('astrid');
+  function branch(person, status, inherited) {
+    const links = parents.filter(link=>link.b===person.id);
+    const uncertain = status!=='belagd';
+    const conditional = inherited || uncertain;
+    const mark = status==='öppen' ? 'Möjlig förälder' : status==='sannolik' ? 'Sannolik förälder' : '';
+    const name = treeText(person.name);
+    const label = `<span>${name}</span> ${treeYears(person)} ${mark ? `<em>${mark}</em>` : ''}`;
+    const actions = `<span class="ana-actions">
+      <button data-ana="${person.id}" aria-label="Källor för ${name}">Källor</button>
+      <a href="#graf/${person.id}" aria-label="Visa ${name} i släktgrafen">Graf</a>
+    </span>`;
+    const missing = person.id==='amanda-karlsdotter' || person.id==='ana-maria-josefina-andersdotter'
+      ? '<li class="tree-marked"><div class="tree-row"><em>Far okänd</em></div></li>' : '';
+    const list = links.map(link=>branch(people.get(link.a),link.status,conditional)).join('');
+    const content = list ? `<details ${uncertain ? '' : 'open'}>
+      <summary class="tree-row">${label}</summary><ul>${missing}${list}</ul>
+    </details>` : `<div class="tree-row">${label}</div>`;
+    return `<li class="${conditional ? 'tree-marked' : ''}">${actions}${content}</li>`;
+  }
+  return `<div class="descendants antavla">
+    <a class="quiet" href="#slakttrad">${svg('left')}Släktträd</a>
+    <h1>Astrids anor</h1>
+    <div class="tree-key"><span>Belagt släktled</span><span>Osäker härstamning</span></div>
+    <div class="tree-branches"><ul>${branch(root,'belagd',false)}</ul></div>
+  </div>`;
+}
+
 // Den gamla länken #slakttrad/karl går till samma vy som #slakttrad.
 function ancestry(branch) {
+  if (branch==='astrid') return astridAnor();
   const older=branch==='norge';
   const nodes=[
     // Person, generation från roten, mittkolumn på en skala 0–20, år
@@ -214,6 +258,7 @@ function ancestry(branch) {
   }).join('');
   return `<div class="tree">
     <div class="tree-heading"><h1>Släktträd</h1>
+      <a href="#slakttrad/astrid">${svg('up')}Visa Astrids anor</a>
       <a href="#slakttrad${older?'':'/norge'}">${svg(older?'chev':'up')}${older?'Dölj det äldsta ledet':'Visa Regines och Bernts föräldrar'}</a>
     </div>
     <div class="grove">
@@ -297,7 +342,7 @@ function navigate() {
     filterNames(searchText);
     $('#find').oninput=e=>filterNames(e.target.value);
   }
-  if (view==='slakttrad') {
+  if (view==='slakttrad' && key!=='astrid') {
     familySize.observe($('.canvas'));
     for (const label of leaf.querySelectorAll('.lineage-name,.likeness')) familySize.observe(label);
   }
@@ -320,7 +365,7 @@ leaf.addEventListener('click',e=>{
     ring.innerHTML=familyRing(ring.dataset.family,Number(data.turn));
     ring.querySelector(`[aria-label="${which}"]`).focus({preventScroll:true});
   }
-  for(const key of ['citation','gallery','notice']) if(data[key]) show(key,data[key]);
+  for(const key of ['citation','gallery','notice','ana']) if(data[key]) show(key,data[key]);
   if ('story' in data || 'top' in data) {
     const dest='story' in data?$('.life-story'):leaf;
     dest.focus({preventScroll:true});

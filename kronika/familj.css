@@ -337,8 +337,26 @@ html:not(.reading) {scroll-snap-type:none;scroll-padding-top:0}
 .tree {padding:clamp(16px,2.4svh,42px) 0 42px;text-align:center;overflow:hidden}
 #book .tree h1 {font-size:clamp(44px,min(5vw,6.6svh),76px)}
 .tree-heading a {display:inline-flex;align-items:center;gap:7px;min-height:36px;font:500 17px/1.2 var(--serif);color:var(--russet)}
+.tree-heading a+a {margin-left:24px}
 .tree-heading svg {width:17px}
 .tree-heading a:hover {color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.descendants.antavla {--indent:clamp(14px,2.4vw,32px)}
+.antavla .tree-key {justify-content:flex-start;flex-wrap:wrap}
+.antavla .tree-branches>ul>li {padding-left:0}
+.antavla .tree-branches>ul>li::before,.antavla .tree-branches>ul>li::after {display:none}
+.antavla .tree-row {position:static;display:block;padding:18px 0;min-height:70px;font:600 21px/1.35 var(--serif);overflow-wrap:anywhere}
+.antavla summary.tree-row {display:list-item;cursor:pointer}
+.antavla summary:hover,.antavla .ana-actions :hover {color:var(--russet);text-decoration:underline}
+.antavla .tree-row small {margin-left:8px}
+.antavla .ana-actions {position:relative;z-index:1;float:right;display:flex;gap:14px;align-items:center;margin-left:12px;min-height:70px;color:var(--russet);font:500 15px/1.4 var(--sans)}
+.antavla .ana-actions > * {padding:12px 0}
+@media (max-width:640px) {
+  .tree-heading a+a {margin-left:0}
+  .tree-heading a {display:flex;justify-content:center}
+  .antavla .tree-row {font-size:19px;padding:12px 0}
+  .antavla .ana-actions {flex-direction:column;gap:0;align-items:flex-end}
+  .antavla .ana-actions > * {padding:7px 0}
+}
 .grove {position:relative;margin:clamp(14px,1.9svh,24px) auto 0}
 .horizon {position:absolute;width:55%;height:min(78%,31vw);left:0;object-position:55% center;opacity:.5;pointer-events:none;mix-blend-mode:multiply;mask-image:linear-gradient(transparent,#000 55%,#000 85%,transparent),linear-gradient(to right,#000 28%,transparent 92%);mask-composite:intersect}
 .opposite {left:auto;right:0;transform:scaleX(-1)}
@@ -411,7 +429,8 @@ html:not(.reading) {scroll-snap-type:none;scroll-padding-top:0}
 .compare-portraits [aria-pressed=true] {border-color:var(--russet);color:var(--russet)}
 @media(min-width:960px) {
   .tree-heading {position:relative}
-  .tree-heading a {position:absolute;right:var(--margin);top:50%;transform:translateY(-50%)}
+  .tree-heading a:first-of-type {position:absolute;left:var(--margin);top:50%;transform:translateY(-50%)}
+  .tree-heading a+a {margin-left:0;position:absolute;right:var(--margin);top:50%;transform:translateY(-50%)}
   .tree {padding-top:2svh}
   .tree .canvas {row-gap:clamp(28px,3.8svh,64px)}
 }

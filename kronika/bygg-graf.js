@@ -88,8 +88,8 @@ for (const [a,type,b,status,url,source] of table('KUSINLED.tsv')) {
   connect(a,type,b,status,source,/^https:\/\//.test(url) ? url : '');
 }
 const sections = new Map(read('ANGRANSKNING.md').split(/^### /m).slice(1).map(section=>{
-  const [name,body] = section.split(/\n+/);
-  return [name,body];
+  const [name,...lines] = section.split('\n');
+  return [name,lines.join('\n').split(/^## /m)[0].trim()];
 }));
 const reviewed = table('kronika/graf-anor.tsv');
 const mapped = new Set(reviewed.map(row=>row[1]));
@@ -117,6 +117,19 @@ for (const [id,name,born] of reviewed) {
 for (const [id,,,children,status] of reviewed) {
   for (const child of children.split(' ').filter(Boolean)) {
     connect(id,'förälder',child,status,nodes.get(id).review || nodes.get(id).source);
+  }
+}
+// Gör kyrkboksbilderna tillgängliga även i den fristående antavlan.
+const ancestry = new Set(['astrid']);
+for (const id of ancestry) {
+  const person = nodes.get(id);
+  const text = sections.get(person.name);
+  const images = [...text.matchAll(/\[([^\]]+)\]\((https:\/\/sok\.riksarkivet\.se\/bildvisning\/[^)]+)\)/g)];
+  person.archive = [...new Map(images.map(([,label,url])=>[url,label]))];
+  person.evidence = text.split(/\n+/).map(line=>plain(line.replace(/\[([^\]]+)\]\([^)]+\)/g,'')
+    .replace(/\s*·\s*/g,' '))).filter(Boolean);
+  for (const link of links.values()) {
+    if (link.type==='förälder' && link.b===id) ancestry.add(link.a);
   }
 }
 for (const part of ['familj','hareid','molnes']) {

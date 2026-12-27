@@ -16,6 +16,7 @@ html:not(.reading) {scroll-snap-type:none;scroll-padding-top:0}
   align-items:center;
   justify-content:space-between;
   height:var(--mast);
+  padding:8px 0;
   margin:0 var(--margin);
   border-bottom:1px solid var(--line);
   position:relative;
@@ -27,7 +28,7 @@ html:not(.reading) {scroll-snap-type:none;scroll-padding-top:0}
 #paths button,#paths a,.quiet,.where,.cite {display:inline-flex;align-items:center;gap:9px}
 #paths button,#paths a {position:relative;height:100%}
 #paths [aria-current] {color:var(--russet)}
-#paths [aria-current]::after {content:"";position:absolute;inset:auto 0 -1px;height:2px;background:currentColor}
+#paths [aria-current]::after {content:"";position:absolute;inset:auto 0 -9px;height:2px;background:currentColor}
 #paths svg,.quiet svg,.cite svg,.where svg {width:1.04em;height:1.04em}
 #book h1,#book h2,#book h3 {font-family:var(--display);line-height:1.03;font-weight:600;letter-spacing:-.029em;text-wrap:balance;margin:0}
 #book h1 {font-size:clamp(54px,5.4vw,86px)}

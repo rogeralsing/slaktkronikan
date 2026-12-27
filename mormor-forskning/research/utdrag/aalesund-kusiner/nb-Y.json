@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://api.nb.no/catalog/v1/items/957bd059e4f9ac99f070d2ee21fa26b0/contentfragments?q=%22Raymond%20Carlsen%22",
+    "page": "3",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19510312_69_60_1-1_003_null",
+    "excerpt": "... <em>Raymond Carlsen</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/957bd059e4f9ac99f070d2ee21fa26b0/contentfragments?q=%22Walborg%20Carlsen%22",
+    "page": "3",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19510312_69_60_1-1_003_null",
+    "excerpt": "... <em>Walborg Carlsen.</em> ..."
+  }
+]

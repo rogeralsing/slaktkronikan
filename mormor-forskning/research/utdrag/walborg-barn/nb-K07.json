@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://api.nb.no/catalog/v1/items/6dc902b8f63a532978ce54f39108654a/contentfragments?q=%22Karin%20Carlsen%2014%20februar%201931%22~7",
+    "page": "47",
+    "pageid": "URN:NBN:no-nb_digavis_aftenposten_morgen_1_20071206_148_567_1-2_015_doedsfall",
+    "excerpt": "... <em>Karin Carlsen</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/6dc902b8f63a532978ce54f39108654a/contentfragments?q=%22hustru%20Karin%20Carlsen%22~15",
+    "page": "47",
+    "pageid": "URN:NBN:no-nb_digavis_aftenposten_morgen_1_20071206_148_567_1-2_015_doedsfall",
+    "excerpt": "... <em>hustru,</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/6dc902b8f63a532978ce54f39108654a/contentfragments?q=%22s%C3%B8ster%20Karin%20Carlsen%22~15",
+    "page": "47",
+    "pageid": "URN:NBN:no-nb_digavis_aftenposten_morgen_1_20071206_148_567_1-2_015_doedsfall",
+    "excerpt": "... <em>søster,</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/6dc902b8f63a532978ce54f39108654a/contentfragments?q=%22tante%20Karin%20Carlsen%22",
+    "page": "47",
+    "pageid": "URN:NBN:no-nb_digavis_aftenposten_morgen_1_20071206_148_567_1-2_015_doedsfall",
+    "excerpt": "... <em>tante Karin Carlsen</em> ..."
+  }
+]

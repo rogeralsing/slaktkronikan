@@ -1,0 +1,121 @@
+person_id	avsnitt	född	barn	status
+astrid	Astrid Elvira Ingeborg Karlsson	1899		
+bok-ferdinand	Johan Ferdinand Karlsson	1858	astrid	belagd
+ana-carl-fredric-carlsson	Carl Fredric Carlsson	1827	bok-ferdinand	belagd
+ana-carl-fredrik-olsson	Carl Fredrik Olsson	1801	ana-carl-fredric-carlsson	belagd
+ana-olof-jansson-i-lidan	Olof Jansson i Lidan	1776	ana-carl-fredrik-olsson	belagd
+ana-jan-olofsson-i-lidan	Jan Olofsson i Lidan	1750	ana-olof-jansson-i-lidan	belagd
+ana-katarina-olsdotter-i-lidan	Katarina Olsdotter i Lidan	1752	ana-olof-jansson-i-lidan	belagd
+ana-anna-elisabeth-jansdotter	Anna Elisabeth Jansdotter	1777	ana-carl-fredrik-olsson	belagd
+ana-johan-fredriksson-i-stora-forsa	Johan Fredriksson i Stora Forsa	1751	ana-anna-elisabeth-jansdotter	belagd
+ana-stina-larsdotter-i-stora-forsa	Stina Larsdotter i Stora Forsa	1752	ana-anna-elisabeth-jansdotter	belagd
+ana-fredric-johansson-i-stora-forsa	Fredric Johansson i Stora Forsa		ana-johan-fredriksson-i-stora-forsa	belagd
+ana-anna-andersdotter-i-stora-forsa	Anna Andersdotter i Stora Forsa		ana-johan-fredriksson-i-stora-forsa	belagd
+ana-lars-olofsson-i-berga	Lars Olofsson i Berga		ana-stina-larsdotter-i-stora-forsa	belagd
+ana-elisabet-andersdotter-i-berga	Elisabet Andersdotter i Berga		ana-stina-larsdotter-i-stora-forsa	sannolik
+ana-maja-stina-andersdotter	Maja Stina Andersdotter	1802	ana-carl-fredric-carlsson	belagd
+ana-anders-jansson-i-norra-karra	Anders Jansson i Norra Kärra	1760	ana-maja-stina-andersdotter	belagd
+ana-stina-goransdotter	Stina Göransdotter	1766	ana-maja-stina-andersdotter	belagd
+ana-maria-josefina-andersdotter	Maria Josefina Andersdotter	1832	bok-ferdinand	belagd
+ana-sara-stina-andersdotter	Sara Stina Andersdotter	1806	ana-maria-josefina-andersdotter	belagd
+ana-anders-andersson	Anders Andersson		ana-sara-stina-andersdotter	belagd
+ana-sara-persdotter	Sara Persdotter		ana-sara-stina-andersdotter	belagd
+ana-pehr-pehrsson-i-dammen	Pehr Pehrsson i Dammen	1753	ana-sara-persdotter	öppen
+ana-brita-persdotter-i-dammen	Brita Persdotter i Dammen	1757	ana-sara-persdotter	öppen
+ana-pehr-olofsson-i-dammen	Pehr Olofsson i Dammen	1715	ana-pehr-pehrsson-i-dammen	belagd
+ana-anders-gustaf-olsson	Anders Gustaf Olsson	1815	ana-maria-josefina-andersdotter	öppen
+amanda-karlsdotter	Amanda Karlsdotter	1860	astrid	belagd
+ana-christina-carolina-andersdotter	Christina Carolina Andersdotter	1836	amanda-karlsdotter ana-carl-emil-amandas-aldre-bror	belagd
+ana-anders-pehrsson	Anders Pehrsson	1800	ana-christina-carolina-andersdotter	sannolik
+ana-peter-pehrsson-i-winnasjon	Peter Pehrsson i Winnasjön	1767	ana-anders-pehrsson	belagd
+ana-stina-lisa-ersdotter-i-winnasjon	Stina Lisa Ersdotter i Winnasjön	1771	ana-anders-pehrsson	belagd
+ana-sara-carlsdotter	Sara Carlsdotter	1809	ana-christina-carolina-andersdotter	sannolik
+ana-carl-gustaf-ersson	Carl Gustaf Ersson	1820	amanda-karlsdotter	öppen
+ana-eric-parsson	Eric Pärsson	1794	ana-carl-gustaf-ersson	belagd
+ana-petter-ersson-i-ostra-perstorp	Petter Ersson i Östra Perstorp	1766	ana-eric-parsson	belagd
+ana-eric-nilsson-i-svinnersta-vastergard	Eric Nilsson i Svinnersta Västergård	1735	ana-petter-ersson-i-ostra-perstorp	belagd
+ana-kerstin-persdotter-i-svinnersta-vastergard	Kerstin Persdotter i Svinnersta Västergård	1742	ana-petter-ersson-i-ostra-perstorp	belagd
+ana-anna-jonsdotter-i-snickartorp	Anna Jönsdotter i Snickartorp	1763	ana-eric-parsson	belagd
+ana-jons-andersson-i-guldsmedsboda	Jöns Andersson i Guldsmedsboda	1731	ana-anna-jonsdotter-i-snickartorp	sannolik
+ana-catharina-andersdotter-i-guldsmedsboda	Catharina Andersdotter i Guldsmedsboda	1735	ana-anna-jonsdotter-i-snickartorp	sannolik
+ana-greta-lisa-askerling	Greta Lisa Askerling	1791	ana-carl-gustaf-ersson	belagd
+ana-eric-askerling	Eric Askerling	1746	ana-greta-lisa-askerling	belagd
+ana-maria-kallberg	Maria Källberg	1752	ana-greta-lisa-askerling	belagd
+ana-carl-emil-amandas-aldre-bror	Carl Emil, Amandas äldre bror	1858		
+ana-carl-gustaf-carlsson	Carl Gustaf Carlsson	1835	ana-carl-emil-amandas-aldre-bror	sannolik
+ana-alfred-severin-karlsson	Alfred Severin Karlsson	1884	bok-johnBertil	belagd
+ana-frida-sofia-eugenia-pettersson	Frida Sofia Eugenia Pettersson	1885	bok-johnBertil	belagd
+ana-carl-johan-alfred-karlsson	Carl Johan Alfred Karlsson	1852	ana-alfred-severin-karlsson	belagd
+ana-clara-lovisa-persdotter	Clara Lovisa Persdotter	1849	ana-alfred-severin-karlsson	belagd
+ana-jakob-viktor-pettersson	Jakob Viktor Pettersson	1841	ana-frida-sofia-eugenia-pettersson	belagd
+ana-gustava-charlotta-eklund	Gustava Charlotta Eklund	1848	ana-frida-sofia-eugenia-pettersson	belagd
+ana-anders-petter-eklund	Anders Petter Eklund	1818	ana-gustava-charlotta-eklund	belagd
+ana-eva-lotta-brandt	Eva Lotta Brandt	1822	ana-gustava-charlotta-eklund	belagd
+ana-peter-andersson	Peter Andersson		ana-anders-petter-eklund	öppen
+ana-anna-greta-persdotter	Anna Greta Persdotter	1787	ana-anders-petter-eklund	sannolik
+ana-hindric-brandt	Hindric Brandt	1781	ana-eva-lotta-brandt	belagd
+ana-anna-jansdotter	Anna Jansdotter	1751	ana-hindric-brandt	belagd
+ana-jan-johan-andersson-i-naset	Jan Johan Andersson i Näset		ana-anna-jansdotter	öppen
+ana-anna-pehrsdotter-i-naset-mojlig-mormor-till-hindrich	Anna Pehrsdotter i Näset, möjlig mormor till Hindrich		ana-anna-jansdotter	öppen
+ana-jean-schiloth	Jean Schiloth	1729	ana-hindric-brandt	öppen
+ana-maja-lisa-carlsdotter	Maja Lisa Carlsdotter	1781	ana-eva-lotta-brandt	belagd
+ana-carl-hagbom	Carl Hagbom		ana-maja-lisa-carlsdotter	belagd
+ana-lisa-persdotter	Lisa Persdotter	1756	ana-maja-lisa-carlsdotter	belagd
+ana-johan-pehrsson-mojligen-kempe	Johan Pehrsson, möjligen Kempe		ana-carl-hagbom	öppen
+ana-kerstin-pehrsdotter-i-qviddgolen	Kerstin Pehrsdotter i Qviddgölen		ana-carl-hagbom	öppen
+ana-pehr-hansson-i-kampelandet	Pehr Hansson i Kämpelandet		ana-lisa-persdotter	belagd
+ana-maria-hemmingsdotter-i-kampelandet	Maria Hemmingsdotter i Kämpelandet		ana-lisa-persdotter	belagd
+ana-petter-persson	Petter Persson	1802	ana-jakob-viktor-pettersson	belagd
+ana-petter-persson-fodd-1766	Petter Persson, född 1766	1766	ana-petter-persson	belagd
+ana-peter-carlsson	Peter Carlsson	1739	ana-petter-persson-fodd-1766	belagd
+ana-lisken-johansdotter	Lisken Johansdotter	1737	ana-petter-persson-fodd-1766	belagd
+ana-lisa-jansdotter	Lisa Jansdotter	1765	ana-petter-persson	belagd
+ana-jan-andersson-i-naset	Jan Andersson i Näset		ana-lisa-jansdotter	belagd
+ana-anna-persdotter-i-naset	Anna Persdotter i Näset		ana-lisa-jansdotter	belagd
+ana-maja-andersdotter	Maja Andersdotter	1801	ana-jakob-viktor-pettersson	belagd
+ana-anders-jansson-i-fnasbyn	Anders Jansson i Fnasbyn	1767	ana-maja-andersdotter	belagd
+ana-johan-andersson-i-fnasbyn	Johan Andersson i Fnasbyn		ana-anders-jansson-i-fnasbyn	belagd
+ana-anders-andersson-i-anderstorp	Anders Andersson i Anderstorp		ana-johan-andersson-i-fnasbyn	öppen
+ana-karin-thyrsdotter-i-anderstorp	Karin Thyrsdotter i Anderstorp	1717	ana-johan-andersson-i-fnasbyn	öppen
+ana-karin-larsdotter-i-fnasbyn	Karin Larsdotter i Fnasbyn	1727	ana-anders-jansson-i-fnasbyn	belagd
+ana-stina-eriksdotter-i-fnasbyn	Stina Eriksdotter i Fnasbyn	1766	ana-maja-andersdotter	belagd
+ana-carl-adam-carlsson	Carl Adam Carlsson	1808	ana-carl-johan-alfred-karlsson	sannolik
+ana-carl-gustafsson-i-holmen	Carl Gustafsson i Holmen	1772	ana-sara-carlsdotter	belagd
+ana-magdalena-magnusdotter-i-holmen	Magdalena Magnusdotter i Holmen	1782	ana-sara-carlsdotter	sannolik
+ana-gustaf-gustafsson-i-fallet	Gustaf Gustafsson i Fallet		ana-carl-gustafsson-i-holmen	belagd
+ana-stina-jansdotter-i-fallet	Stina Jansdotter i Fallet		ana-carl-gustafsson-i-holmen	belagd
+ana-magnus-andersson-i-ryttartorp	Magnus Andersson i Ryttartorp	1749	ana-magdalena-magnusdotter-i-holmen	belagd
+ana-anders-martensson-i-ryttartorp	Anders Mårtensson i Ryttartorp		ana-magnus-andersson-i-ryttartorp	öppen
+ana-catharina-matsdotter-i-ryttartorp	Catharina Matsdotter i Ryttartorp	1723	ana-magnus-andersson-i-ryttartorp	belagd
+ana-maria-jonsdotter-i-ryttartorp	Maria Jonsdotter i Ryttartorp	1760	ana-magdalena-magnusdotter-i-holmen	belagd
+ana-peter-larsson-i-askersunds-by	Peter Larsson i Askersunds by		ana-anna-greta-persdotter	öppen
+ana-anna-brita-andersdotter-i-askersunds-by	Anna Brita Andersdotter i Askersunds by		ana-anna-greta-persdotter	belagd
+ana-erik-joakimsson-i-lofallet	Erik Joakimsson i Lofallet		ana-stina-eriksdotter-i-fnasbyn	sannolik
+ana-kerstin-persdotter-i-lofallet	Kerstin Persdotter i Lofallet		ana-stina-eriksdotter-i-fnasbyn	sannolik
+ana-carl-fredrik-larsson	Carl Fredrik Larsson	1778	ana-carl-adam-carlsson	belagd
+ana-stina-jansdotter	Stina Jansdotter	1776	ana-carl-adam-carlsson	belagd
+ana-beata-lotta-carlsdotter	Beata Lotta Carlsdotter	1822	ana-carl-johan-alfred-karlsson	sannolik
+ana-jan-parsson-i-tillefard	Jan Pärsson i Tillefärd	1737	ana-stina-jansdotter	sannolik
+ana-catharina-persdotter-i-tillefard	Catharina Persdotter i Tillefärd	1742	ana-stina-jansdotter	sannolik
+ana-carl-jansson	Carl Jansson	1787	ana-beata-lotta-carlsdotter	belagd
+ana-beata-jansdotter	Beata Jansdotter	1783	ana-beata-lotta-carlsdotter	belagd
+ana-pehr-gustaf-gustafsson	Pehr Gustaf Gustafsson	1815	ana-clara-lovisa-persdotter	sannolik
+ana-gustaf-persson	Gustaf Persson	1766	ana-pehr-gustaf-gustafsson	belagd
+ana-kajsa-andersdotter	Kajsa Andersdotter	1778	ana-pehr-gustaf-gustafsson	belagd
+ana-anders-jonsson-i-norra-nyckelhult	Anders Jönsson i Norra Nyckelhult		ana-kajsa-andersdotter	belagd
+ana-maria-mansdotter-i-norra-nyckelhult	Maria Månsdotter i Norra Nyckelhult	1753	ana-kajsa-andersdotter	belagd
+ana-jons-larsson-i-norra-nyckelhult	Jöns Larsson i Norra Nyckelhult		ana-anders-jonsson-i-norra-nyckelhult	belagd
+ana-cecilia-larsdotter-i-norra-nyckelhult	Cecilia Larsdotter i Norra Nyckelhult	1718	ana-anders-jonsson-i-norra-nyckelhult	belagd
+ana-lars-jonsson-i-ronne	Lars Jönsson i Rönne		ana-jons-larsson-i-norra-nyckelhult	sannolik
+ana-lars-eriksson-i-norra-nyckelhult	Lars Eriksson i Norra Nyckelhult		ana-cecilia-larsdotter-i-norra-nyckelhult	sannolik
+ana-mans-persson-i-sodra-nyckelhult	Måns Persson i Södra Nyckelhult		ana-maria-mansdotter-i-norra-nyckelhult	belagd
+ana-karin-johansdotter	Karin Johansdotter		ana-maria-mansdotter-i-norra-nyckelhult	öppen
+ana-lovisa-carlsdotter	Lovisa Carlsdotter	1816	ana-clara-lovisa-persdotter	sannolik
+ana-carl-mansson	Carl Månsson	1768	ana-lovisa-carlsdotter	belagd
+ana-anna-jansdotter-i-sodra-dalskogen	Anna Jansdotter i Södra Dalskogen	1774	ana-lovisa-carlsdotter	belagd
+ana-magnus-persson-i-sodra-dalskogen	Magnus Persson i Södra Dalskogen		ana-carl-mansson	belagd
+ana-kerstin-larsdotter-i-sodra-dalskogen	Kerstin Larsdotter i Södra Dalskogen	1733	ana-carl-mansson	belagd
+ana-jan-ersson-i-runsala	Jan Ersson i Runsala	1749	ana-beata-jansdotter ana-anna-jansdotter-i-sodra-dalskogen	belagd
+ana-anna-olofsdotter-i-runsala	Anna Olofsdotter i Runsala	1747	ana-beata-jansdotter ana-anna-jansdotter-i-sodra-dalskogen	belagd
+ana-jan-jansson-i-norra-svaldre	Jan Jansson i Norra Svaldre	1743	ana-carl-jansson	belagd
+ana-cajsa-eriksdotter-i-norra-svaldre	Cajsa Eriksdotter i Norra Svaldre	1752	ana-carl-jansson	belagd

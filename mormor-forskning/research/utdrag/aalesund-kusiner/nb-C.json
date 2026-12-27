@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://api.nb.no/catalog/v1/items/c2e777e8daf203705534c61d8dffeb99/contentfragments?q=%22Harald%20%C3%98verland%20Olsen%22",
+    "page": "3",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19360229_54_51_1-1_003_null",
+    "excerpt": "... <em>Harald Øverland Olsen.</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/c2e777e8daf203705534c61d8dffeb99/contentfragments?q=%22Walborg%20Carlsen%22",
+    "page": "3",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19360229_54_51_1-1_003_null",
+    "excerpt": "... <em>Walborg Carlsen,</em> ..."
+  }
+]

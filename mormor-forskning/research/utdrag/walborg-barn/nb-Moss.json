@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://api.nb.no/catalog/v1/items/9fe660e25a0d945fd233bec01ed1f4b3/contentfragments?q=%22Karin%20Carlsen%20stud%20real%22~12",
+    "page": "4",
+    "pageid": "URN:NBN:no-nb_digavis_mossavis_null_null_19570813_83_184_1-1_004_null",
+    "excerpt": "... <em>Karin Carlsen,</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/9fe660e25a0d945fd233bec01ed1f4b3/contentfragments?q=%22Karin%20Carlsen%20Moss%22~12",
+    "page": "4",
+    "pageid": "URN:NBN:no-nb_digavis_mossavis_null_null_19570813_83_184_1-1_004_null",
+    "excerpt": "... <em>Karin Carlsen,</em> ..."
+  }
+]

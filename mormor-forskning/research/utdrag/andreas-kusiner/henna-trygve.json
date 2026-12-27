@@ -1,0 +1,29 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://api.nb.no/catalog/v1/items/3baadc03edc3e9e9d0a5d30c50f69b7c/contentfragments?q=%22Henna%20Kvalsvik%20Trygve%22~30"
+    }
+  },
+  "contentFragments": [
+    {
+      "_links": {
+        "thumbnail_custom": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19691104_87_256_1-1_013_null/full/{width},{height}/0/native.jpg",
+          "templated": true
+        },
+        "thumbnail_large": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19691104_87_256_1-1_013_null/full/0,200/0/native.jpg"
+        },
+        "thumbnail_medium": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19691104_87_256_1-1_013_null/full/0,128/0/native.jpg"
+        },
+        "thumbnail_small": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19691104_87_256_1-1_013_null/full/0,64/0/native.jpg"
+        }
+      },
+      "pageNumber": "13",
+      "pageid": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19691104_87_256_1-1_013_null",
+      "text": "... <em>Henna Kvalsvik</em> ..."
+    }
+  ]
+}

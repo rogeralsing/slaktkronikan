@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://api.nb.no/catalog/v1/items/355e847e3c9b65cc97131e4a7a369ce1/contentfragments?q=%22kj%C3%A6re%20mor%20og%20svigermor%20Walborg%20Carlsen%22",
+    "page": "9",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770608_95_128_1-1_009_null",
+    "excerpt": "... <em>kjære mor og svigermor Walborg Carlsen</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/355e847e3c9b65cc97131e4a7a369ce1/contentfragments?q=%22Walborg%20Carlsen%20f%20Olsen%22",
+    "page": "9",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770608_95_128_1-1_009_null",
+    "excerpt": "... <em>Walborg Carlsen f. Olsen</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/355e847e3c9b65cc97131e4a7a369ce1/contentfragments?q=%22Walborg%20Carlsen%20f%22",
+    "page": "9",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770608_95_128_1-1_009_null",
+    "excerpt": "... <em>Walborg Carlsen f.</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/355e847e3c9b65cc97131e4a7a369ce1/contentfragments?q=%22Walborg%20Carlsen%20f.%20Olsen%22",
+    "page": "9",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770608_95_128_1-1_009_null",
+    "excerpt": "... <em>Walborg Carlsen f. Olsen</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/355e847e3c9b65cc97131e4a7a369ce1/contentfragments?q=%22kj%C3%A6re%20mor%20og%20svigermor%20Walborg%20Carlsen%20f%20Olsen%22",
+    "page": "9",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770608_95_128_1-1_009_null",
+    "excerpt": "... <em>kjære mor og svigermor Walborg Carlsen f. Olsen</em> ..."
+  }
+]

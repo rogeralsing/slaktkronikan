@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://api.nb.no/catalog/v1/items/b0537a0914e8e76386d8beeb85788f7a/contentfragments?q=%22onkel%20Johan%20A%20Baardsen%22",
+    "page": "3",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19360228_54_50_1-1_003_null",
+    "excerpt": "... <em>onkel Johan A. Baardsen</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/b0537a0914e8e76386d8beeb85788f7a/contentfragments?q=%22Harald%20%C3%98verland%20Olsen%22",
+    "page": "3",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19360228_54_50_1-1_003_null",
+    "excerpt": "... <em>Harald Øverland Olsen.</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/b0537a0914e8e76386d8beeb85788f7a/contentfragments?q=%22Walborg%20Carlsen%22",
+    "page": "3",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19360228_54_50_1-1_003_null",
+    "excerpt": "... <em>Walborg Carlsen,</em> ..."
+  }
+]

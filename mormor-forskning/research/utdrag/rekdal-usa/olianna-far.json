@@ -1,0 +1,29 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://api.nb.no/catalog/v1/items/db7a7dc529829e6ab74090f842e037d6/contentfragments?q=%22kj%C3%A6re%20mann%20v%C3%A5r%20gode%20far%22"
+    }
+  },
+  "contentFragments": [
+    {
+      "_links": {
+        "thumbnail_custom": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_romsdalsbudstikke_null_null_19411203_98_279_1-1_003_null/full/{width},{height}/0/native.jpg",
+          "templated": true
+        },
+        "thumbnail_large": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_romsdalsbudstikke_null_null_19411203_98_279_1-1_003_null/full/0,200/0/native.jpg"
+        },
+        "thumbnail_medium": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_romsdalsbudstikke_null_null_19411203_98_279_1-1_003_null/full/0,128/0/native.jpg"
+        },
+        "thumbnail_small": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_romsdalsbudstikke_null_null_19411203_98_279_1-1_003_null/full/0,64/0/native.jpg"
+        }
+      },
+      "pageNumber": "3",
+      "pageid": "URN:NBN:no-nb_digavis_romsdalsbudstikke_null_null_19411203_98_279_1-1_003_null",
+      "text": "... <em>kjære mann, vår gode far,</em> ..."
+    }
+  ]
+}

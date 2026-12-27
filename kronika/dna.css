@@ -85,6 +85,8 @@
 .dna-end>span {font:500 1rem/1.1 var(--sans);color:var(--ink);min-height:0!important;padding:7px 10px;background:#e3e7d8;border-radius:4px}
 .dna-key {margin:18px auto 0;font-size:.95rem;color:var(--russet)}
 .dna-range {border-top:1px solid var(--line);margin-top:24px;padding-top:16px;display:flex;gap:14%;font:500 1rem/1.35 var(--sans);color:var(--sage)}
+.dna .dna-next {margin-top:24px}
+.dna .dna-next p {margin:6px 0 0}
 .dna-range b {display:block;font:600 1.7rem/1.2 var(--display);color:var(--ink)}
 .dna-stat {margin:0 auto 36px;max-width:820px}
 .dna-plot {margin-top:24px}
@@ -121,6 +123,7 @@
   .dna-start {padding-top:32px!important}
   .dna-pair::before {inset:-16% -4%}
   .dna-choices {display:grid;grid-template-columns:repeat(2,1fr)}
+  .dna-choices button[data-model]:last-child:nth-child(odd) {grid-column:1/-1}
   .dna-stat .dna-choices {grid-template-columns:repeat(3,1fr);gap:4px}
   .dna-stat .dna-choices button {padding:8px 0;font-size:clamp(.93rem,3.8vw,1.06rem)}
   .dna-bar {grid-template-columns:35% auto 60px;font-size:1.08rem}
@@ -154,3 +157,12 @@
   #paths a[href="#start"] {display:none}
   .mast:has(#paths a) #paths {gap:4vw;white-space:nowrap}
 }
+
+.dna-copy .dna-coverage {margin:1.1em 0;table-layout:fixed}
+.dna-copy .dna-coverage :is(th,td) {text-align:center;overflow-wrap:anywhere;vertical-align:middle}
+.dna-copy .dna-coverage :is(th,td):first-child {width:40%;text-align:left}
+.dna-coverage .known-path,.dna .dna-both {color:var(--ink)}
+.dna-coverage .open-path {font-style:italic;color:var(--russet)}
+.dna-coverage tr:nth-child(-n+2) td {background:rgba(134,148,101,.115)}
+.dna-copy.dna-private h3 {margin-top:1.5em}
+.dna .dna-both {border-inline-start:2px solid var(--gold);padding-left:1em}

@@ -1,0 +1,352 @@
+urval,golv,synlighet,modell,antal,inom20,inom30,inom40,inom50,omgang0_30,omgang1_30,omgang2_30,omgang3_30,omgang4_30,omgang5_30,omgang6_30,omgang7_30,omgang8_30,omgang9_30
+Huvud,0,Alla,Karl,20000,8,44,214,717,2,4,7,2,6,2,5,9,2,5
+Utan Kristin,0,Alla,Karl,20000,16,74,253,720,8,9,8,7,13,3,7,9,3,7
+Utan Lill,0,Alla,Karl,20000,20,89,344,998,10,6,9,8,14,6,9,10,8,9
+Utan Lill,0,Minst en,Karl,13001,18,86,328,958,10,6,9,8,13,6,9,9,8,8
+Utan Kjell Arne,0,Alla,Karl,20000,34,125,406,1115,13,14,17,13,18,11,11,10,6,12
+Utan Turid,0,Alla,Karl,20000,8,44,185,564,5,2,4,5,4,1,6,7,4,6
+Utan Barbara,0,Alla,Karl,20000,21,93,316,919,6,7,12,7,11,9,11,12,9,9
+Barbara ensam,0,Alla,Karl,20000,5147,8084,11058,14153,851,835,821,794,777,803,818,852,757,776
+Barbara ensam,0,Minst en,Karl,19996,5147,8084,11058,14153,851,835,821,794,777,803,818,852,757,776
+Barbara ensam,0,Alla avlästa,Karl,19872,5147,8084,11058,14152,851,835,821,794,777,803,818,852,757,776
+Med Audun,0,Alla,Karl,20000,1,12,82,375,0,1,2,1,1,1,3,0,0,3
+Med Silje,0,Alla,Karl,20000,6,45,219,757,2,5,7,3,6,2,6,6,2,6
+Med Line,0,Alla,Karl,20000,11,64,305,1010,5,9,10,7,6,5,4,11,4,3
+Per person,0,Alla,Karl,20000,0,2,14,69,0,0,1,1,0,0,0,0,0,0
+Per syster,0,Alla,Karl,20000,0,2,28,140,0,0,1,0,0,0,0,1,0,0
+Per mätvärde,0,Alla,Karl,20000,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+Huvud,6,Alla,Karl,20000,1,22,121,431,1,2,3,2,3,1,3,3,2,2
+Utan Kristin,6,Alla,Karl,20000,9,38,142,462,6,5,5,3,6,2,1,3,4,3
+Utan Lill,6,Alla,Karl,20000,9,54,208,633,4,3,6,6,9,5,5,8,3,5
+Utan Lill,6,Minst en,Karl,11502,8,51,198,598,4,3,6,6,8,5,5,7,3,4
+Utan Kjell Arne,6,Alla,Karl,20000,19,70,262,746,5,7,11,10,10,7,5,6,3,6
+Utan Turid,6,Alla,Karl,20000,4,23,106,361,3,2,2,3,2,1,2,4,3,1
+Utan Barbara,6,Alla,Karl,20000,9,44,199,588,3,3,4,2,7,6,4,3,7,5
+Barbara ensam,6,Alla,Karl,20000,4205,6765,9664,12729,716,712,687,653,645,662,658,725,633,674
+Barbara ensam,6,Minst en,Karl,19983,4205,6765,9664,12729,716,712,687,653,645,662,658,725,633,674
+Barbara ensam,6,Alla avlästa,Karl,19667,4205,6765,9664,12728,716,712,687,653,645,662,658,725,633,674
+Med Audun,6,Alla,Karl,20000,0,3,36,205,0,1,1,1,0,0,0,0,0,0
+Med Silje,6,Alla,Karl,20000,1,20,113,441,2,1,2,2,3,1,3,1,2,3
+Med Line,6,Alla,Karl,20000,3,30,164,586,2,5,4,3,3,2,1,5,3,2
+Per person,6,Alla,Karl,20000,0,1,4,32,0,0,0,1,0,0,0,0,0,0
+Per syster,6,Alla,Karl,20000,0,1,12,75,0,0,1,0,0,0,0,0,0,0
+Per mätvärde,6,Alla,Karl,20000,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Huvud,8,Alla,Karl,20000,2,12,75,298,1,1,0,2,1,1,2,0,1,3
+Utan Kristin,8,Alla,Karl,20000,5,21,96,329,1,5,3,2,3,1,0,1,3,2
+Utan Lill,8,Alla,Karl,20000,3,35,148,466,2,1,5,4,8,3,3,5,2,2
+Utan Lill,8,Minst en,Karl,11276,3,32,142,444,2,1,5,4,7,3,3,4,2,1
+Utan Kjell Arne,8,Alla,Karl,20000,12,48,190,570,5,4,6,9,6,5,3,4,0,6
+Utan Turid,8,Alla,Karl,20000,2,16,66,260,3,1,0,2,1,1,1,3,2,2
+Utan Barbara,8,Alla,Karl,20000,9,29,136,432,2,3,1,2,4,4,3,0,4,6
+Barbara ensam,8,Alla,Karl,20000,3617,5966,8771,11755,620,647,600,586,565,582,586,633,544,603
+Barbara ensam,8,Minst en,Karl,19977,3617,5966,8771,11755,620,647,600,586,565,582,586,633,544,603
+Barbara ensam,8,Alla avlästa,Karl,19608,3617,5966,8771,11755,620,647,600,586,565,582,586,633,544,603
+Med Audun,8,Alla,Karl,20000,0,2,26,143,0,1,0,1,0,0,0,0,0,0
+Med Silje,8,Alla,Karl,20000,1,13,68,306,1,1,0,2,3,1,2,0,1,2
+Med Line,8,Alla,Karl,20000,3,13,110,417,2,2,0,1,1,0,1,3,1,2
+Per person,8,Alla,Karl,20000,0,1,2,22,0,0,0,1,0,0,0,0,0,0
+Per syster,8,Alla,Karl,20000,0,0,8,51,0,0,0,0,0,0,0,0,0,0
+Per mätvärde,8,Alla,Karl,20000,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Huvud,0,Minst en,Karl,8199,8,38,189,605,2,3,6,2,6,2,5,7,1,4
+Utan Kristin,0,Minst en,Karl,9455,16,73,243,691,8,9,7,7,13,3,7,9,3,7
+Utan Kjell Arne,0,Minst en,Karl,9492,33,121,363,969,13,14,16,13,18,10,11,9,6,11
+Utan Turid,0,Minst en,Karl,9308,8,39,170,510,5,2,4,5,3,1,5,5,3,6
+Utan Barbara,0,Minst en,Karl,8201,20,80,277,774,5,6,10,6,11,8,10,10,6,8
+Med Audun,0,Minst en,Karl,6226,1,10,69,310,0,1,2,0,0,1,3,0,0,3
+Med Silje,0,Minst en,Karl,3567,3,30,131,392,2,2,4,2,4,2,4,4,1,5
+Med Line,0,Minst en,Karl,7132,11,56,246,774,5,8,9,6,5,5,4,10,2,2
+Per person,0,Minst en,Karl,8199,0,2,14,69,0,0,1,1,0,0,0,0,0,0
+Per syster,0,Minst en,Karl,8199,0,2,26,121,0,0,1,0,0,0,0,1,0,0
+Per mätvärde,0,Minst en,Karl,8199,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+Huvud,6,Minst en,Karl,6892,1,21,103,352,1,1,3,2,3,1,3,3,2,2
+Utan Kristin,6,Minst en,Karl,8198,9,38,137,438,6,5,5,3,6,2,1,3,4,3
+Utan Kjell Arne,6,Minst en,Karl,8329,19,67,232,629,5,7,11,9,9,6,5,6,3,6
+Utan Turid,6,Minst en,Karl,8177,4,22,95,321,3,2,2,3,2,1,2,3,3,1
+Utan Barbara,6,Minst en,Karl,6897,8,40,170,484,3,2,3,2,7,5,4,3,6,5
+Med Audun,6,Minst en,Karl,4913,0,2,29,161,0,1,1,0,0,0,0,0,0,0
+Med Silje,6,Minst en,Karl,2848,1,15,62,219,2,0,1,1,2,1,2,1,2,3
+Med Line,6,Minst en,Karl,5790,3,28,135,428,2,4,4,3,3,2,1,5,2,2
+Per person,6,Minst en,Karl,6892,0,1,4,32,0,0,0,1,0,0,0,0,0,0
+Per syster,6,Minst en,Karl,6892,0,1,11,65,0,0,1,0,0,0,0,0,0,0
+Per mätvärde,6,Minst en,Karl,6892,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Huvud,8,Minst en,Karl,6711,2,12,66,250,1,1,0,2,1,1,2,0,1,3
+Utan Kristin,8,Minst en,Karl,8034,5,21,93,314,1,5,3,2,3,1,0,1,3,2
+Utan Kjell Arne,8,Minst en,Karl,8155,12,45,168,486,5,4,6,7,5,5,3,4,0,6
+Utan Turid,8,Minst en,Karl,8023,2,15,56,228,3,1,0,2,1,1,1,2,2,2
+Utan Barbara,8,Minst en,Karl,6717,8,27,117,360,2,2,1,2,4,3,3,0,4,6
+Med Audun,8,Minst en,Karl,4741,0,1,21,112,0,1,0,0,0,0,0,0,0,0
+Med Silje,8,Minst en,Karl,2772,1,9,42,166,1,0,0,1,2,1,1,0,1,2
+Med Line,8,Minst en,Karl,5605,3,13,88,315,2,2,0,1,1,0,1,3,1,2
+Per person,8,Minst en,Karl,6711,0,1,2,22,0,0,0,1,0,0,0,0,0,0
+Per syster,8,Minst en,Karl,6711,0,0,7,41,0,0,0,0,0,0,0,0,0,0
+Per mätvärde,8,Minst en,Karl,6711,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Utan Kjell Arne,0,Alla avlästa,Karl,2875,26,98,281,678,8,12,15,8,13,7,10,9,5,11
+Utan Kjell Arne,6,Alla avlästa,Karl,2155,15,56,181,437,4,6,11,5,7,5,3,6,3,6
+Utan Kjell Arne,8,Alla avlästa,Karl,2064,10,38,132,337,4,3,6,4,4,4,3,4,0,6
+Huvud,0,Alla avlästa,Karl,1862,6,26,136,372,1,2,4,1,4,0,3,6,1,4
+Utan Kristin,0,Alla avlästa,Karl,2920,14,64,214,571,7,7,6,7,12,2,7,8,3,5
+Utan Lill,0,Alla avlästa,Karl,5181,17,80,294,789,10,6,7,8,12,6,8,7,8,8
+Utan Turid,0,Alla avlästa,Karl,2827,7,28,129,372,4,1,2,4,2,0,3,4,2,6
+Utan Barbara,0,Alla avlästa,Karl,1873,13,55,189,458,4,5,7,4,7,4,5,7,6,6
+Med Audun,0,Alla avlästa,Karl,1465,1,7,51,200,0,1,1,0,0,0,2,0,0,3
+Med Line,0,Alla avlästa,Karl,1238,5,29,150,369,2,4,3,4,3,2,3,5,1,2
+Per person,0,Alla avlästa,Karl,1862,0,2,11,64,0,0,1,1,0,0,0,0,0,0
+Per syster,0,Alla avlästa,Karl,1862,0,2,20,93,0,0,1,0,0,0,0,1,0,0
+Per mätvärde,0,Alla avlästa,Karl,1862,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+Huvud,6,Alla avlästa,Karl,1264,1,15,70,213,0,1,2,1,2,0,2,3,2,2
+Utan Kristin,6,Alla avlästa,Karl,2172,5,30,116,344,5,3,4,3,6,1,1,3,3,1
+Utan Lill,6,Alla avlästa,Karl,3867,8,45,174,480,4,3,4,6,7,4,4,6,3,4
+Utan Turid,6,Alla avlästa,Karl,2151,4,17,71,224,2,1,1,3,1,1,2,3,2,1
+Utan Barbara,6,Alla avlästa,Karl,1282,5,24,109,283,1,2,2,1,4,1,2,3,5,3
+Med Audun,6,Alla avlästa,Karl,926,0,2,19,96,0,1,1,0,0,0,0,0,0,0
+Med Line,6,Alla avlästa,Karl,779,1,15,79,203,0,3,2,1,2,1,1,2,1,2
+Per person,6,Alla avlästa,Karl,1264,0,1,3,29,0,0,0,1,0,0,0,0,0,0
+Per syster,6,Alla avlästa,Karl,1264,0,1,7,46,0,0,1,0,0,0,0,0,0,0
+Per mätvärde,6,Alla avlästa,Karl,1264,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Huvud,8,Alla avlästa,Karl,1191,2,9,46,154,0,1,0,1,1,0,2,0,1,3
+Utan Kristin,8,Alla avlästa,Karl,2053,4,15,77,254,0,3,3,2,3,0,0,1,2,1
+Utan Lill,8,Alla avlästa,Karl,3698,3,29,125,365,2,1,4,4,6,3,2,4,2,1
+Utan Turid,8,Alla avlästa,Karl,2057,2,13,39,156,2,0,0,2,1,1,1,2,2,2
+Utan Barbara,8,Alla avlästa,Karl,1212,5,16,76,216,1,2,0,1,2,0,2,0,4,4
+Med Audun,8,Alla avlästa,Karl,864,0,1,14,64,0,1,0,0,0,0,0,0,0,0
+Med Line,8,Alla avlästa,Karl,727,2,9,49,157,0,2,0,0,1,0,1,2,1,2
+Per person,8,Alla avlästa,Karl,1191,0,1,2,20,0,0,0,1,0,0,0,0,0,0
+Per syster,8,Alla avlästa,Karl,1191,0,0,5,32,0,0,0,0,0,0,0,0,0,0
+Per mätvärde,8,Alla avlästa,Karl,1191,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Med Silje,0,Alla avlästa,Karl,442,2,13,57,144,0,1,1,2,1,0,3,2,0,3
+Med Silje,6,Alla avlästa,Karl,281,1,6,21,72,0,0,0,1,1,0,2,0,0,2
+Med Silje,8,Alla avlästa,Karl,267,0,4,15,57,0,0,0,1,1,0,1,0,0,1
+Huvud,0,Alla,Bror,20000,371,1285,3096,5788,131,141,134,124,136,131,113,125,115,135
+Huvud,0,Minst en,Bror,15960,351,1209,2883,5263,122,134,129,112,130,119,108,118,110,127
+Utan Kristin,0,Alla,Bror,20000,246,856,2049,3968,89,86,82,73,88,74,82,91,94,97
+Utan Kristin,0,Minst en,Bror,16370,245,851,2030,3908,89,86,82,73,87,73,82,90,93,96
+Utan Lill,0,Alla,Bror,20000,436,1340,3079,5537,126,139,137,118,135,121,137,141,135,151
+Utan Lill,0,Minst en,Bror,18669,433,1330,3048,5459,124,139,137,116,134,119,137,141,135,148
+Utan Kjell Arne,0,Alla,Bror,20000,357,1196,2772,5071,127,128,127,117,136,124,106,108,108,115
+Utan Kjell Arne,0,Minst en,Bror,16366,343,1134,2604,4702,118,125,119,110,131,116,102,101,102,110
+Utan Turid,0,Alla,Bror,20000,248,895,2186,4363,93,102,103,82,95,83,86,81,82,88
+Utan Turid,0,Minst en,Bror,16267,237,848,2052,4032,88,98,98,78,92,75,82,74,78,85
+Utan Barbara,0,Alla,Bror,20000,1283,3017,5661,8929,286,325,321,296,304,294,283,302,310,296
+Utan Barbara,0,Minst en,Bror,15960,1224,2845,5254,8087,266,312,307,275,292,270,268,285,292,278
+Barbara ensam,0,Alla,Bror,20000,6137,8852,11242,13258,896,892,901,882,883,871,880,874,872,901
+Barbara ensam,0,Minst en,Bror,20000,6137,8852,11242,13258,896,892,901,882,883,871,880,874,872,901
+Barbara ensam,0,Alla avlästa,Bror,20000,6137,8852,11242,13258,896,892,901,882,883,871,880,874,872,901
+Med Audun,0,Alla,Bror,20000,232,913,2517,5215,104,95,94,85,100,97,80,98,76,84
+Med Audun,0,Minst en,Bror,14845,211,838,2286,4609,97,87,88,74,91,87,73,92,72,77
+Med Silje,0,Alla,Bror,20000,393,1382,3288,6145,130,151,147,123,144,151,122,134,135,145
+Med Line,0,Alla,Bror,20000,505,1645,3770,6743,168,165,184,162,175,163,158,168,154,148
+Med Line,0,Minst en,Bror,15573,469,1513,3411,5937,152,152,169,148,159,146,150,154,142,141
+Per person,0,Alla,Bror,20000,14,88,347,1088,9,8,12,7,12,10,7,4,8,11
+Per person,0,Minst en,Bror,15960,14,88,347,1088,9,8,12,7,12,10,7,4,8,11
+Per syster,0,Alla,Bror,20000,6,79,419,1411,7,8,13,8,8,9,9,5,4,8
+Per syster,0,Minst en,Bror,15960,6,75,383,1307,7,8,13,8,8,9,8,4,3,7
+Per mätvärde,0,Alla,Bror,20000,0,0,8,37,0,0,0,0,0,0,0,0,0,0
+Per mätvärde,0,Minst en,Bror,15960,0,0,8,37,0,0,0,0,0,0,0,0,0,0
+Huvud,6,Alla,Bror,20000,288,1073,2606,5165,101,119,113,104,106,114,91,104,102,119
+Huvud,6,Minst en,Bror,14772,266,1006,2388,4619,95,110,109,95,103,106,86,96,97,109
+Utan Kristin,6,Alla,Bror,20000,215,723,1786,3567,71,70,78,65,74,73,70,72,67,83
+Utan Kristin,6,Minst en,Bror,15333,212,716,1759,3485,71,69,77,65,72,72,69,72,66,83
+Utan Lill,6,Alla,Bror,20000,369,1171,2696,5128,105,123,123,97,117,122,109,115,126,134
+Utan Lill,6,Minst en,Bror,17919,366,1161,2660,5011,104,123,123,97,116,120,108,114,125,131
+Utan Kjell Arne,6,Alla,Bror,20000,312,1032,2460,4731,99,110,117,108,105,105,86,107,95,100
+Utan Kjell Arne,6,Minst en,Bror,15380,297,973,2286,4322,92,105,106,102,102,99,82,97,91,97
+Utan Turid,6,Alla,Bror,20000,215,734,1890,3839,67,78,86,69,73,71,75,64,70,81
+Utan Turid,6,Minst en,Bror,15280,204,699,1755,3509,64,73,83,66,70,67,70,59,69,78
+Utan Barbara,6,Alla,Bror,20000,862,2238,4345,7334,217,239,236,216,224,228,204,216,232,226
+Utan Barbara,6,Minst en,Bror,14772,805,2082,3954,6511,199,221,225,199,216,209,191,200,215,207
+Barbara ensam,6,Alla,Bror,20000,6944,9883,12325,14359,984,994,1012,985,980,981,970,1006,973,998
+Barbara ensam,6,Minst en,Bror,20000,6944,9883,12325,14359,984,994,1012,985,980,981,970,1006,973,998
+Barbara ensam,6,Alla avlästa,Bror,19994,6944,9883,12325,14359,984,994,1012,985,980,981,970,1006,973,998
+Med Audun,6,Alla,Bror,20000,173,667,1979,4430,68,79,65,57,70,80,58,69,61,60
+Med Audun,6,Minst en,Bror,13275,156,604,1770,3792,64,69,63,48,67,71,47,63,58,54
+Med Silje,6,Alla,Bror,20000,298,1113,2744,5429,106,124,120,92,110,136,92,104,113,116
+Med Line,6,Alla,Bror,20000,413,1398,3298,6200,133,143,151,141,138,149,133,146,129,135
+Med Line,6,Minst en,Bror,14230,365,1259,2910,5313,116,129,136,128,125,135,127,129,115,119
+Per person,6,Alla,Bror,20000,13,61,255,842,4,2,9,6,11,6,5,3,11,4
+Per person,6,Minst en,Bror,14772,13,61,255,842,4,2,9,6,11,6,5,3,11,4
+Per syster,6,Alla,Bror,20000,2,50,346,1182,4,6,9,2,6,9,6,2,2,4
+Per syster,6,Minst en,Bror,14772,2,48,321,1078,4,5,9,2,6,9,6,2,2,3
+Per mätvärde,6,Alla,Bror,20000,0,0,4,27,0,0,0,0,0,0,0,0,0,0
+Per mätvärde,6,Minst en,Bror,14772,0,0,4,27,0,0,0,0,0,0,0,0,0,0
+Huvud,8,Alla,Bror,20000,244,887,2268,4610,88,93,86,82,86,103,71,86,90,102
+Huvud,8,Minst en,Bror,14573,228,833,2085,4137,84,86,84,74,82,94,67,81,86,95
+Utan Kristin,8,Alla,Bror,20000,191,625,1572,3168,61,55,64,60,69,69,57,64,61,65
+Utan Kristin,8,Minst en,Bror,15163,189,619,1550,3099,61,55,63,58,67,68,57,64,61,65
+Utan Lill,8,Alla,Bror,20000,296,1043,2423,4724,95,115,108,91,102,113,88,102,115,114
+Utan Lill,8,Minst en,Bror,17782,294,1034,2399,4631,95,115,108,91,99,111,87,102,114,112
+Utan Kjell Arne,8,Alla,Bror,20000,258,919,2249,4355,89,103,102,94,90,93,76,88,95,89
+Utan Kjell Arne,8,Minst en,Bror,15206,248,870,2089,4001,84,99,94,89,87,90,72,80,90,85
+Utan Turid,8,Alla,Bror,20000,184,624,1678,3431,63,65,68,57,64,63,57,52,65,70
+Utan Turid,8,Minst en,Bror,15117,174,593,1557,3138,59,60,66,53,62,61,54,48,64,66
+Utan Barbara,8,Alla,Bror,20000,677,1777,3586,6290,180,188,182,166,179,187,155,166,196,178
+Utan Barbara,8,Minst en,Bror,14573,638,1662,3272,5608,167,174,176,154,173,169,146,156,181,166
+Barbara ensam,8,Alla,Bror,20000,7342,10394,12913,14984,1028,1046,1053,1049,1032,1030,1028,1046,1032,1050
+Barbara ensam,8,Minst en,Bror,20000,7342,10394,12913,14984,1028,1046,1053,1049,1032,1030,1028,1046,1032,1050
+Barbara ensam,8,Alla avlästa,Bror,19993,7342,10394,12913,14984,1028,1046,1053,1049,1032,1030,1028,1046,1032,1050
+Med Audun,8,Alla,Bror,20000,135,527,1641,3846,56,56,59,48,49,64,40,58,51,46
+Med Audun,8,Minst en,Bror,13015,122,476,1469,3327,56,48,56,39,45,56,32,54,47,43
+Med Silje,8,Alla,Bror,20000,245,901,2366,4815,92,97,83,78,88,116,77,86,95,89
+Med Line,8,Alla,Bror,20000,359,1189,2979,5669,110,122,120,114,119,132,112,124,117,119
+Med Line,8,Minst en,Bror,13998,328,1082,2642,4878,98,111,112,103,107,118,107,115,103,108
+Per person,8,Alla,Bror,20000,7,56,193,669,3,2,8,6,9,8,5,4,9,2
+Per person,8,Minst en,Bror,14573,7,56,193,669,3,2,8,6,9,8,5,4,9,2
+Per syster,8,Alla,Bror,20000,2,54,303,1021,2,4,7,5,9,11,4,3,7,2
+Per syster,8,Minst en,Bror,14573,2,52,283,929,2,3,7,5,8,11,4,3,7,2
+Per mätvärde,8,Alla,Bror,20000,0,0,3,20,0,0,0,0,0,0,0,0,0,0
+Per mätvärde,8,Minst en,Bror,14573,0,0,3,20,0,0,0,0,0,0,0,0,0,0
+Utan Lill,0,Alla avlästa,Bror,13687,415,1236,2794,4847,116,130,129,113,121,113,126,129,121,138
+Utan Lill,6,Alla avlästa,Bror,11702,347,1065,2365,4292,98,110,116,94,103,111,100,103,114,116
+Utan Lill,8,Alla avlästa,Bror,11340,279,953,2140,4025,89,104,102,89,88,104,81,93,102,101
+Utan Kjell Arne,0,Alla avlästa,Bror,9605,279,909,2046,3523,96,96,99,82,104,98,89,74,85,86
+Huvud,0,Alla avlästa,Bror,8435,293,920,2105,3620,97,96,101,82,101,99,90,85,82,87
+Utan Kristin,0,Alla avlästa,Bror,9654,232,791,1823,3336,79,80,76,69,82,71,76,85,84,89
+Utan Turid,0,Alla avlästa,Bror,9476,205,690,1615,3041,72,74,82,55,77,68,76,57,65,64
+Utan Barbara,0,Alla avlästa,Bror,8435,982,2184,3840,5584,208,229,236,210,227,223,204,216,222,209
+Med Audun,0,Alla avlästa,Bror,7862,175,644,1671,3152,76,59,66,50,73,75,61,67,58,59
+Med Line,0,Alla avlästa,Bror,7448,334,1008,2138,3502,102,99,110,99,112,108,98,101,89,90
+Per person,0,Alla avlästa,Bror,8435,14,86,330,997,9,8,12,7,11,10,7,4,8,10
+Per syster,0,Alla avlästa,Bror,8435,4,64,311,989,5,5,12,7,7,9,7,3,3,6
+Per mätvärde,0,Alla avlästa,Bror,8435,0,0,8,37,0,0,0,0,0,0,0,0,0,0
+Huvud,6,Alla avlästa,Bror,6626,207,736,1650,2922,73,73,87,73,73,83,67,66,64,77
+Utan Kristin,6,Alla avlästa,Bror,7940,195,650,1544,2865,66,61,72,60,64,68,65,67,54,73
+Utan Kjell Arne,6,Alla avlästa,Bror,7983,244,760,1722,3084,76,76,90,80,76,80,63,70,76,73
+Utan Turid,6,Alla avlästa,Bror,7895,172,546,1329,2510,48,55,69,47,57,59,58,42,53,58
+Utan Barbara,6,Alla avlästa,Bror,6627,613,1521,2737,4141,157,148,167,148,155,163,138,144,150,151
+Med Audun,6,Alla avlästa,Bror,5977,128,443,1227,2367,45,46,49,31,53,56,34,45,42,42
+Med Line,6,Alla avlästa,Bror,5587,230,768,1661,2768,74,82,85,76,80,84,73,76,62,76
+Per person,6,Alla avlästa,Bror,6626,13,59,243,754,4,2,9,6,10,6,5,3,11,3
+Per syster,6,Alla avlästa,Bror,6626,2,40,244,771,4,2,8,2,5,8,6,1,2,2
+Per mätvärde,6,Alla avlästa,Bror,6626,0,0,4,27,0,0,0,0,0,0,0,0,0,0
+Huvud,8,Alla avlästa,Bror,6334,172,608,1460,2684,66,57,69,59,57,76,51,55,54,64
+Utan Kristin,8,Alla avlästa,Bror,7669,178,568,1368,2605,58,48,61,54,59,66,54,60,49,59
+Utan Kjell Arne,8,Alla avlästa,Bror,7708,203,680,1586,2891,67,73,78,68,66,74,56,59,75,64
+Utan Turid,8,Alla avlästa,Bror,7619,145,468,1188,2278,46,44,55,39,50,56,46,33,49,50
+Utan Barbara,8,Alla avlästa,Bror,6336,497,1225,2294,3641,133,118,133,117,126,134,108,112,124,120
+Med Audun,8,Alla avlästa,Bror,5675,99,346,1026,2111,42,27,45,24,36,45,23,37,35,32
+Med Line,8,Alla avlästa,Bror,5295,214,666,1532,2599,66,68,72,61,68,81,59,65,58,68
+Per person,8,Alla avlästa,Bror,6334,7,54,182,624,3,2,8,6,8,8,5,4,9,1
+Per syster,8,Alla avlästa,Bror,6334,1,42,221,684,2,1,6,5,7,10,4,2,4,1
+Per mätvärde,8,Alla avlästa,Bror,6334,0,0,3,20,0,0,0,0,0,0,0,0,0,0
+Med Silje,0,Minst en,Bror,10296,266,966,2201,3898,90,102,106,87,101,101,88,96,96,99
+Med Silje,6,Minst en,Bror,9065,205,747,1776,3327,72,85,81,64,73,91,63,77,65,76
+Med Silje,8,Minst en,Bror,8853,164,620,1552,2967,64,71,58,59,59,73,52,61,59,64
+Med Silje,0,Alla avlästa,Bror,3286,147,473,1004,1575,49,43,53,41,50,59,48,45,36,49
+Med Silje,6,Alla avlästa,Bror,2381,107,367,770,1249,44,41,48,26,36,45,39,33,23,32
+Med Silje,8,Alla avlästa,Bror,2257,92,309,686,1156,40,39,39,24,26,34,33,30,22,22
+Huvud,0,Alla,Bernhard,20000,1,10,30,114,1,0,2,0,2,2,1,1,0,1
+Utan Kristin,0,Alla,Bernhard,20000,2,7,20,75,1,0,1,0,1,2,1,1,0,0
+Utan Lill,0,Alla,Bernhard,20000,3,7,32,120,1,1,1,1,1,1,0,0,1,0
+Utan Lill,0,Minst en,Bernhard,18638,3,7,31,116,1,1,1,1,1,1,0,0,1,0
+Utan Lill,0,Alla avlästa,Bernhard,13717,3,7,29,103,1,1,1,1,1,1,0,0,1,0
+Utan Kjell Arne,0,Alla,Bernhard,20000,1,11,30,101,2,2,0,1,1,1,0,1,1,2
+Utan Turid,0,Alla,Bernhard,20000,2,6,26,80,0,1,1,0,1,2,1,0,0,0
+Utan Barbara,0,Alla,Bernhard,20000,1293,2950,5636,8984,321,279,276,297,302,294,299,278,300,304
+Barbara ensam,0,Alla,Bernhard,20000,43,92,167,302,8,8,10,10,14,10,8,6,12,6
+Barbara ensam,0,Minst en,Bernhard,20000,43,92,167,302,8,8,10,10,14,10,8,6,12,6
+Barbara ensam,0,Alla avlästa,Bernhard,20000,43,92,167,302,8,8,10,10,14,10,8,6,12,6
+Med Audun,0,Alla,Bernhard,20000,0,3,21,96,0,0,1,0,0,2,0,0,0,0
+Med Silje,0,Alla,Bernhard,20000,2,9,31,114,1,0,2,0,1,1,1,2,0,1
+Med Line,0,Alla,Bernhard,20000,2,12,37,127,1,1,2,0,1,2,1,2,1,1
+Per person,0,Alla,Bernhard,20000,0,0,3,17,0,0,0,0,0,0,0,0,0,0
+Per syster,0,Alla,Bernhard,20000,0,0,4,14,0,0,0,0,0,0,0,0,0,0
+Per mätvärde,0,Alla,Bernhard,20000,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Huvud,6,Alla,Bernhard,20000,3,8,49,145,0,1,1,0,1,2,1,1,1,0
+Utan Kristin,6,Alla,Bernhard,20000,1,5,29,79,0,0,0,0,1,1,1,1,1,0
+Utan Lill,6,Alla,Bernhard,20000,1,11,48,154,0,0,1,2,1,2,2,0,3,0
+Utan Lill,6,Minst en,Bernhard,17905,1,11,46,149,0,0,1,2,1,2,2,0,3,0
+Utan Lill,6,Alla avlästa,Bernhard,11707,1,8,38,120,0,0,1,0,1,1,2,0,3,0
+Utan Kjell Arne,6,Alla,Bernhard,20000,1,13,45,134,2,1,0,1,1,3,1,2,2,0
+Utan Turid,6,Alla,Bernhard,20000,2,3,35,102,0,1,0,0,0,1,0,0,1,0
+Utan Barbara,6,Alla,Bernhard,20000,870,2151,4300,7303,224,213,201,213,222,211,219,205,215,228
+Barbara ensam,6,Alla,Bernhard,20000,77,149,255,432,15,15,19,17,18,15,15,9,17,9
+Barbara ensam,6,Minst en,Bernhard,20000,77,149,255,432,15,15,19,17,18,15,15,9,17,9
+Barbara ensam,6,Alla avlästa,Bernhard,20000,77,149,255,432,15,15,19,17,18,15,15,9,17,9
+Med Audun,6,Alla,Bernhard,20000,0,2,34,112,0,0,1,0,0,0,1,0,0,0
+Med Silje,6,Alla,Bernhard,20000,3,12,47,150,0,1,2,0,1,2,2,2,1,1
+Med Line,6,Alla,Bernhard,20000,3,14,57,162,2,1,3,0,0,2,1,3,2,0
+Per person,6,Alla,Bernhard,20000,0,1,2,21,0,0,0,0,0,0,0,0,1,0
+Per syster,6,Alla,Bernhard,20000,0,0,3,14,0,0,0,0,0,0,0,0,0,0
+Per mätvärde,6,Alla,Bernhard,20000,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Huvud,8,Alla,Bernhard,20000,3,8,51,153,1,1,1,0,1,1,1,1,1,0
+Utan Kristin,8,Alla,Bernhard,20000,3,8,35,98,2,0,0,0,1,2,1,1,0,1
+Utan Lill,8,Alla,Bernhard,20000,2,11,56,163,1,0,1,2,2,1,3,0,1,0
+Utan Lill,8,Minst en,Bernhard,17744,2,11,55,158,1,0,1,2,2,1,3,0,1,0
+Utan Lill,8,Alla avlästa,Bernhard,11377,2,8,47,125,1,0,1,0,1,1,3,0,1,0
+Utan Kjell Arne,8,Alla,Bernhard,20000,2,14,54,150,2,3,0,1,1,3,1,2,1,0
+Utan Turid,8,Alla,Bernhard,20000,0,5,39,115,1,1,0,1,0,1,0,1,0,0
+Utan Barbara,8,Alla,Bernhard,20000,660,1725,3590,6262,170,182,157,168,184,169,174,154,185,182
+Barbara ensam,8,Alla,Bernhard,20000,115,198,345,566,22,19,25,19,22,22,20,12,23,14
+Barbara ensam,8,Minst en,Bernhard,20000,115,198,345,566,22,19,25,19,22,22,20,12,23,14
+Barbara ensam,8,Alla avlästa,Bernhard,20000,115,198,345,566,22,19,25,19,22,22,20,12,23,14
+Med Audun,8,Alla,Bernhard,20000,1,6,34,118,1,1,1,0,0,1,1,1,0,0
+Med Silje,8,Alla,Bernhard,20000,1,12,50,147,2,1,1,0,2,1,1,2,1,1
+Med Line,8,Alla,Bernhard,20000,2,15,67,183,2,3,2,1,0,3,1,1,2,0
+Per person,8,Alla,Bernhard,20000,0,0,2,21,0,0,0,0,0,0,0,0,0,0
+Per syster,8,Alla,Bernhard,20000,0,1,1,16,0,0,0,0,0,1,0,0,0,0
+Per mätvärde,8,Alla,Bernhard,20000,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Huvud,0,Minst en,Bernhard,15865,1,10,28,99,1,0,2,0,2,2,1,1,0,1
+Huvud,0,Alla avlästa,Bernhard,8431,1,6,20,68,1,0,1,0,1,2,1,0,0,0
+Utan Kristin,0,Minst en,Bernhard,16290,2,7,20,72,1,0,1,0,1,2,1,1,0,0
+Utan Kristin,0,Alla avlästa,Bernhard,9613,2,6,19,60,1,0,0,0,1,2,1,1,0,0
+Utan Kjell Arne,0,Minst en,Bernhard,16267,1,11,30,91,2,2,0,1,1,1,0,1,1,2
+Utan Kjell Arne,0,Alla avlästa,Bernhard,9657,1,9,23,70,2,2,0,0,1,1,0,1,1,1
+Utan Turid,0,Minst en,Bernhard,16173,2,6,24,73,0,1,1,0,1,2,1,0,0,0
+Utan Turid,0,Alla avlästa,Bernhard,9434,2,4,16,55,0,1,0,0,0,2,1,0,0,0
+Utan Barbara,0,Minst en,Bernhard,15865,1204,2745,5179,8123,294,252,264,278,282,277,279,261,280,278
+Utan Barbara,0,Alla avlästa,Bernhard,8431,976,2120,3782,5571,235,202,192,199,228,221,220,196,209,218
+Med Audun,0,Minst en,Bernhard,14741,0,3,20,80,0,0,1,0,0,2,0,0,0,0
+Med Audun,0,Alla avlästa,Bernhard,7889,0,3,12,56,0,0,1,0,0,2,0,0,0,0
+Med Silje,0,Minst en,Bernhard,10267,2,9,22,73,1,0,2,0,1,1,1,2,0,1
+Med Line,0,Minst en,Bernhard,15472,2,11,33,109,1,1,2,0,1,2,1,2,0,1
+Med Line,0,Alla avlästa,Bernhard,7422,1,5,19,64,1,0,1,0,0,1,1,1,0,0
+Per person,0,Minst en,Bernhard,15865,0,0,3,17,0,0,0,0,0,0,0,0,0,0
+Per person,0,Alla avlästa,Bernhard,8431,0,0,3,15,0,0,0,0,0,0,0,0,0,0
+Per syster,0,Minst en,Bernhard,15865,0,0,4,14,0,0,0,0,0,0,0,0,0,0
+Per syster,0,Alla avlästa,Bernhard,8431,0,0,1,10,0,0,0,0,0,0,0,0,0,0
+Per mätvärde,0,Minst en,Bernhard,15865,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Per mätvärde,0,Alla avlästa,Bernhard,8431,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Huvud,6,Minst en,Bernhard,14695,3,8,42,122,0,1,1,0,1,2,1,1,1,0
+Huvud,6,Alla avlästa,Bernhard,6599,1,4,27,71,0,1,0,0,1,1,0,0,1,0
+Utan Kristin,6,Minst en,Bernhard,15258,1,5,28,75,0,0,0,0,1,1,1,1,1,0
+Utan Kristin,6,Alla avlästa,Bernhard,7896,1,5,22,56,0,0,0,0,1,1,1,1,1,0
+Utan Kjell Arne,6,Minst en,Bernhard,15309,1,11,39,120,1,1,0,1,1,3,1,1,2,0
+Utan Kjell Arne,6,Alla avlästa,Bernhard,7997,1,8,30,84,1,1,0,0,1,2,0,1,2,0
+Utan Turid,6,Minst en,Bernhard,15184,2,3,33,93,0,1,0,0,0,1,0,0,1,0
+Utan Turid,6,Alla avlästa,Bernhard,7810,2,3,25,64,0,1,0,0,0,1,0,0,1,0
+Utan Barbara,6,Minst en,Bernhard,14695,796,1978,3886,6461,199,194,183,194,208,196,205,194,198,207
+Utan Barbara,6,Alla avlästa,Bernhard,6599,597,1429,2658,4067,153,149,127,130,158,146,147,137,138,144
+Med Audun,6,Minst en,Bernhard,13212,0,2,29,91,0,0,1,0,0,0,1,0,0,0
+Med Audun,6,Alla avlästa,Bernhard,5967,0,0,19,56,0,0,0,0,0,0,0,0,0,0
+Med Silje,6,Minst en,Bernhard,9013,3,11,31,89,0,0,2,0,1,2,2,2,1,1
+Med Line,6,Minst en,Bernhard,14131,3,11,47,135,2,1,2,0,0,2,1,2,1,0
+Med Line,6,Alla avlästa,Bernhard,5522,0,4,22,65,1,0,1,0,0,0,0,1,1,0
+Per person,6,Minst en,Bernhard,14695,0,1,2,21,0,0,0,0,0,0,0,0,1,0
+Per person,6,Alla avlästa,Bernhard,6599,0,1,2,19,0,0,0,0,0,0,0,0,1,0
+Per syster,6,Minst en,Bernhard,14695,0,0,3,13,0,0,0,0,0,0,0,0,0,0
+Per syster,6,Alla avlästa,Bernhard,6599,0,0,1,8,0,0,0,0,0,0,0,0,0,0
+Per mätvärde,6,Minst en,Bernhard,14695,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Per mätvärde,6,Alla avlästa,Bernhard,6599,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Huvud,8,Minst en,Bernhard,14497,3,8,46,132,1,1,1,0,1,1,1,1,1,0
+Huvud,8,Alla avlästa,Bernhard,6340,0,4,32,74,1,1,0,0,1,1,0,0,0,0
+Utan Kristin,8,Minst en,Bernhard,15093,3,8,35,94,2,0,0,0,1,2,1,1,0,1
+Utan Kristin,8,Alla avlästa,Bernhard,7643,3,7,28,73,2,0,0,0,1,1,1,1,0,1
+Utan Kjell Arne,8,Minst en,Bernhard,15154,1,11,48,135,1,2,0,1,1,3,1,1,1,0
+Utan Kjell Arne,8,Alla avlästa,Bernhard,7744,1,7,39,92,1,1,0,0,1,2,0,1,1,0
+Utan Turid,8,Minst en,Bernhard,15025,0,5,38,108,1,1,0,1,0,1,0,1,0,0
+Utan Turid,8,Alla avlästa,Bernhard,7588,0,5,30,74,1,1,0,1,0,1,0,1,0,0
+Utan Barbara,8,Minst en,Bernhard,14497,607,1581,3256,5554,149,162,143,151,175,160,163,146,168,164
+Utan Barbara,8,Alla avlästa,Bernhard,6340,466,1153,2275,3578,117,127,107,106,127,112,120,103,122,112
+Med Audun,8,Minst en,Bernhard,12968,1,6,29,99,1,1,1,0,0,1,1,1,0,0
+Med Audun,8,Alla avlästa,Bernhard,5687,0,4,19,57,1,1,0,0,0,1,0,1,0,0
+Med Silje,8,Minst en,Bernhard,8827,1,9,32,86,2,0,1,0,1,1,1,2,0,1
+Med Line,8,Minst en,Bernhard,13905,2,15,53,155,2,3,2,1,0,3,1,1,2,0
+Med Line,8,Alla avlästa,Bernhard,5264,0,7,27,71,1,1,1,1,0,1,0,0,2,0
+Per person,8,Minst en,Bernhard,14497,0,0,2,21,0,0,0,0,0,0,0,0,0,0
+Per person,8,Alla avlästa,Bernhard,6340,0,0,2,19,0,0,0,0,0,0,0,0,0,0
+Per syster,8,Minst en,Bernhard,14497,0,1,1,15,0,0,0,0,0,1,0,0,0,0
+Per syster,8,Alla avlästa,Bernhard,6340,0,1,1,10,0,0,0,0,0,1,0,0,0,0
+Per mätvärde,8,Minst en,Bernhard,14497,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Per mätvärde,8,Alla avlästa,Bernhard,6340,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Med Silje,0,Alla avlästa,Bernhard,3275,2,5,9,29,1,0,0,0,1,1,1,1,0,0
+Med Silje,6,Alla avlästa,Bernhard,2374,1,4,14,31,0,0,0,0,1,1,1,1,0,0
+Med Silje,8,Alla avlästa,Bernhard,2260,0,3,14,30,0,0,0,0,1,1,0,1,0,0

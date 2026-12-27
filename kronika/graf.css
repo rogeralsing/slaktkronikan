@@ -1,0 +1,153 @@
+/* Samma papper som krönikan, med en kartmarginal för personakten. */
+#book:has(.graf) {--margin:clamp(16px,3vw,60px);--mast:70px}
+.graf {
+  --side:clamp(302px,25vw,410px);
+  display:grid;
+  grid-template: auto minmax(0,1fr) / minmax(0,1fr) var(--side);
+  height:calc(100dvh - var(--mast));
+  min-height:520px;
+  padding:0 var(--margin) 22px;
+}
+.graf-head {
+  display:grid;
+  grid-template-columns:auto 1fr var(--side);
+  align-items:center;
+  grid-column:1/-1;
+  padding:18px 0;
+  gap:20px;
+}
+.graf-head>div:first-child {display:flex;align-items:baseline;gap:15px}
+#book .graf h1 {font-size:clamp(36px,3.55vw,60px);font-weight:500;line-height:1}
+.graf-count,.graf-options,.graf-search small,.graf-motion,.graf-range,.graf-hint,.graf-tip,.graf-reader small,.graf-files,.graf-reader details {
+  font:500 15px/1.35 var(--sans);
+}
+.graf-count,.graf-reader small,.graf-search small,.graf-hint {color:var(--sage)}
+.graf-options {display:flex;gap:clamp(10px,1.3vw,25px);justify-content:center;flex-wrap:wrap}
+.graf-options button {gap:7px;min-height:32px;white-space:nowrap;position:relative}
+.graf-options i {width:23px;border-top:2px solid var(--edge);position:relative}
+.graf-options i::after {content:"";position:absolute;width:8px;height:8px;border-radius:50%;background:var(--edge);top:-5px;left:8px}
+.graf-options [data-layer=possible] i {border-top-style:dashed}
+.graf-options :is([data-layer=contact],[data-layer=reference]) i {border-top-style:dotted}
+.graf-options [aria-pressed=false] {color:#766e5f;text-decoration:line-through;text-decoration-thickness:1px}
+.graf-options [aria-pressed=false] i {opacity:.45}
+.graf-options [aria-pressed=false] i::after {background:var(--paper);border:1px solid var(--edge);top:-6px}
+.graf-search {position:relative;min-width:0}
+.graf input {margin:0;padding:0}
+.graf-search label {display:flex;gap:10px;align-items:center;padding:0 12px;border:1px solid var(--line);border-radius:5px;background:#fffdf6aa}
+.graf-search label:focus-within {outline:1px solid var(--sage)}
+.graf-search input {width:100%;min-width:0;outline:none;border:none;background:none;color:var(--ink);font:500 17px/1.3 var(--sans);padding:10px 0}
+.graf-search svg {width:19px;height:19px}
+#graf-results {
+  position:absolute;z-index:5;inset:calc(100% + 4px) 0 auto;
+  max-height:50dvh;overflow-y:auto;overscroll-behavior:contain;
+  padding:10px 16px;background:#fffcf3;border:1px solid var(--line);
+  box-shadow:0 10px 25px #674d231c;border-radius:4px;
+}
+#graf-results button {display:block;text-align:left;width:100%;padding:10px 0;border-top:1px solid var(--faint);font:500 19px/1.1 var(--serif)}
+#graf-results small {display:block}
+#graf-results>small {padding-bottom:8px}
+.graf-stage {
+  position:relative;min-width:0;min-height:0;
+  border:1px solid var(--line);
+  background:radial-gradient(circle,#aa956524 .75px,transparent 1px) 0 0/19px 19px,
+    radial-gradient(ellipse closest-side,#fffdf5ba,transparent),#f6f1e4;
+  overflow:hidden;
+}
+.graf canvas {display:block;width:100%;height:100%;touch-action:none;cursor:grab;outline-offset:-3px}
+.graf-range,.graf-motion,.graf-zoom {
+  display:flex;position:absolute;align-items:center;background:#fffcf3f5;border:1px solid var(--line);
+  border-radius:5px;box-shadow:0 2px 6px #866a3820;
+}
+.graf-range {top:14px;left:14px;padding:3px;gap:2px}
+.graf-range button {height:31px;padding:0 13px;border-radius:3px}
+.graf-range button[aria-pressed=true] {background:var(--ink);color:var(--paper)}
+.graf-zoom {top:14px;right:14px;flex-direction:column}
+.graf-zoom button {height:38px;width:38px}
+.graf-zoom button+button {border-top:1px solid var(--faint)}
+.graf-zoom svg {width:20px;height:20px}
+.graf-motion {bottom:14px;left:14px;height:40px}
+.graf-motion button {gap:9px;min-width:90px;height:100%;border-right:1px solid var(--faint)}
+.graf-motion i {width:9px;height:12px;border-inline:3px solid}
+.graf-motion i.graf-play {border:none;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
+.graf-motion label {display:flex;align-items:center;gap:8px;padding:0 12px}
+.graf-motion input {width:90px;accent-color:var(--ink);cursor:pointer}
+.graf-hint {position:absolute;bottom:22px;right:18px;pointer-events:none}
+.graf-tip {
+  pointer-events:none;position:absolute;z-index:3;max-width:min(310px,95%);
+  background:var(--ink);color:var(--paper);padding:6px 12px;border-radius:4px;
+}
+.graf-reader {min-height:0;overflow:auto;overscroll-behavior:contain;border-block:1px solid var(--line);scrollbar-width:thin}
+.graf-reader article {padding:24px 6px 18px clamp(18px,2vw,34px);overflow-wrap:anywhere}
+.graf-person {display:flex;align-items:center;gap:16px}
+.graf-person img {width:clamp(62px,5.6vw,92px);aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px var(--paper),0 0 0 4px var(--rule)}
+#book .graf-reader h2 {font-size:clamp(27px,2.1vw,38px);text-wrap:pretty;line-height:1}
+.graf-reader small {display:block;margin-top:5px}
+.graf-reader p {font:400 18px/1.35 var(--serif);margin:14px 0;color:var(--body)}
+.graf-reader a,.graf-files button {color:var(--russet);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--rule)}
+.graf-reader a:hover,.graf-files button:hover {color:var(--ink)}
+.graf-files {display:flex;flex-wrap:wrap;gap:8px 18px;margin:12px 0}
+#book .graf-reader h3 {display:flex;justify-content:space-between;font:600 14px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.11em;border-bottom:1px solid var(--line);padding-bottom:8px;margin:26px 0 0;color:var(--russet)}
+.graf-rel {display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 12px;border-bottom:1px solid var(--faint);padding:11px 0}
+.graf-rel button {display:block;text-align:left;line-height:1.13;font-size:19px;font-weight:500}
+.graf-rel small {color:var(--edge);font-size:14px;margin:0 0 3px}
+.graf-rel a {font:500 14px/1 var(--sans);padding:12px 0}
+.graf-rel p {grid-column:1/-1;font:500 15px/1.3 var(--sans);margin:6px 0 0;color:var(--sage)}
+.graf-reader details {margin:22px 0 0}
+.graf-reader summary {cursor:pointer}
+.graf-reader details p {font:inherit}
+@media (max-width:1390px) {
+  .graf-head>div:first-child {display:block}
+  .graf-count {display:block;font-size:14px;margin-top:3px}
+  .graf-options {gap:6px 15px}
+}
+@media (max-width:1120px) {
+  .graf-head {grid-template-columns:1fr var(--side);gap:10px;padding-block:12px}
+  .graf-head>div:first-child {display:flex}
+  .graf-options {grid-area:2/1/3/-1;justify-content:start;column-gap:24px}
+  .graf-hint {display:none}
+  .mast:has(#paths [href="#graf"]) #paths {gap:2vw}
+}
+@media (min-width:761px) and (max-width:960px) {
+  .mast:has(#paths [href="#graf"]) .wordmark {font-size:0}
+}
+@media (max-width:820px) {
+  #book:has(.graf) {--mast:56px;--margin:14px}
+  .graf {display:block;height:auto;min-height:0}
+  .graf-head {display:grid;grid-template-columns:1fr minmax(155px,40%);gap:7px 10px}
+  .graf-head>div:first-child {display:block}
+  .graf-options {gap:0 14px;font-size:14px}
+  .graf-stage {height:clamp(340px,56dvh,650px)}
+  .graf-reader {border-top:0;overflow:visible}
+  .graf-reader article {padding:20px 4px}
+  .graf-motion,.graf-range {left:8px}
+  .graf-motion {bottom:8px}
+  .graf-range,.graf-zoom {top:8px}
+  .graf-zoom {right:8px}
+  .graf-zoom button {width:36px;height:36px}
+  #book .graf h1 {font-size:35px}
+  .graf-reader h2 {font-size:30px}
+}
+@media (max-width:550px) {
+  .mast:has(#paths [href="#graf"]) #paths {width:100%;justify-content:space-between;font-size:clamp(13px,3.7vw,17px);gap:5px}
+  .mast:has(#paths [href="#graf"]) .wordmark {display:none}
+  .mast:has(#paths [href="#graf"]) #paths a[href="#start"] {display:inline-flex}
+  .mast:has(#paths [href="#graf"][aria-current],#paths a[href="#start"]) #paths {font-size:clamp(12px,3.55vw,16px)}
+  .mast:has(#paths [href="#graf"]):not(:has(#paths a[href="#start"])) .wordmark {display:flex;font-size:0}
+  .mast:has(#paths [href="#graf"]):not(:has(#paths a[href="#start"])) #paths {width:auto;gap:4vw}
+  .graf-head {grid-template-columns:1fr 48%;padding-block:10px;gap:4px}
+  .graf-count {font-size:13px}
+  .graf-search input {font-size:16px}
+  .graf-search label {gap:6px;padding:0 7px}
+  .graf-search svg {width:16px}
+  #graf-results {width:calc(100vw - 28px);left:auto}
+  .graf-options {display:flex;justify-content:space-between;gap:0 6px;font-size:13px}
+  .graf-options button {gap:3px}
+  .graf-options i {width:12px}
+  .graf-options i::after {left:3px;width:6px;height:6px;top:-4px}
+  .graf-options [aria-pressed=false] i::after {top:-5px}
+  .graf-range button {height:28px;padding-inline:10px}
+  .graf-motion label {padding-inline:9px}
+  .graf-motion input {width:78px}
+  .graf-motion,.graf-range {font-size:14px}
+  .graf-stage {height:clamp(330px,51dvh,540px)}
+}

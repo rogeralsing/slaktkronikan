@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://api.nb.no/catalog/v1/items/f06180ae26ce807f7f13fc4e2b2694ce/contentfragments?q=%22Walborg%20og%20Karin%20Carlsen%22",
+    "page": "8",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680416_86_88_1-1_008_null",
+    "excerpt": "... <em>Walborg og Karin Carlsen</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/f06180ae26ce807f7f13fc4e2b2694ce/contentfragments?q=%22bror%20og%20onkel%20Harald%22",
+    "page": "8",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680416_86_88_1-1_008_null",
+    "excerpt": "... <em>bror og onkel Harald</em> ..."
+  }
+]

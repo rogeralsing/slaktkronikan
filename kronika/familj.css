@@ -357,15 +357,31 @@ html:not(.reading) {scroll-snap-type:none;scroll-padding-top:0}
   .antavla .ana-actions {flex-direction:column;gap:0;align-items:flex-end}
   .antavla .ana-actions > * {padding:7px 0}
 }
-.grove {position:relative;margin:clamp(14px,1.9svh,24px) auto 0}
-.horizon {position:absolute;width:55%;height:min(78%,31vw);left:0;object-position:55% center;opacity:.5;pointer-events:none;mix-blend-mode:multiply;mask-image:linear-gradient(transparent,#000 55%,#000 85%,transparent),linear-gradient(to right,#000 28%,transparent 92%);mask-composite:intersect}
+.grove {
+  position:relative;
+  margin:clamp(14px,1.9svh,24px) auto 0;
+  overflow-x:auto;
+  padding:12px var(--margin);
+}
+.horizon {
+  width:58%;
+  height:82%;
+  left:0;
+  opacity:.32;
+  pointer-events:none;
+  mix-blend-mode:multiply;
+  mask-image:linear-gradient(transparent,#000 65%,#000 85%,transparent),linear-gradient(to right,#000 28%,transparent 95%);
+  mask-composite:intersect;
+}
 .opposite {left:auto;right:0;transform:scaleX(-1)}
 .canvas {
-  width:min(98%,1310px);
+  width:max(100%,calc(var(--generations) * 238px));
+  max-width:1640px;
   display:grid;
-  grid-template-columns:repeat(20,minmax(0,1fr));
-  row-gap:clamp(32px,4.1svh,62px);
-  align-items:start;
+  grid-template-columns:repeat(var(--generations),minmax(0,1fr));
+  grid-auto-rows:minmax(clamp(82px,9.1svh,118px),auto);
+  align-items:center;
+  column-gap:clamp(34px,4vw,86px);
   margin:auto;
   position:relative;
   container-type:inline-size;
@@ -373,21 +389,36 @@ html:not(.reading) {scroll-snap-type:none;scroll-padding-top:0}
 .branches {position:absolute;inset:0;height:100%;width:100%;fill:none;stroke:#857144;pointer-events:none}
 .branches path {stroke-width:1.55px;vector-effect:non-scaling-stroke}
 .branches .unproven {stroke:var(--russet);stroke-dasharray:5 5}
-.ancestor {display:flex;flex-direction:column;align-items:center;position:relative;min-width:0;justify-self:center;gap:9px}
-.ancestor .likeness {--size:clamp(64px,min(8cqw,8.35svh),104px);padding:3px;box-shadow:0 0 0 2px #fff9ea,0 0 0 3px #c2ab77,0 5px 16px #674b1b2b}
-.ancestor.parent .likeness {--size:clamp(76px,min(10cqw,9.6svh),116px)}
-.ancestor.root .likeness {--size:clamp(88px,min(12cqw,11svh),133px);box-shadow:0 0 0 3px #fcf8f0,0 0 0 5px var(--bronze),0 8px 18px #60461b40}
+.ancestor {
+  display:flex;
+  align-items:center;
+  justify-self:start;
+  position:relative;
+  gap:clamp(8px,1cqw,18px);
+  min-width:0;
+  max-width:100%;
+  text-align:left;
+  padding:8px 0;
+}
+.ancestor .likeness {--size:clamp(44px,4.6cqw,76px);padding:3px;box-shadow:0 0 0 2px #fff9ea,0 0 0 3px #c2ab77,0 5px 16px #674b1b2b}
+.ancestor.parent .likeness {--size:clamp(54px,6cqw,100px)}
+.ancestor.root .likeness {--size:clamp(66px,7.6cqw,128px);box-shadow:0 0 0 3px #fcf8f0,0 0 0 5px var(--bronze),0 8px 18px #60461b40}
 .ancestor.tentative .likeness {border:1.5px dashed var(--russet);box-shadow:0 3px 7px #674b1b18}
 .ancestor .letters span {background-image:var(--texture),radial-gradient(ellipse at 42% 34%,#f9eed2,#c7c9a9);color:#44543b}
 .ancestor.tentative .letters span {background-image:var(--texture),radial-gradient(ellipse at 44% 34%,#fff5dc,#e3c59c);color:#884529}
 .ancestor:hover .likeness {box-shadow:0 0 0 4px #b58b576e}
-.lineage-name {width:19.6cqw;font:600 clamp(18px,1.71cqw,24px)/1.02 var(--display);letter-spacing:-.02em;color:inherit;text-wrap:balance;text-shadow:0 1px 3px white,0 0 7px white}
-.lineage-name small {font-size:14px;margin-top:3px;line-height:1.1}
-.lineage-name em {font:600 12px/1.15 var(--sans);color:var(--russet);letter-spacing:.085em;text-transform:uppercase;display:block;margin-bottom:3px}
-.ancestor.parent .lineage-name {width:36cqw;font-size:clamp(22px,2cqw,29px)}
-.ancestor.parent .lineage-name em {font-size:14px}
-.ancestor.root .lineage-name {width:max-content;margin-top:2px;font-size:clamp(25px,2.4cqw,36px)}
-.familiar {display:none}
+.lineage-name {
+  min-width:0;
+  font:600 clamp(18px,1.6cqw,25px)/1.07 var(--display);
+  letter-spacing:-.02em;
+  text-wrap:balance;
+  overflow-wrap:anywhere;
+  text-shadow:0 1px 3px white,0 0 7px white;
+}
+.lineage-name small {display:block;font-size:clamp(13px,1cqw,16px);margin-top:4px;line-height:1.15}
+.lineage-name em {font:600 12px/1.15 var(--sans);color:var(--russet);letter-spacing:.065em;text-transform:uppercase;display:block;margin-bottom:3px}
+.ancestor.parent .lineage-name {font-size:clamp(20px,1.85cqw,29px)}
+.ancestor.root .lineage-name {font-size:clamp(23px,2.2cqw,34px)}
 .tree-key {display:flex;align-items:center;justify-content:center;gap:26px;font:500 15px/1.3 var(--sans);color:var(--sage);margin:24px 0}
 .tree-key span {display:inline-flex;align-items:center;gap:8px}
 .tree-key span::before {content:"";width:32px;border-top:2px solid #857144}
@@ -397,27 +428,10 @@ html:not(.reading) {scroll-snap-type:none;scroll-padding-top:0}
 .trail-notes button span {display:inline-flex;align-items:center;gap:8px;color:var(--russet);font:600 25px/1.1 var(--display)}
 .trail-notes button:hover span {color:var(--ink);text-decoration:underline;text-underline-offset:4px}
 .trail-notes svg {width:19px}
-@media(max-width:980px) {
-  .ancestor:not(.root,.parent) .formal {display:none}
-  .ancestor:not(.root,.parent) .familiar {display:block}
-  .lineage-name {font-size:clamp(16px,2.6cqw,20px)}
-  .lineage-name small {font-size:13px}
-  .ancestor:not(.root,.parent) .likeness {--size:clamp(43px,12cqw,74px)}
-  .ancestor .likeness {padding:2px}
-  .horizon {height:45%;width:72%;opacity:.39}
-  .horizon:not(.opposite) {left:-12%}
-  .opposite {right:-12%}
-}
 @media(max-width:620px) {
-  .lineage-name {font-size:clamp(14px,3.8cqw,18px);overflow-wrap:anywhere;letter-spacing:-.035em}
-  .lineage-name small {font-size:clamp(11px,3cqw,14px);letter-spacing:0}
-  .lineage-name em {font-size:clamp(10px,2.7cqw,12px);letter-spacing:0;margin-bottom:4px}
-  .ancestor.parent .lineage-name {width:39cqw;font-size:clamp(19px,5.25cqw,23px)}
-  .ancestor.parent .lineage-name em {font-size:12px;letter-spacing:.045em}
-  .ancestor.parent .likeness {--size:clamp(65px,18vw,82px)}
-  .ancestor.root .likeness {--size:clamp(82px,22vw,98px)}
-  .ancestor.parent small,.ancestor.root small {font-size:14px}
-  .canvas {row-gap:31px}
+  .grove {padding-inline:18px}
+  .canvas {column-gap:32px}
+  .lineage-name em {font-size:11px}
   .tree-heading a {font-size:16px}
   .tree-key {font-size:14px;gap:16px}
   .trail-notes {grid-template-columns:1fr;padding-block:20px}
@@ -432,5 +446,4 @@ html:not(.reading) {scroll-snap-type:none;scroll-padding-top:0}
   .tree-heading a:first-of-type {position:absolute;left:var(--margin);top:50%;transform:translateY(-50%)}
   .tree-heading a+a {margin-left:0;position:absolute;right:var(--margin);top:50%;transform:translateY(-50%)}
   .tree {padding-top:2svh}
-  .tree .canvas {row-gap:clamp(28px,3.8svh,64px)}
 }

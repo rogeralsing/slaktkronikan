@@ -1,0 +1,171 @@
+.norsk-ingang {
+  display:flex;
+  align-items:center;
+  gap:4px 32px;
+  flex-wrap:wrap;
+  margin:20px 0 0;
+  padding:10px 0;
+  border-top:1px solid var(--line);
+  color:#215c54;
+  font:500 18px/1.3 var(--sans);
+}
+.norsk-ingang a {display:flex;align-items:center;gap:8px;min-height:40px}
+.norsk-ingang a:hover,.norsk-info a {text-decoration:underline;text-underline-offset:4px}
+.norsk-ingang b {font-weight:600}
+.norsk-ingang span {font-variant-numeric:tabular-nums}
+.norsk-ingang svg {width:18px}
+.norsk-ingang+.tree-root {margin-top:0}
+.norsk-info a svg {display:inline;width:16px;vertical-align:middle}
+.norska {
+  width:min(1130px,100% - 2*var(--margin));
+  margin:auto;
+  padding:clamp(20px,4vh,44px) 0 52px;
+  --norsk-gron:#215c54;
+}
+#book .norska h1 {font-size:clamp(36px,5.25vw,74px);margin:7px 0 10px}
+.norsk-intro {max-width:79ch;font:400 clamp(18px,1.8vw,22px)/1.35 var(--serif);margin:0;text-wrap:pretty}
+.norsk-info {max-width:80ch;font:400 18px/1.35 var(--serif);margin:0 0 12px}
+.norsk-info summary {width:fit-content;padding:9px 0;cursor:pointer;color:var(--russet);font:500 16px/1.3 var(--sans)}
+.norsk-info summary:hover {text-decoration:underline;text-underline-offset:4px}
+.norsk-info p {margin:0 0 10px}
+.norsk-val,.norsk-vag,.norsk-metod,.norsk-resultat,.norsk-lankar,.norsk-fot {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:4px 20px;
+}
+.norsk-val {
+  justify-content:space-between;
+  padding-block:5px;
+  border-block:1px solid var(--line);
+  font:500 17px/1.2 var(--sans);
+}
+.norsk-val button {min-height:44px;gap:6px;position:relative}
+.norsk-val button span {color:var(--sage);font-size:15px;font-variant-numeric:tabular-nums}
+.norsk-val [aria-pressed=true],.norsk-val [aria-pressed=true] span {color:var(--russet);font-weight:600}
+.norsk-vag [aria-pressed=true]::after {
+  content:"";
+  position:absolute;
+  inset:auto 0 -6px;
+  height:2px;
+  background:currentColor;
+}
+.norsk-metod {font-size:16px;column-gap:18px}
+.norsk-metod button::before {content:"";width:13px;height:13px;border:1px solid var(--bronze);border-radius:2px;flex:none}
+.norsk-metod [aria-pressed=true]::before {background:var(--russet);border-color:var(--russet);box-shadow:inset 0 0 0 2px var(--paper)}
+.norsk-filter {
+  display:grid;
+  grid-template-columns:minmax(240px,1.9fr) repeat(3,minmax(140px,1fr));
+  align-items:end;
+  gap:12px clamp(14px,2.4vw,36px);
+  margin:22px 0 15px;
+}
+.norsk-filter label:not(.find) {color:var(--sage);font:500 15px/1.3 var(--sans)}
+.norsk-filter select,.norsk-filter .find {
+  display:flex;
+  width:100%;
+  margin:0;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  padding:6px 0;
+  height:43px;
+  border-bottom:1px solid var(--rule);
+  color:var(--ink);
+  font:500 19px/1.3 var(--serif);
+  min-width:0;
+}
+.norsk-filter select {cursor:pointer}
+.norsk-filter label {min-width:0}
+.norsk-resultat {font:500 16px/1.3 var(--sans);min-height:44px;gap:0 16px;margin-bottom:8px}
+.norsk-resultat strong {font-weight:600}
+.norsk-resultat button,.norsk-lankar>* {color:var(--russet);display:inline-flex;align-items:center;gap:6px;min-height:42px}
+.norsk-resultat button:hover,.norsk-lankar>*:hover,.norsk-fot button:hover {text-decoration:underline;text-underline-offset:4px}
+.norsk-resultat [data-csv] {margin-left:auto;color:var(--norsk-gron)}
+.norsk-resultat button:disabled {opacity:.55;cursor:default;text-decoration:none}
+.norsk-rad {
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) repeat(2,88px) minmax(0,1fr) 22px;
+  align-items:center;
+  gap:clamp(12px,2vw,26px);
+  padding:12px 10px;
+  overflow-wrap:anywhere;
+}
+.norsk-rubriker {
+  font:600 14px/1.35 var(--sans);
+  color:var(--sage);
+  letter-spacing:.04em;
+  border-block:1px solid var(--line);
+  position:sticky;
+  top:0;
+  z-index:1;
+  background-color:#f1ebda;
+}
+.norsk-rubriker span:nth-child(2),.norsk-rubriker span:nth-child(3),.norsk-cm {text-align:right}
+.norsk-spar,.norsk-rubriker span:nth-child(4) {padding-left:clamp(0px,1vw,18px)}
+.norsk-lista details {border-bottom:1px solid var(--faint);scroll-margin-top:48px}
+.norsk-lista details[open] {background:#fffaf0;border-bottom-color:var(--rule)}
+.norsk-lista summary {cursor:pointer;list-style:none;scroll-margin-top:48px}
+.norsk-lista summary::-webkit-details-marker {display:none}
+.norsk-lista summary:hover {background:#ece0c569}
+.norsk-lista summary>svg {width:20px;height:20px;color:var(--russet)}
+.norsk-lista details[open] summary>svg {transform:rotate(180deg)}
+.norsk-namn b {display:block;font:600 clamp(21px,1.95vw,25px)/1.15 var(--display)}
+.norsk-namn small,.norsk-kort,.norsk-lankar {font:500 15px/1.35 var(--sans);color:var(--sage)}
+.norsk-namn small {display:block;margin-top:3px}
+.norsk-namn strong {display:block;color:var(--russet)}
+.norsk-cm {font:600 19px/1.35 var(--sans);font-variant-numeric:tabular-nums;color:var(--norsk-gron)}
+.norsk-cm small {font-size:15px;font-weight:500;color:var(--sage)}
+.norsk-cm>span {display:none}
+.norsk-spar {font:400 18px/1.26 var(--serif);color:var(--body)}
+.norsk-spar>span {font:500 15px/1.3 var(--sans);color:var(--sage)}
+.norsk-detaljer {padding:0 40px 10px 10px;font:400 19px/1.4 var(--serif);overflow-wrap:anywhere}
+.norsk-detaljer p {margin:0 0 8px;max-width:80ch}
+.norsk-kort {margin-bottom:5px}
+.norsk-lankar {gap:0 22px}
+.norsk-lankar svg {width:16px;height:16px}
+.norsk-fot {justify-content:space-between;margin:16px 0}
+.norsk-fot [data-fler] {min-height:44px;font:600 17px/1.3 var(--sans);gap:8px;color:var(--norsk-gron)}
+@media (max-width:1040px) {
+  .norsk-val {display:block;padding:0}
+  .norsk-vag {border-bottom:1px solid var(--faint)}
+  .norsk-vag [aria-pressed=true]::after {bottom:-1px}
+  .norsk-metod {gap:0 18px}
+}
+@media (max-width:860px) {
+  .norsk-filter {grid-template-columns:repeat(3,minmax(0,1fr));margin-top:12px}
+  .norsk-filter .find {grid-column:1/-1}
+  .norsk-rad {grid-template-columns:minmax(0,1.2fr) repeat(2,74px) minmax(0,1fr) 20px}
+  .norsk-spar,.norsk-rubriker span:nth-child(4) {padding-left:0}
+}
+@media (max-width:700px) {
+  .norsk-rubriker {display:none}
+  .norsk-lista {border-top:1px solid var(--line)}
+  .norsk-lista summary {
+    grid-template-columns:max-content minmax(0,1fr) 20px;
+    grid-template-areas:"namn namn ikon" "d m ikon" "spar spar spar";
+    gap:6px 24px;
+    padding:13px 4px;
+    scroll-margin-top:8px;
+  }
+  .norsk-namn {grid-area:namn}
+  .norsk-namn b {font-size:24px}
+  .norsk-lista summary>svg {grid-area:ikon;align-self:start;margin-top:4px}
+  .norsk-cm {grid-area:d;text-align:left;font-size:17px}
+  .norsk-cm+.norsk-cm {grid-area:m}
+  .norsk-cm>span {display:inline;color:var(--sage);font:500 15px/1.3 var(--sans)}
+  .norsk-cm:not(:has(small))::after {content:" cM";font-size:14px}
+  .norsk-spar {grid-area:spar}
+  .norsk-detaljer {padding:0 4px 10px;font-size:18px}
+}
+@media (max-width:510px) {
+  .norsk-vag {gap:8px;display:grid;grid-template-columns:auto 1fr 1.5fr;align-items:stretch}
+  .norsk-vag button {flex-direction:column;gap:2px;font-size:15px;padding:8px 0}
+  .norsk-metod {gap:0 14px;font-size:15px}
+  .norsk-metod button {justify-content:flex-start;text-align:left}
+  .norsk-filter {grid-template-columns:1fr 1fr;gap:10px 16px}
+  .norsk-filter label:last-child {grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:12px}
+  .norsk-filter select {font-size:17px}
+  .norsk-resultat {font-size:15px;justify-content:space-between;gap:0 8px}
+  .norsk-resultat [data-csv] {margin-left:0}
+}

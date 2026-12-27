@@ -299,7 +299,7 @@ const familySize = new ResizeObserver(drawBranches);
 book.addEventListener('click',e=>{
   if (!e.target.closest('a[href^="#"]') || e.metaKey || e.ctrlKey || e.shiftKey) return;
   const turn=Number($('.circle')?.dataset.current || 0);
-  try { history.replaceState({page:location.hash,top:scrollY,turn},''); }
+  try { history.replaceState({...history.state,page:location.hash,top:scrollY,turn},''); }
   catch { /* En del filvisare tillåter inte historikändringar. */ }
 });
 let closeGraph;
@@ -326,12 +326,14 @@ function navigate() {
     ['slakttrad','biografier','dna'].includes(route)?route:'start';
   const saved=history.state?.page===location.hash ? history.state : null;
   const compareDna = view==='dna' && key==='grenar' && typeof dnaGrenarPage==='function';
+  const norska = view==='attlingar' && key==='dna' && typeof norskaPage==='function';
   mast(view);
-  leaf.innerHTML = compareDna?dnaGrenarPage():view==='person'?biography(key):
+  leaf.innerHTML = norska?norskaPage():compareDna?dnaGrenarPage():view==='person'?biography(key):
     view==='biografier'?directory():view==='slakttrad'?ancestry(key):view==='dna'?dnaPage():
     view==='graf'?grafPage():view==='attlingar'?attlingarPage(key):cover();
   if (view==='graf') closeGraph=setupGraf(leaf,key);
-  if (view==='attlingar') setupAttlingar(leaf);
+  if (norska) setupNorska(leaf);
+  else if (view==='attlingar') setupAttlingar(leaf);
   if (compareDna) setupDnaGrenar(leaf);
   else if (view==='dna') setupDna(leaf);
   if (view==='biografier') {

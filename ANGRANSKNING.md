@@ -8,7 +8,7 @@ Utgångspunkt är [Johansson på MyHeritage](https://www.myheritage.se/pedigree-
 
 ### Astrid Elvira Ingeborg Karlsson
 
-**Identiteten och båda föräldrarna är belagda.** Hon föddes den 4 maj 1899 och döptes den 30 juni. Johan Ferdinand Karlsson, vaskverksarbetare, och hustrun Amanda Karlsdotter bodde i Fridenslund. Notisen hänvisar till uppslag 567. Där står Astrid som dotter på rad 9, under Lidan, med Hammar som födelseförsamling. Förslag till rättelse av födelseorten i trädet är **Hammar, Örebro län**, med Fridenslund i Lidan som hemvist. Kumla och Strängnäs hör till den kyrkliga indelningen. [Hammar C/11 s. 95 nr 70](https://sok.riksarkivet.se/bildvisning/F0001997_00112) · [A II a/2 s. 567](https://sok.riksarkivet.se/bildvisning/00164651_00169)
+**Identiteten och båda föräldrarna är belagda.** Hon föddes den 4 maj 1899 och döptes den 30 juni. Johan Ferdinand Karlsson, vaskverksarbetare, och hustrun Amanda Karlsdotter bodde i Fridenslund. Notisen hänvisar till uppslag 567. Där står Astrid som dotter på rad 9, under Lidan, med Hammar som födelseförsamling. Astrid föddes i **Hammar, Örebro län**. Kumla och Strängnäs hör till den kyrkliga indelningen. [Hammar C/11 s. 95 nr 70](https://sok.riksarkivet.se/bildvisning/F0001997_00112) · [A II a/2 s. 567](https://sok.riksarkivet.se/bildvisning/00164651_00169)
 
 Maj-Britts notis anger moderns tre förnamn, efternamn och födelsedatum. I Norrtorp står Astrid två gånger, på rad 7 efter återkomsten från Askersund och på rad 8 efter återkomsten från Adolf Fredrik. På rad 9 står Maj-Britt som dotter till kvinnan på rad 8. Samma föräldrar och brodern Helmer Paul knyter hushållet till Fridenslund. [Adolf Fredrik C I a/26 s. 147 nr 179](https://sok.riksarkivet.se/bildvisning/00028294_00148) · [Hammar A II a/17 s. 523](https://sok.riksarkivet.se/bildvisning/F0015813_00136)
 
@@ -16,13 +16,13 @@ Astrid återkom från sidan 740 år 1937. På rad 12 står hänvisningen till ny
 
 ### Johan Ferdinand Karlsson
 
-Astrids far. Födelsenotisen för Astrid och hushållet i Fridenslund anger 1 april 1858. Församlingsboken anger Hammar. Vid Norrtorp står Johan på rad 2 med samma datum, hustru och barn. I dödskolumnen läser jag **14 maj 1939**. Trädet saknar datum. Kontrollera mot dödboken och nästa bok s. 900, eftersom raden också har en överföringshänvisning. Födelsenotis nr 41 anger Johan Ferdinand från Upsala i Hammar, född 1 april och döpt 4 april 1858. Föräldrarna är Carl Fredric Carlsson och Maria Josefina Andersdotter. Uppgifterna stämmer med trädet. Följ honom i husförhören från Upsala till Fridenslund. [Hammar C/7 nr 41](https://sok.riksarkivet.se/bildvisning/C0000631_00180) · [Hammar A II a/2 s. 567](https://sok.riksarkivet.se/bildvisning/00164651_00169) · [A II a/21 s. 592](https://sok.riksarkivet.se/bildvisning/00164670_00203)
+Astrids far. Födelsenotisen för Astrid och hushållet i Fridenslund anger 1 april 1858. Församlingsboken anger Hammar. Vid Norrtorp står Johan på rad 2 med samma datum, hustru och barn. I dödskolumnen läser jag **14 maj 1939**. Kontrollera mot dödboken och nästa bok s. 900, eftersom raden också har en överföringshänvisning. Födelsenotis nr 41 anger Johan Ferdinand från Upsala i Hammar, född 1 april och döpt 4 april 1858. Föräldrarna är Carl Fredric Carlsson och Maria Josefina Andersdotter. Följ honom i husförhören från Upsala till Fridenslund. [Hammar C/7 nr 41](https://sok.riksarkivet.se/bildvisning/C0000631_00180) · [Hammar A II a/2 s. 567](https://sok.riksarkivet.se/bildvisning/00164651_00169) · [A II a/21 s. 592](https://sok.riksarkivet.se/bildvisning/00164670_00203)
 
 I Upsala, Moholm, står Johan Ferdinand född 1 april 1858 som son till Carl Fredric Carlsson och Maria Josefina Andersdotter. Föräldrarnas vigselår är 1858. Här finns även bröderna Carl Edvard, Carl Anian och Axel Engelbert. Denna längd styrker familjesambandet i födelseboken. [Hammar A I/12 a s. 236](https://sok.riksarkivet.se/bildvisning/C0001961_00223)
 
 ### Carl Fredric Carlsson
 
-**Föräldrarna är belagda.** Johans far har födelsedatum 27 augusti 1827 i Hammar. Födelsenotisen anger Carl Fredric i Norra Kärra, son till Carl Fredrik Olsson och Maja Stina Andersdotter. I husförhöret står sonen hos paret med samma födelsedatum. Uppgifterna stämmer med trädet. Dödsdatum 6 mars 1908 återstår att kontrollera. [Hammar C/7 bild 44](https://sok.riksarkivet.se/bildvisning/C0000631_00044) · [A I/5 b s. 88](https://sok.riksarkivet.se/bildvisning/C0000614_00098) · [A I/12 a s. 236](https://sok.riksarkivet.se/bildvisning/C0001961_00223)
+**Föräldrarna är belagda.** Johans far har födelsedatum 27 augusti 1827 i Hammar. Födelsenotisen anger Carl Fredric i Norra Kärra, son till Carl Fredrik Olsson och Maja Stina Andersdotter. I husförhöret står sonen hos paret med samma födelsedatum. Dödsdatum 6 mars 1908 återstår att kontrollera. [Hammar C/7 bild 44](https://sok.riksarkivet.se/bildvisning/C0000631_00044) · [A I/5 b s. 88](https://sok.riksarkivet.se/bildvisning/C0000614_00098) · [A I/12 a s. 236](https://sok.riksarkivet.se/bildvisning/C0001961_00223)
 
 ### Carl Fredrik Olsson
 
@@ -104,7 +104,7 @@ MyHeritage anger Maria Olofsdotter. En kvinna med detta namn var dopvittne i Ber
 
 ### Elisabet Eriksdotter i Berga
 
-**Rättelse av tidigare läsning.** Jag läste först Andersdotter. Vid förstoring läser jag moderns namn som Elisabet Eriksdotter i Stinas födelsenotis 1752. Anders Olofsson står direkt efter modern bland dopvittnena. Dopboken anger också Elisabet Ersdotter i Skalltorp den 11 april 1714. Året och gården stämmer med exporten. Sambandet mellan barnet i Skalltorp och modern i Berga behöver en vigsel eller ett husförhör. [Hammar C/1 bild 82 nr 16](https://sok.riksarkivet.se/bildvisning/C0000629_00082) [Hammar C/2 bild 24 nr 47](https://sok.riksarkivet.se/bildvisning/C0000630_00024)
+I Stina Larsdotters födelsenotis 1752 läser jag moderns namn som Elisabet Eriksdotter. Dopboken anger också Elisabet Ersdotter i Skalltorp den 11 april 1714. Sambandet mellan barnet i Skalltorp och modern i Berga behöver en vigsel eller ett husförhör. [Hammar C/1 bild 82 nr 16](https://sok.riksarkivet.se/bildvisning/C0000629_00082) [Hammar C/2 bild 24 nr 47](https://sok.riksarkivet.se/bildvisning/C0000630_00024)
 
 ### Erik Johansson
 
@@ -140,29 +140,27 @@ Dopnotisen i Skalltorp 1714 saknar moderns namn. Exportens uppgift om Maria Nils
 
 ### Stina Göransdotter
 
-**Födelseåret 1766 i MyHeritage stämmer.** Exporten från 2018 anger 1762. Husförhöret i Norra Kärra anger 26 januari 1766 och Tomtevik. Födelsenotis nr 5 anger Stina Göransdotter i Tomtevik, född den 26:e och döpt den 28:e. Föräldrarna var Göran Andersson och Kerstin Olofsdotter. Dödboken anger Stina Göransdotter i Norra Kärra den 28 augusti 1802, **36 år och 7 månader**. Åldern stämmer med födelsedatumet. Boken har en gemensam datumkolumn för döda och begravda. I nästa husförhör står Anders kvar med barnen. [Hammar C/2 s. 78 nr 5](https://sok.riksarkivet.se/bildvisning/C0000630_00097) · [A I/1 a bild 318](https://sok.riksarkivet.se/bildvisning/C0000605_00318) · [C/2 s. 233 nr 44](https://sok.riksarkivet.se/bildvisning/C0000630_00256) · [A I/2 b s. 72](https://sok.riksarkivet.se/bildvisning/C0000608_00080)
+Husförhöret i Norra Kärra anger 26 januari 1766 och Tomtevik. Födelsenotis nr 5 anger Stina Göransdotter i Tomtevik, född den 26:e och döpt den 28:e. Föräldrarna var Göran Andersson och Kerstin Olofsdotter. Dödboken anger Stina Göransdotter i Norra Kärra den 28 augusti 1802, **36 år och 7 månader**. Åldern stämmer med födelsedatumet. Boken har en gemensam datumkolumn för döda och begravda. I nästa husförhör står Anders kvar med barnen. [Hammar C/2 s. 78 nr 5](https://sok.riksarkivet.se/bildvisning/C0000630_00097) · [A I/1 a bild 318](https://sok.riksarkivet.se/bildvisning/C0000605_00318) · [C/2 s. 233 nr 44](https://sok.riksarkivet.se/bildvisning/C0000630_00256) · [A I/2 b s. 72](https://sok.riksarkivet.se/bildvisning/C0000608_00080)
 
 ### Maria Josefina Andersdotter
 
-**Modern är belagd.** Maria Josephina föddes den 15 mars 1832 och döptes den 18:e i Askersunds stad. Hon står som ”oäkta”. Modern är pigan Sara Andersdotter, 26 år, i gård nr 160. Fadersnamn saknas. Husförhöret vid nr 160 anger Maria Josefina med samma födelsedatum som Saras utomäktenskapliga dotter. Den tidigare hänvisningen till s. 135 gällde 1842. Rätt sida är 74. [Askersunds stad C/4 s. 74](https://sok.riksarkivet.se/bildvisning/C0000102_00044) · [A I/9 bild 121](https://sok.riksarkivet.se/bildvisning/C0000095_00121)
+**Modern är belagd.** Maria Josephina föddes den 15 mars 1832 och döptes den 18:e i Askersunds stad. Hon står som ”oäkta”. Modern är pigan Sara Andersdotter, 26 år, i gård nr 160. Fadersnamn saknas. Husförhöret vid nr 160 anger Maria Josefina med samma födelsedatum som Saras utomäktenskapliga dotter. [Askersunds stad C/4 s. 74](https://sok.riksarkivet.se/bildvisning/C0000102_00044) · [A I/9 bild 121](https://sok.riksarkivet.se/bildvisning/C0000095_00121)
 
 Inflyttningsnotis 68 anger pigan Maria Josefina Andersdotter från Stockholm till Dalby 1855. På s. 248 står samma inflyttningsnummer, födelsedatum och Askersund. På samma sida finns drängen Carl Fredric Carlsson. Den 14 februari 1858 vigdes Carl Fredric från Upsala och Maria Josefina från Dalby. I Upsala står de med sonen Johan Ferdinand. [Hammar B/1 nr 68](https://sok.riksarkivet.se/bildvisning/C0000627_00050) · [A I/10 a s. 248](https://sok.riksarkivet.se/bildvisning/C0000623_00259) · [E I/2 nr 2](https://sok.riksarkivet.se/bildvisning/C0000633_00071) · [A I/12 a s. 236](https://sok.riksarkivet.se/bildvisning/C0001961_00223)
 
 ### Sara Andersdotter i Sänntorp
 
-**Befintlig profil i Johansson-trädet.** Sara finns redan under namnet Sara Sofia Andersdotter, född 4 mars 1806 i Askersund. Föräldrarna Anders Andersson och Sara Pehrsdotter, maken Anders Gustaf Olsson och dottern Clara Lovisa stämmer med kyrkböckerna. Profilen visar även Nordhammar och Grillrödjan. Maria Josefina saknas bland hennes barn och står i stället som dotter till Sara Stina. Jag har belägg för förnamnet Sara. Tillägget Sofia behöver en egen källa. [Sara Sofia Andersdotter](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14501148) · [Maria Josefina Andersdotter](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500128) · [Sara Stina Andersdotter](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14507351)
+Sara föddes den 4 mars 1806 i Sänntorp och döptes den 9:e. Föräldrarna var bonden Anders Andersson och hustrun Sara Persdotter. [Askersunds stad C/3 s. 105](https://sok.riksarkivet.se/bildvisning/C0000101_00065)
 
-**Två skilda kvinnor.** [MyHeritage](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14507351) anger Sara Stina, född 18 april 1806 i Snavlunda, död 20 oktober 1833. Det finns en Sara Stina med det födelsedatumet. Maria Josefinas mor har däremot födelsedatum 4 mars 1806 i Askersund i tre husförhör. Hon levde 1836 och står tillsammans med Maria i Brattebro. Två familjer bodde på gårdar med samma namn i olika församlingar. [Snavlunda C/3 bild 58 nr 12](https://sok.riksarkivet.se/bildvisning/C0001379_00058) · [Askersunds stad A I/9 bild 121](https://sok.riksarkivet.se/bildvisning/C0000095_00121) · [Hammar A I/7 a s. 140](https://sok.riksarkivet.se/bildvisning/C0000617_00157)
+År 1831 flyttade Sara från gård nr 26 till nr 160 i Askersund. Husförhöret där anger hennes födelsedatum och dottern Maria Josefina, född den 15 mars 1832. [Askersunds stad C/4 s. 74](https://sok.riksarkivet.se/bildvisning/C0000102_00044) · [A I/9 bild 121](https://sok.riksarkivet.se/bildvisning/C0000095_00121)
 
-**Sara Andersdotter** står i både födelsenotisen och husförhöret vid gård 160. Husförhöret anger 4 mars 1806 och inflyttning 1831 från nr 26. Dopvittnena omfattar torparen Anders Andersson i Kryddbacken och pigan Maja Cajsa Andersdotter. Förnamnet Stina hör till flickan i Snavlunda. [Askersunds stad C/4 s. 74](https://sok.riksarkivet.se/bildvisning/C0000102_00044) · [A I/9 bild 121](https://sok.riksarkivet.se/bildvisning/C0000095_00121)
+Saras bror Anders Andersson i Kryddbacken var dopvittne vid Marias dop 1832 och giftoman vid Saras vigsel 1836. [Askersunds stad A I/9 bild 28](https://sok.riksarkivet.se/bildvisning/C0000095_00028) · [C/3 s. 105](https://sok.riksarkivet.se/bildvisning/C0000101_00065) · [C/4 s. 74](https://sok.riksarkivet.se/bildvisning/C0000102_00044) · [Askersunds landsförsamling E/2 nr 12](https://sok.riksarkivet.se/bildvisning/C0000084_00084)
 
-Vid nr 26 står Sara Andersdotter, född 4 mars 1806, med hänvisning till nr 160 år 1831. Födelsenotisen för Sara i Sänntorp anger 4 mars 1806, dop den 9:e och föräldrarna bonden Anders Andersson och hustrun Sara Persdotter. Föräldrarna stämmer med exporten. Identiteten stöds också av att Saras bror Anders Andersson i Kryddbacken var giftoman vid vigseln 1836. Han var dopvittne vid Marias dop 1832. [Askersunds stad A I/9 bild 28](https://sok.riksarkivet.se/bildvisning/C0000095_00028) · [C/3 s. 105](https://sok.riksarkivet.se/bildvisning/C0000101_00065) · [C/4 s. 74](https://sok.riksarkivet.se/bildvisning/C0000102_00044) · [Askersunds landsförsamling E/2 nr 12](https://sok.riksarkivet.se/bildvisning/C0000084_00084)
-
-**Samma Sara är belagd i Brattebro.** Vid vigseln den 23 oktober 1836 står Sara Andersdotter i Nordhammar, 30 år. I Brattebro står Sara med födelsedatum 4 mars 1806, maken Anders Gustaf Olsson samt Maria Josefina, född 15 mars 1832, och Clara Lovisa, född 25 oktober 1837. Senare finns paret i Grillrödjan. [Hammar A I/7 a s. 140](https://sok.riksarkivet.se/bildvisning/C0000617_00157) · [C/7 bild 89](https://sok.riksarkivet.se/bildvisning/C0000631_00089) · [A I/10 a s. 190](https://sok.riksarkivet.se/bildvisning/C0000623_00200) · [A I/11 a s. 193](https://sok.riksarkivet.se/bildvisning/C0000625_00214)
+Sara gifte sig med Anders Gustaf Olsson den 23 oktober 1836. Vid vigseln bodde hon i Nordhammar. I Brattebro står Sara med födelsedatum 4 mars 1806, maken Anders Gustaf Olsson samt Maria Josefina, född 15 mars 1832, och Clara Lovisa, född 25 oktober 1837. Senare finns paret i Grillrödjan. [Hammar A I/7 a s. 140](https://sok.riksarkivet.se/bildvisning/C0000617_00157) · [C/7 bild 89](https://sok.riksarkivet.se/bildvisning/C0000631_00089) · [A I/10 a s. 190](https://sok.riksarkivet.se/bildvisning/C0000623_00200) · [A I/11 a s. 193](https://sok.riksarkivet.se/bildvisning/C0000625_00214)
 
 ### Sara Stina Andersdotter i Snavlunda
 
-**Annan person än Marias mor.** Snavlundas dödbok för oktober 1833 anger bara ett dödsfall, den 29:e, för en annan person. MyHeritages dödsdatum 20 oktober saknar stöd här. [Snavlunda F/3 bild 63](https://sok.riksarkivet.se/bildvisning/C0001386_00063) Sara Stina föddes den 18 april 1806 i Sänntorp i Snavlunda och döptes den 20:e. Föräldrarna var Anders Nilsson och Sara Ersdotter. Hennes födelsedatum och föräldrar stämmer med MyHeritage. Släktledet via denna familj faller bort från Marias antavla. [Snavlunda C/3 bild 58 nr 12](https://sok.riksarkivet.se/bildvisning/C0001379_00058)
+Snavlundas dödbok för oktober 1833 anger bara ett dödsfall, den 29:e, för en annan person. MyHeritages dödsdatum 20 oktober saknar stöd här. [Snavlunda F/3 bild 63](https://sok.riksarkivet.se/bildvisning/C0001386_00063) Sara Stina föddes den 18 april 1806 i Sänntorp i Snavlunda och döptes den 20:e. Föräldrarna var Anders Nilsson och Sara Ersdotter. Hennes födelsedatum och föräldrar stämmer med MyHeritage. Släktledet via denna familj faller bort från Marias antavla. [Snavlunda C/3 bild 58 nr 12](https://sok.riksarkivet.se/bildvisning/C0001379_00058)
 
 ### Anders Nilsson i Snavlunda
 
@@ -198,7 +196,7 @@ Uppgiften kommer från MyHeritage. Födelsenotisen för Sara i Bölorna anger in
 
 ### Anders Andersson
 
-Fadern till Sara i Sänntorp 1806. Namnet stämmer med exporten. I stadens födelsebok står tre notiser den 30 april 1778. Ingen av dem gäller en Anders med föräldrarna i exporten. Uppgifterna om Ekeberg och död den 3 februari 1820 i Sänntorp är öppna. [Askersunds stad C/2 bild 112](https://sok.riksarkivet.se/bildvisning/C0000100_00112) Sonen Anders Andersson i Kryddbacken är en separat person. [Askersunds stad C/3 s. 105](https://sok.riksarkivet.se/bildvisning/C0000101_00065)
+Far till Sara Andersdotter, född i Sänntorp 1806. Uppgifterna om Ekeberg och död den 3 februari 1820 i Sänntorp är öppna. [Askersunds stad C/2 bild 112](https://sok.riksarkivet.se/bildvisning/C0000100_00112) Sonen Anders Andersson i Kryddbacken är en separat person. [Askersunds stad C/3 s. 105](https://sok.riksarkivet.se/bildvisning/C0000101_00065)
 
 ### Anders Hansson i Spjuthult
 
@@ -218,7 +216,7 @@ Fadern till Sara i Sänntorp 1806. Namnet stämmer med exporten. I stadens föde
 
 ### Sara Persdotter
 
-Modern till Sara i Sänntorp 1806. Namnet stämmer med exportens Sara Pehrsdotter. Sara i Dammen föddes den 22 januari 1785 och döptes den 23:e. Föräldrarna var Pehr Pehrsson och Brita Persdotter. Husförhören visar samma familj och datum. Sambandet med Sara i Sänntorp behöver styrkas med vigsel eller flyttning. Dödsdatumet 8 april 1865 i Kryddbacken är ännu öppet. [Askersunds landsförsamling C/4 bild 24 nr 6](https://sok.riksarkivet.se/bildvisning/C0000080_00024) · [A I/1 s. 151](https://sok.riksarkivet.se/bildvisning/C0000054_00087) · [A I/2 s. 116](https://sok.riksarkivet.se/bildvisning/C0000055_00129) · [Askersunds stad C/3 s. 105](https://sok.riksarkivet.se/bildvisning/C0000101_00065)
+Mor till Sara Andersdotter, född i Sänntorp 1806. Sara i Dammen föddes den 22 januari 1785 och döptes den 23:e. Föräldrarna var Pehr Pehrsson och Brita Persdotter. Husförhören visar samma familj och datum. Sambandet med Sara i Sänntorp behöver styrkas med vigsel eller flyttning. Dödsdatumet 8 april 1865 i Kryddbacken är ännu öppet. [Askersunds landsförsamling C/4 bild 24 nr 6](https://sok.riksarkivet.se/bildvisning/C0000080_00024) · [A I/1 s. 151](https://sok.riksarkivet.se/bildvisning/C0000054_00087) · [A I/2 s. 116](https://sok.riksarkivet.se/bildvisning/C0000055_00129) · [Askersunds stad C/3 s. 105](https://sok.riksarkivet.se/bildvisning/C0000101_00065)
 
 ### Sara Persdotter i Dammen
 
@@ -264,17 +262,17 @@ Modern och barnen flyttas från s. 141 till s. 345 hos Carl Gustaf Ersson. Präs
 
 I vigselnotis 5 står Christina Carolina Andersdotter i Majtorp. Lysning 6 maj och vigsel 22 juni 1860. Amanda föddes mellan dessa datum. I notisen nämns ett häradsrättsutslag om Christinas lägersman Carl Gustaf Carlsson. Vilket barn utslaget avser behöver kontrolleras i domboken. [Snavlunda E I/1 nr 5](https://sok.riksarkivet.se/bildvisning/C0001383_00084)
 
-**Födelsedatum och namnordning avviker.** I Askersunds landsförsamling står Carolina Christina från Rappåsen, född 20 november 1836 och döpt den 27:e. I Snavlunda står Christina Carolina Andersdotter, född 21 november 1836 i Askersunds landsförsamling. Följ hänvisningarna från s. 165 via s. 308 och 141 till s. 345. Sambandet med flickan i Rappåsen är sannolikt. Flytten mellan socknarna återstår att belägga. [Askersunds landsförsamling C/5 bild 76](https://sok.riksarkivet.se/bildvisning/C0000081_00076) · [Snavlunda A I/14 s. 165](https://sok.riksarkivet.se/bildvisning/C0001375_00174) · [s. 308](https://sok.riksarkivet.se/bildvisning/C0001375_00321)
+I Askersunds landsförsamling står Carolina Christina från Rappåsen, född 20 november 1836 och döpt den 27:e. I Snavlunda står Christina Carolina Andersdotter, född 21 november 1836 i Askersunds landsförsamling. Följ hänvisningarna från s. 165 via s. 308 och 141 till s. 345. Sambandet med flickan i Rappåsen är sannolikt. Flytten mellan socknarna återstår att belägga. [Askersunds landsförsamling C/5 bild 76](https://sok.riksarkivet.se/bildvisning/C0000081_00076) · [Snavlunda A I/14 s. 165](https://sok.riksarkivet.se/bildvisning/C0001375_00174) · [s. 308](https://sok.riksarkivet.se/bildvisning/C0001375_00321)
 
 I nästa längd står Carolina Christina kvar i Rappåsen. På Anders rad läser jag utflyttning till Snavlunda 1847. Det stärker sambandet. Jag kunde ännu inte identifiera familjen bland inflyttade 1847. [Askersunds landsförsamling A I/10 a s. 163](https://sok.riksarkivet.se/bildvisning/C0000070_00176) · [Snavlunda B/1 bild 55](https://sok.riksarkivet.se/bildvisning/C0001376_00055) · [bild 56](https://sok.riksarkivet.se/bildvisning/C0001376_00056) · [bild 57](https://sok.riksarkivet.se/bildvisning/C0001376_00057)
 
 ### Anders Pehrsson
 
-I Rappåsen läser jag Anders Pärsson, född 11 oktober 1800. Carolina Christina står bland barnen med datumet 20 november 1836. Samma familj finns kvar på s. 163 i nästa längd. Datum och namn stämmer med trädets Anders Pehrsson. I Aspafallet står en flytt till Hammar 1818. Återkomsten till Askersund behöver följas. [Askersunds landsförsamling A I/4 b s. 204](https://sok.riksarkivet.se/bildvisning/C0000059_00217) Födelseboken anger Anders i Winnasjön, född den 11 oktober 1800 och döpt den 12:e. Föräldrarna var Peter Pehrsson och Stina Lisa Ersdotter. Familjen kan följas till Aspafallet. [Askersunds landsförsamling C/4 bild 76](https://sok.riksarkivet.se/bildvisning/C0000080_00076) · [A I/2 s. 191](https://sok.riksarkivet.se/bildvisning/C0000055_00205) · [A I/4 b s. 204](https://sok.riksarkivet.se/bildvisning/C0000059_00217) · [Askersunds landsförsamling A I/8 a s. 163](https://sok.riksarkivet.se/bildvisning/C0000066_00177) · [A I/9 a s. 163](https://sok.riksarkivet.se/bildvisning/C0000068_00179)
+I Rappåsen läser jag Anders Pärsson, född 11 oktober 1800. Carolina Christina står bland barnen med datumet 20 november 1836. Samma familj finns kvar på s. 163 i nästa längd. I Aspafallet står en flytt till Hammar 1818. Återkomsten till Askersund behöver följas. [Askersunds landsförsamling A I/4 b s. 204](https://sok.riksarkivet.se/bildvisning/C0000059_00217) Födelseboken anger Anders i Winnasjön, född den 11 oktober 1800 och döpt den 12:e. Föräldrarna var Peter Pehrsson och Stina Lisa Ersdotter. Familjen kan följas till Aspafallet. [Askersunds landsförsamling C/4 bild 76](https://sok.riksarkivet.se/bildvisning/C0000080_00076) · [A I/2 s. 191](https://sok.riksarkivet.se/bildvisning/C0000055_00205) · [A I/4 b s. 204](https://sok.riksarkivet.se/bildvisning/C0000059_00217) · [Askersunds landsförsamling A I/8 a s. 163](https://sok.riksarkivet.se/bildvisning/C0000066_00177) · [A I/9 a s. 163](https://sok.riksarkivet.se/bildvisning/C0000068_00179)
 
 ### Peter Pehrsson i Winnasjön
 
-**Far till Anders född 1800.** Peter står med födelseåret 1767, hustrun Stina Lisa och sonen Anders i Winnasjön. Familjen återfinns i Bråten och sedan i Aspafallet. Där anges att Peter drunknade den 24 juli 1818. Året och dödsdagen stämmer med exporten. I den äldre längden anges Lind vid Peters namn. Där finns drängen Petter Pettersson, född 1767, med datumet 10 oktober. Födelseboken anger Petter i Lind med föräldrarna Peter Larsson och Karin Bengtsdotter. Födelsenotisen står bland februarifödslarna, medan drängen i Lind har datumet 10 oktober. Sambandet med Peter i Winnasjön är öppet. [Askersunds landsförsamling A I/1 s. 249](https://sok.riksarkivet.se/bildvisning/C0000054_00136) · [A I/1 s. 211](https://sok.riksarkivet.se/bildvisning/C0000054_00117) · [C/3 bild 180](https://sok.riksarkivet.se/bildvisning/C0000079_00180) [Askersunds landsförsamling C/4 bild 76](https://sok.riksarkivet.se/bildvisning/C0000080_00076) · [A I/2 s. 191](https://sok.riksarkivet.se/bildvisning/C0000055_00205) · [A I/3 b s. 851](https://sok.riksarkivet.se/bildvisning/C0000057_00219) · [A I/4 b s. 204](https://sok.riksarkivet.se/bildvisning/C0000059_00217)
+**Far till Anders född 1800.** Peter står med födelseåret 1767, hustrun Stina Lisa och sonen Anders i Winnasjön. Familjen återfinns i Bråten och sedan i Aspafallet. Där anges att Peter drunknade den 24 juli 1818. I den äldre längden anges Lind vid Peters namn. Där finns drängen Petter Pettersson, född 1767, med datumet 10 oktober. Födelseboken anger Petter i Lind med föräldrarna Peter Larsson och Karin Bengtsdotter. Födelsenotisen står bland februarifödslarna, medan drängen i Lind har datumet 10 oktober. Sambandet med Peter i Winnasjön är öppet. [Askersunds landsförsamling A I/1 s. 249](https://sok.riksarkivet.se/bildvisning/C0000054_00136) · [A I/1 s. 211](https://sok.riksarkivet.se/bildvisning/C0000054_00117) · [C/3 bild 180](https://sok.riksarkivet.se/bildvisning/C0000079_00180) [Askersunds landsförsamling C/4 bild 76](https://sok.riksarkivet.se/bildvisning/C0000080_00076) · [A I/2 s. 191](https://sok.riksarkivet.se/bildvisning/C0000055_00205) · [A I/3 b s. 851](https://sok.riksarkivet.se/bildvisning/C0000057_00219) · [A I/4 b s. 204](https://sok.riksarkivet.se/bildvisning/C0000059_00217)
 
 ### Petter Pettersson i Lind
 
@@ -282,11 +280,11 @@ Födelseboken anger Petter i Lind i februari 1767, son till Peter Larsson och Ka
 
 ### Pehr Larsson i Lind
 
-**Far till Petter i Lind.** Dopnotisen 1767 anger Peter Larsson. I Lind står även en äldre Peter Larsson med hustrun Karin Bengtsdotter. Årtalet där är 1724. Exporten anger 1723 i Sörängen. Den 3 oktober 1723 döptes Pär i Sörängen, son till Lars Pärsson och Karin Tyresdotter. Datumet stämmer med exporten. Kopplingen till Lind och dödsdagen 15 maj 1801 i Bro Norregård återstår att kontrollera. [Askersunds landsförsamling C/3 bild 61](https://sok.riksarkivet.se/bildvisning/C0000079_00061) [Askersunds landsförsamling C/3 bild 180](https://sok.riksarkivet.se/bildvisning/C0000079_00180) · [A I/1 s. 211](https://sok.riksarkivet.se/bildvisning/C0000054_00117)
+**Far till Petter i Lind.** Dopnotisen 1767 anger Peter Larsson. I Lind står även en äldre Peter Larsson med hustrun Karin Bengtsdotter. Årtalet där är 1724. Exporten anger 1723 i Sörängen. Den 3 oktober 1723 döptes Pär i Sörängen, son till Lars Pärsson och Karin Tyresdotter. Kopplingen till Lind och dödsdagen 15 maj 1801 i Bro Norregård återstår att kontrollera. [Askersunds landsförsamling C/3 bild 61](https://sok.riksarkivet.se/bildvisning/C0000079_00061) [Askersunds landsförsamling C/3 bild 180](https://sok.riksarkivet.se/bildvisning/C0000079_00180) · [A I/1 s. 211](https://sok.riksarkivet.se/bildvisning/C0000054_00117)
 
 ### Karin Bengtsdotter i Lind
 
-**Förnamnet avviker.** Vid Petters dop 1767 står Karin Bengtsdotter. Husförhöret i Lind anger också Karin Bengtsdotter, född 1729. Exporten anger Caisa Bengtsdotter, född 10 mars 1730. **Födelseboken anger Karin** i Lind, född den 10 mars 1730 och döpt den 13:e. Föräldrarna var Bengt Börjesson och Brigitta Jönsdotter. Datum och ort överensstämmer med exporten. Tre källor stöder Karin. Året 1729 i husförhöret avviker med ett år. [Askersunds landsförsamling C/3 bild 96 nr 17](https://sok.riksarkivet.se/bildvisning/C0000079_00096) [Askersunds landsförsamling C/3 bild 180](https://sok.riksarkivet.se/bildvisning/C0000079_00180) · [A I/1 s. 211](https://sok.riksarkivet.se/bildvisning/C0000054_00117)
+Karin föddes i Lind den 10 mars 1730 och döptes den 13:e. Föräldrarna var Bengt Börjesson och Brigitta Jönsdotter. Vid Petters dop 1767 står Karin som mor. Husförhöret i Lind anger födelseåret 1729. [Askersunds landsförsamling C/3 bild 96 nr 17](https://sok.riksarkivet.se/bildvisning/C0000079_00096) [Askersunds landsförsamling C/3 bild 180](https://sok.riksarkivet.se/bildvisning/C0000079_00180) · [A I/1 s. 211](https://sok.riksarkivet.se/bildvisning/C0000054_00117)
 
 ### Bengt Börjesson i Lind
 
@@ -314,11 +312,11 @@ MyHeritage visar endast patronymikonet Nilsson. Karin Tyresdotters namn pekar p�
 
 ### Erik Jonsson i Lönndalen
 
-**Starkt stöd för faderskapet.** I Lönndalen står Eric Jonsson, född 1741, med hustrun Caisa Andersdotter och dottern Stina Lisa 1771. Födelsenotisen anger sockenskräddaren Eric och samma mor. Födelseåret stämmer med exporten. Dödsdagen 23 februari 1825 återstår att kontrollera. [Askersunds landsförsamling A I/1 s. 149](https://sok.riksarkivet.se/bildvisning/C0000054_00086) · [C/3 bild 185 nr 57](https://sok.riksarkivet.se/bildvisning/C0000079_00185)
+**Starkt stöd för faderskapet.** I Lönndalen står Eric Jonsson, född 1741, med hustrun Caisa Andersdotter och dottern Stina Lisa 1771. Födelsenotisen anger sockenskräddaren Eric och samma mor. Dödsdagen 23 februari 1825 återstår att kontrollera. [Askersunds landsförsamling A I/1 s. 149](https://sok.riksarkivet.se/bildvisning/C0000054_00086) · [C/3 bild 185 nr 57](https://sok.riksarkivet.se/bildvisning/C0000079_00185)
 
 ### Cajsa Andersdotter i Lönndalen
 
-**Rättelse av patronymikon.** Exporten anger Cajsa Jonsson med Andersdotter som gift namn. I Lönndalen står hustrun Caisa Andersdotter, född 1740. Även vid Stina Lisas dop står Cajsa Andersdotter. Jonsson är makens patronymikon. Dödsdagen 26 maj 1822 återstår att kontrollera. [Askersunds landsförsamling A I/1 s. 149](https://sok.riksarkivet.se/bildvisning/C0000054_00086) · [C/3 bild 185 nr 57](https://sok.riksarkivet.se/bildvisning/C0000079_00185)
+I Lönndalen står hustrun Caisa Andersdotter, född 1740. Även vid Stina Lisas dop står Cajsa Andersdotter. Dödsdagen 26 maj 1822 återstår att kontrollera. [Askersunds landsförsamling A I/1 s. 149](https://sok.riksarkivet.se/bildvisning/C0000054_00086) · [C/3 bild 185 nr 57](https://sok.riksarkivet.se/bildvisning/C0000079_00185)
 
 ### Sara Carlsdotter
 
@@ -328,7 +326,7 @@ I Holmen står bara den yngre Sara med föräldrarna och systern Maria Cajsa. P�
 
 ### Carl Gustaf Ersson
 
-**Belagd som Christinas make. Faderskapet till Amanda är öppet.** I Sjöfallet föddes Carl Gustaf den 25 oktober 1820 och döptes den 27:e. Fadern var Eric Pärsson och modern Greta Lisa Askerling. Födelsenotisen stöder exportens datum. De första husförhören anger 24 oktober. Familjen flyttade 1827 till Snickartorpet. I Östra Erstorp står Carl Gustaf kvar med föräldrarna till 1844. [Snavlunda C/3 nr 44](https://sok.riksarkivet.se/bildvisning/C0001379_00104) · [A I/6 s. 208](https://sok.riksarkivet.se/bildvisning/C0001367_00230) · [A I/7 s. 163](https://sok.riksarkivet.se/bildvisning/C0001368_00178) · [A I/8 s. 230](https://sok.riksarkivet.se/bildvisning/C0001369_00250) · [s. 235](https://sok.riksarkivet.se/bildvisning/C0001369_00255) · [A I/11 s. 85](https://sok.riksarkivet.se/bildvisning/C0001372_00096)
+**Belagd som Christinas make. Faderskapet till Amanda är öppet.** I Sjöfallet föddes Carl Gustaf den 25 oktober 1820 och döptes den 27:e. Fadern var Eric Pärsson och modern Greta Lisa Askerling. De första husförhören anger 24 oktober. Familjen flyttade 1827 till Snickartorpet. I Östra Erstorp står Carl Gustaf kvar med föräldrarna till 1844. [Snavlunda C/3 nr 44](https://sok.riksarkivet.se/bildvisning/C0001379_00104) · [A I/6 s. 208](https://sok.riksarkivet.se/bildvisning/C0001367_00230) · [A I/7 s. 163](https://sok.riksarkivet.se/bildvisning/C0001368_00178) · [A I/8 s. 230](https://sok.riksarkivet.se/bildvisning/C0001369_00250) · [s. 235](https://sok.riksarkivet.se/bildvisning/C0001369_00255) · [A I/11 s. 85](https://sok.riksarkivet.se/bildvisning/C0001372_00096)
 
 **Datumändringen går att följa.** År 1844 flyttade han från s. 85 till s. 39, sedan till Krigstorp 1845 och Norra Brickan 1847. Där står fortfarande 24 oktober. Hänvisningen från Norra Brickan 1848 till s. 299 ger ett glapp. På s. 299 finns en annan Carl Gustaf, född 1846. En återkommande anmärkning på s. 276, s. 44 och s. 341 stärker sambandet mellan drängen i Norra Brickan och den i Österstugan. [Snavlunda A I/13 s. 44](https://sok.riksarkivet.se/bildvisning/C0001374_00055) · [s. 341](https://sok.riksarkivet.se/bildvisning/C0001374_00355) [Snavlunda A I/11 s. 39](https://sok.riksarkivet.se/bildvisning/C0001372_00049) · [s. 240](https://sok.riksarkivet.se/bildvisning/C0001372_00261) · [A I/12 s. 266](https://sok.riksarkivet.se/bildvisning/C0001373_00293) · [s. 276](https://sok.riksarkivet.se/bildvisning/C0001373_00303) · [s. 299](https://sok.riksarkivet.se/bildvisning/C0001373_00325)
 
@@ -340,17 +338,17 @@ I Holmen står bara den yngre Sara med föräldrarna och systern Maria Cajsa. P�
 
 ### Petter Ersson i Östra Perstorp
 
-**Belagd som Eric Pärssons far.** Eric föddes i Svinnersta 5 januari 1794. I Svinnersta Norrgård står Petter Ersson, född 11 september 1766 i församlingen, med hustrun Anna Jönsdotter och sonen Eric med samma födelsedag. Familjen återfinns i Östra Perstorp. Där dog torparen Peter Ersson 5 maj 1812 och begravdes den 10:e, 46 år. Uppgifterna stämmer med exporten. [Snavlunda C/3 bild 44](https://sok.riksarkivet.se/bildvisning/C0001379_00044) · [A I/3 s. 41](https://sok.riksarkivet.se/bildvisning/C0001364_00032) · [A I/4 s. 36](https://sok.riksarkivet.se/bildvisning/C0001365_00050) · [F/3 bild 41 nr 18](https://sok.riksarkivet.se/bildvisning/C0001386_00041)
+**Belagd som Eric Pärssons far.** Eric föddes i Svinnersta 5 januari 1794. I Svinnersta Norrgård står Petter Ersson, född 11 september 1766 i församlingen, med hustrun Anna Jönsdotter och sonen Eric med samma födelsedag. Familjen återfinns i Östra Perstorp. Där dog torparen Peter Ersson 5 maj 1812 och begravdes den 10:e, 46 år. [Snavlunda C/3 bild 44](https://sok.riksarkivet.se/bildvisning/C0001379_00044) · [A I/3 s. 41](https://sok.riksarkivet.se/bildvisning/C0001364_00032) · [A I/4 s. 36](https://sok.riksarkivet.se/bildvisning/C0001365_00050) · [F/3 bild 41 nr 18](https://sok.riksarkivet.se/bildvisning/C0001386_00041)
 
 I Svinnersta Västergård står Peter Ersson med födelsedatum 11 september 1766, hustrun Anna Jönsdotter och sonen Eric. På samma sida står föräldrarna Eric Nilsson och Kjerstin Persdotter. Dopboken anger Pär i Svinnersta den 11 september 1766 med samma föräldrar. Datumkolumnen avser dopet. [Snavlunda A I/2 s. 43](https://sok.riksarkivet.se/bildvisning/C0001363_00033) · [C/2 bild 151](https://sok.riksarkivet.se/bildvisning/C0001378_00151)
 
 ### Eric Nilsson i Svinnersta Västergård
 
-**Belagd som Petters far.** Dödboken anger som föräldrar Nils, vars patronymikon jag läser som Ersson, och Anna Sunesdotter. MyHeritage anger Nils Jonsson och Brita Jonsson Sunesdotter. Vigseln 1730 och gårdsnamnet Ödesdovra i Erics födelsenotis ger stöd åt MyHeritages föräldrapar. Födelsenotisen anger bara barnets namn och ort. Föräldrarna är därför troliga. [Eric Pärssons antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500272) Husförhöret anger 23 februari 1735. Dopboken anger att Eric Nilsson föddes den **16 februari** och döptes den **23 februari**. Födelsedatumet i exporten motsvarar dopdagen. Dödboken anger Eric Nilsson från Svinnersta Västergård, död **28 april 1796** och begravd den 5 maj. Åldern 61 år, 2 månader och 4 dagar stöder födelseåret. Exporten anger 23 februari som dödsdag. [Snavlunda C/2 bild 81](https://sok.riksarkivet.se/bildvisning/C0001378_00081) · [A I/2 s. 43](https://sok.riksarkivet.se/bildvisning/C0001363_00033) · [F/3 bild 28](https://sok.riksarkivet.se/bildvisning/C0001386_00028)
+**Belagd som Petters far.** Dödboken anger som föräldrar Nils, vars patronymikon jag läser som Ersson, och Anna Sunesdotter. Vigseln 1730 och gårdsnamnet Ödesdovra i Erics födelsenotis talar för Nils Jonsson och Brita Sunesdotter. Födelsenotisen anger bara barnets namn och ort. Föräldrarna är därför troliga. [Eric Pärssons antavla](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500272) Husförhöret anger 23 februari 1735. Dopboken anger att Eric Nilsson föddes den **16 februari** och döptes den **23 februari**. Dödboken anger Eric Nilsson från Svinnersta Västergård, död **28 april 1796** och begravd den 5 maj. Åldern 61 år, 2 månader och 4 dagar stöder födelseåret. [Snavlunda C/2 bild 81](https://sok.riksarkivet.se/bildvisning/C0001378_00081) · [A I/2 s. 43](https://sok.riksarkivet.se/bildvisning/C0001363_00033) · [F/3 bild 28](https://sok.riksarkivet.se/bildvisning/C0001386_00028)
 
 ### Kerstin Persdotter i Svinnersta Västergård
 
-**Belagd som Petters mor.** I dopboken står Kerstin Pärsdotter från Svinnersta Norrgård, född den 9 januari 1742 och döpt den 10:e. I Västergården står samma födelsedatum för Eric Nilssons hustru. Dödboken anger änkan Kjerstin Pehrsdotter från Svinnersta Västergård, död 27 april 1801 och begravd den 3 maj, 59 år, 3 månader och 17 dagar. Där anges Pehr Pehrsson som far. MyHeritage anger Per Eriksson. I Västergården står svärfadern Pär Ersson hos Eric och Kerstin. Vigseln 1727 och dödsdagen i födelsebokens marginal stöder MyHeritages uppgift. Dödboken 1801 avviker. [Snavlunda A I/1 bild 27](https://sok.riksarkivet.se/bildvisning/C0001362_00027) [Snavlunda C/2 bild 97](https://sok.riksarkivet.se/bildvisning/C0001378_00097) · [A I/2 s. 43](https://sok.riksarkivet.se/bildvisning/C0001363_00033) · [F/3 bild 32](https://sok.riksarkivet.se/bildvisning/C0001386_00032)
+**Belagd som Petters mor.** I dopboken står Kerstin Pärsdotter från Svinnersta Norrgård, född den 9 januari 1742 och döpt den 10:e. I Västergården står samma födelsedatum för Eric Nilssons hustru. Dödboken anger änkan Kjerstin Pehrsdotter från Svinnersta Västergård, död 27 april 1801 och begravd den 3 maj, 59 år, 3 månader och 17 dagar. Där anges Pehr Pehrsson som far. I Västergården står svärfadern Pär Ersson hos Eric och Kerstin. Vigseln 1727 och dödsdagen i födelsebokens marginal stöder att Per Eriksson var Kerstins far. [Snavlunda A I/1 bild 27](https://sok.riksarkivet.se/bildvisning/C0001362_00027) [Snavlunda C/2 bild 97](https://sok.riksarkivet.se/bildvisning/C0001378_00097) · [A I/2 s. 43](https://sok.riksarkivet.se/bildvisning/C0001363_00033) · [F/3 bild 32](https://sok.riksarkivet.se/bildvisning/C0001386_00032)
 
 ### Nils Jonsson i Ödesdovra
 
@@ -378,7 +376,7 @@ I Svinnersta Västergård står Peter Ersson med födelsedatum 11 september 1766
 
 ### Per Eriksson i Svinnersta
 
-**Sannolik far till Kerstin.** I Eric Nilssons hushåll står svärfadern Pär Ersson och hans hustru Karin Jönsdotter. Pär dog den 25 december 1773. Samma dödsdag är antecknad vid Peder i Långstorp, född **29 september 1702** och döpt 5 oktober. Fadern hette Erick Pedersson och modern Maria Nilsdotter. MyHeritage anger 23 september. Per Eriksson i Långstorp vigdes den 4 juni 1727 med Karin Jönsdotter i Sandby. [Snavlunda A I/1 bild 27](https://sok.riksarkivet.se/bildvisning/C0001362_00027) · [C/1 bild 67](https://sok.riksarkivet.se/bildvisning/C0001377_00067) · [bild 148](https://sok.riksarkivet.se/bildvisning/C0001377_00148)
+**Sannolik far till Kerstin.** I Eric Nilssons hushåll står svärfadern Pär Ersson och hans hustru Karin Jönsdotter. Pär dog den 25 december 1773. Samma dödsdag är antecknad vid Peder i Långstorp, född **29 september 1702** och döpt 5 oktober. Fadern hette Erick Pedersson och modern Maria Nilsdotter. Per Eriksson i Långstorp vigdes den 4 juni 1727 med Karin Jönsdotter i Sandby. [Snavlunda A I/1 bild 27](https://sok.riksarkivet.se/bildvisning/C0001362_00027) · [C/1 bild 67](https://sok.riksarkivet.se/bildvisning/C0001377_00067) · [bild 148](https://sok.riksarkivet.se/bildvisning/C0001377_00148)
 
 ### Erick Pedersson i Långstorp
 
@@ -410,7 +408,7 @@ Modern till Peder i Långstorp enligt dopnotisen den 5 oktober 1702. [Snavlunda 
 
 ### Catharina Andersdotter i Guldsmedsboda
 
-**Annas mor heter Catharina Andersdotter i födelseboken.** [Ramundeboda C/1 s. 181](https://sok.riksarkivet.se/bildvisning/C0001222_00102) Husförhören anger 1735 och Bodarne. Dödboken anger torparhustrun Catharina Andersdotter från Guldsmedsboda ägor, död den 2 juni 1803 och begravd den 5:e, 68 år. Föräldrarna anges som Anders Andersson och Anna Pehrsdotter. Dödsdagen stämmer med exporten. Sambandet mellan modern i födelseboken och torparhustrun i Guldsmedsboda har stöd i båda föräldrarnas namn och ursprungsorten. [Snavlunda A I/2 s. 133](https://sok.riksarkivet.se/bildvisning/C0001363_00076) · [A I/3 s. 117](https://sok.riksarkivet.se/bildvisning/C0001364_00074) · [F/3 bild 34](https://sok.riksarkivet.se/bildvisning/C0001386_00034)
+**Annas mor heter Catharina Andersdotter i födelseboken.** [Ramundeboda C/1 s. 181](https://sok.riksarkivet.se/bildvisning/C0001222_00102) Husförhören anger 1735 och Bodarne. Dödboken anger torparhustrun Catharina Andersdotter från Guldsmedsboda ägor, död den 2 juni 1803 och begravd den 5:e, 68 år. Föräldrarna anges som Anders Andersson och Anna Pehrsdotter. Sambandet mellan modern i födelseboken och torparhustrun i Guldsmedsboda har stöd i båda föräldrarnas namn och ursprungsorten. [Snavlunda A I/2 s. 133](https://sok.riksarkivet.se/bildvisning/C0001363_00076) · [A I/3 s. 117](https://sok.riksarkivet.se/bildvisning/C0001364_00074) · [F/3 bild 34](https://sok.riksarkivet.se/bildvisning/C0001386_00034)
 
 ### Anders Andersson, Catharinas far
 
@@ -424,11 +422,11 @@ Dödboken anger Anna Pehrsdotter som mor till Catharina Andersdotter i Guldsmeds
 
 **Belagd som Carl Gustafs mor.** Greta Lisa föddes 17 augusti 1791 i Kvarnen och döptes den 21:e. Föräldrarna var Eric Askerling och Maria Källberg. I Sjöfallet finns båda föräldrarna på samma sida som Greta Lisa med make och barn. Hennes födelsedatum följer henne till Östra Erstorp. [Snavlunda C/3 bild 40](https://sok.riksarkivet.se/bildvisning/C0001379_00040) · [A I/6 s. 208](https://sok.riksarkivet.se/bildvisning/C0001367_00230) · [A I/12 s. 94](https://sok.riksarkivet.se/bildvisning/C0001373_00108)
 
-**Rättelse av dödsort och begravningsdag.** Dödboken anger änkan Greta Lisa Askerling i Östra Erstorp. Hon dog 8 november 1852 och begravdes den 12:e. Exporten anger Sjöfallet och begravning den 8:e. Hennes plats i Amandas antavla är öppen. [Snavlunda A I/13 s. 106](https://sok.riksarkivet.se/bildvisning/C0001374_00119) · [F/3 bild 84](https://sok.riksarkivet.se/bildvisning/C0001386_00084)
+Dödboken anger änkan Greta Lisa Askerling i Östra Erstorp. Hon dog 8 november 1852 och begravdes den 12:e. Hennes plats i Amandas antavla är öppen. [Snavlunda A I/13 s. 106](https://sok.riksarkivet.se/bildvisning/C0001374_00119) · [F/3 bild 84](https://sok.riksarkivet.se/bildvisning/C0001386_00084)
 
 ### Eric Askerling
 
-**Belagd som Greta Lisas far.** Födelsenotisen i Kvarnen anger Eric Askerling och Maria Källberg. I Sjöfallet 1816–1820 står torparen Eric Askerling, född 22 september 1746 i Asker, och hustrun Maja Källberg. Dottern Greta Lisa står längre ned med sin make Eric Pehrsson. Dödboken anger Eric Askerling i Sjöfallet, död den 24 maj 1822 och begravd den 27:e, 76 år. Dödsdagen stämmer med exporten. [Snavlunda C/3 bild 40](https://sok.riksarkivet.se/bildvisning/C0001379_00040) · [A I/6 s. 208](https://sok.riksarkivet.se/bildvisning/C0001367_00230) · [F/3 bild 50](https://sok.riksarkivet.se/bildvisning/C0001386_00050)
+**Belagd som Greta Lisas far.** Födelsenotisen i Kvarnen anger Eric Askerling och Maria Källberg. I Sjöfallet 1816–1820 står torparen Eric Askerling, född 22 september 1746 i Asker, och hustrun Maja Källberg. Dottern Greta Lisa står längre ned med sin make Eric Pehrsson. Dödboken anger Eric Askerling i Sjöfallet, död den 24 maj 1822 och begravd den 27:e, 76 år. [Snavlunda C/3 bild 40](https://sok.riksarkivet.se/bildvisning/C0001379_00040) · [A I/6 s. 208](https://sok.riksarkivet.se/bildvisning/C0001367_00230) · [F/3 bild 50](https://sok.riksarkivet.se/bildvisning/C0001386_00050)
 
 **Födelsedatumet behöver kontrolleras.** I Asker står Eric i Fiskinge ägor, son till ryttaren Nils Fisk och Maria Månsdotter, född **3 september 1746** och döpt den 7:e. Husförhöret i Sjöfallet anger 22 september. Föräldranamnen stämmer med exporten. En sammanhängande flyttkedja från Fiskinge till Snavlunda skulle avgöra om den tidigare uppgiften avser Eric Askerling. [Asker C/2 bild 60](https://sok.riksarkivet.se/bildvisning/C0000046_00060) · [Snavlunda A I/6 s. 208](https://sok.riksarkivet.se/bildvisning/C0001367_00230)
 
@@ -436,9 +434,9 @@ De äldre husförhören i Snavlunda anger Asker som födelseort och 1746 som fö
 
 ### Nils Fisk i Fiskinge
 
-**Far till Eric född 1746.** Födelseboken kallar honom ryttaren Nils Fisk. I Östra Rynninge i Stora Mellösa föddes Nils den 6 april 1723 och döptes den 7:e. Fadern hette Anders och modern Brita Hindriksdotter. Datum och namn stämmer med exporten. Husförhöret i Asker anger ryttaren Nils Fisk, född 6 april 1723 i Mellösa. På samma sida finns soldaten Nils Fisk, född 1725. Den exakta träffen på födelsedagen och födelseorten styrker ryttarens identitet. [Asker C/2 bild 60](https://sok.riksarkivet.se/bildvisning/C0000046_00060) · [Stora Mellösa C/3 bild 55](https://sok.riksarkivet.se/bildvisning/C0001279_00055)
+**Far till Eric född 1746.** Födelseboken kallar honom ryttaren Nils Fisk. I Östra Rynninge i Stora Mellösa föddes Nils den 6 april 1723 och döptes den 7:e. Fadern hette Anders och modern Brita Hindriksdotter. Husförhöret i Asker anger ryttaren Nils Fisk, född 6 april 1723 i Mellösa. På samma sida finns soldaten Nils Fisk, född 1725. Den exakta träffen på födelsedagen och födelseorten styrker ryttarens identitet. [Asker C/2 bild 60](https://sok.riksarkivet.se/bildvisning/C0000046_00060) · [Stora Mellösa C/3 bild 55](https://sok.riksarkivet.se/bildvisning/C0001279_00055)
 
-Dödboken anger den avskedade ryttaren Nils Fisk på Fiskinge ägor, 69 år. Jag läser dödsdagen som **13 augusti 1792** och begravningsdagen som 19 augusti. Exporten anger 3 augusti. Soldaten Nils Fisk med hustrun Ingrid hör till en annan familj. [Asker A I/3 bild 67](https://sok.riksarkivet.se/bildvisning/C0000021_00067) · [F/1 bild 131 nr 27](https://sok.riksarkivet.se/bildvisning/C0000052_00131) · [F/1 bild 132 nr 12](https://sok.riksarkivet.se/bildvisning/C0000052_00132)
+Dödboken anger den avskedade ryttaren Nils Fisk på Fiskinge ägor, 69 år. Jag läser dödsdagen som **13 augusti 1792** och begravningsdagen som 19 augusti. Soldaten Nils Fisk med hustrun Ingrid hör till en annan familj. [Asker A I/3 bild 67](https://sok.riksarkivet.se/bildvisning/C0000021_00067) · [F/1 bild 131 nr 27](https://sok.riksarkivet.se/bildvisning/C0000052_00131) · [F/1 bild 132 nr 12](https://sok.riksarkivet.se/bildvisning/C0000052_00132)
 
 ### Maria Månsdotter i Fiskinge
 
@@ -446,7 +444,7 @@ Dödboken anger den avskedade ryttaren Nils Fisk på Fiskinge ägor, 69 år. Jag
 
 ### Anders Nilsson Ytter
 
-**Far till Nils Fisk.** Jag läser faderns namn som ryttaren Anders Ytter i Östra Rynninge. Dopboken har en Anders, son till Nils Jonsson i Åsby, den 5 januari 1696. Det stämmer med exportens datum, ort och patronymikon. Jag saknar en källa som knyter pojken i Åsby till ryttaren. [Stora Mellösa C/2 bild 13](https://sok.riksarkivet.se/bildvisning/C0001278_00013) [Stora Mellösa C/3 bild 55](https://sok.riksarkivet.se/bildvisning/C0001279_00055)
+**Far till Nils Fisk.** Jag läser faderns namn som ryttaren Anders Ytter i Östra Rynninge. Dopboken har en Anders, son till Nils Jonsson i Åsby, den 5 januari 1696. Jag saknar en källa som knyter pojken i Åsby till ryttaren. [Stora Mellösa C/2 bild 13](https://sok.riksarkivet.se/bildvisning/C0001278_00013) [Stora Mellösa C/3 bild 55](https://sok.riksarkivet.se/bildvisning/C0001279_00055)
 
 ### Nils Jonsson i Åsby
 
@@ -458,11 +456,11 @@ Dödboken anger den avskedade ryttaren Nils Fisk på Fiskinge ägor, 69 år. Jag
 
 ### Brita Henriksdotter i Östra Rynninge
 
-**Mor till Nils född 1723.** I födelseboken läser jag Brita Hindriksdotter. Namnet stämmer med exporten. Dopboken har en Brita, dotter till Hindrich Olofsson i Östra Rynninge, i en notis daterad 14 oktober 1698. Namnet, patronymikonet och gården talar för samma kvinna. Jag kan inte avgöra om dagen avser födelse eller dop. [Stora Mellösa C/2 bild 16](https://sok.riksarkivet.se/bildvisning/C0001278_00016) [Stora Mellösa C/3 bild 55](https://sok.riksarkivet.se/bildvisning/C0001279_00055)
+**Mor till Nils född 1723.** I födelseboken läser jag Brita Hindriksdotter. Dopboken har en Brita, dotter till Hindrich Olofsson i Östra Rynninge, i en notis daterad 14 oktober 1698. Namnet, patronymikonet och gården talar för samma kvinna. Jag kan inte avgöra om dagen avser födelse eller dop. [Stora Mellösa C/2 bild 16](https://sok.riksarkivet.se/bildvisning/C0001278_00016) [Stora Mellösa C/3 bild 55](https://sok.riksarkivet.se/bildvisning/C0001279_00055)
 
 ### Maria Källberg
 
-**Belagd som Greta Lisas mor.** I födelseboken står Maria Källberg. Husförhöret i Sjöfallet anger Maja Källberg, född i Amnehärad 1752. Dödboken anger änkan Maja Källberg i Sjöfallet, död 25 februari 1827, begravd 2 mars, 74 år och 7 månader. Åldern stöder juli 1752. Föräldrarna i exporten återstår att belägga. [Snavlunda C/3 bild 40](https://sok.riksarkivet.se/bildvisning/C0001379_00040) · [A I/6 s. 208](https://sok.riksarkivet.se/bildvisning/C0001367_00230) · [F/3 bild 56 nr 4](https://sok.riksarkivet.se/bildvisning/C0001386_00056)
+**Belagd som Greta Lisas mor.** I födelseboken står Maria Källberg. Husförhöret i Sjöfallet anger Maja Källberg, född i Amnehärad 1752. Dödboken anger änkan Maja Källberg i Sjöfallet, död 25 februari 1827, begravd 2 mars, 74 år och 7 månader. Åldern stöder juli 1752. Marias föräldrar är ännu okända. [Snavlunda C/3 bild 40](https://sok.riksarkivet.se/bildvisning/C0001379_00040) · [A I/6 s. 208](https://sok.riksarkivet.se/bildvisning/C0001367_00230) · [F/3 bild 56 nr 4](https://sok.riksarkivet.se/bildvisning/C0001386_00056)
 
 **Patronymikonet Bengtsdotter är belagt.** Vid Lovisas födelse den 11 november 1780 och Carl Gustafs den 15 september 1783 står Maria Bengtsdotter och mjölnaren Eric Askerling i Kvarnen. Husförhören anger Maria Kiellberg eller Kellberg, född 1752 i Amnehärad. Där står samma barn med samma far. [Snavlunda C/3 bild 24](https://sok.riksarkivet.se/bildvisning/C0001379_00024) · [C/3 bild 28](https://sok.riksarkivet.se/bildvisning/C0001379_00028) · [A I/2 s. 291](https://sok.riksarkivet.se/bildvisning/C0001363_00149) · [A I/3 s. 212](https://sok.riksarkivet.se/bildvisning/C0001364_00122)
 
@@ -512,7 +510,7 @@ Exporten har en platshållare för modern. Begravningsnotiserna för Biör Ander
 
 ### Ingrid Nilsdotter i Ingelsrud
 
-**Födelseår och dödsdag belagda.** I Rudskoga står hustrun Ingrid Nilsdotter från Ingelsrud, född 1657, död 17 september 1741, 84 år. Uppgifterna stämmer med exporten. Sambandet med Katarina Håkansdotter behöver beläggas. [Rudskoga C/3 s. 197 nr 18](https://sok.riksarkivet.se/bildvisning/C0038634_00122)
+**Födelseår och dödsdag belagda.** I Rudskoga står hustrun Ingrid Nilsdotter från Ingelsrud, född 1657, död 17 september 1741, 84 år. Sambandet med Katarina Håkansdotter behöver beläggas. [Rudskoga C/3 s. 197 nr 18](https://sok.riksarkivet.se/bildvisning/C0038634_00122)
 
 ### Nils Örjansson
 
@@ -528,25 +526,25 @@ Exporten har en platshållare för modern. Begravningsnotiserna för Biör Ander
 
 ### Magdalena Magnusdotter i Holmen
 
-**Starkt stöd för identiteten.** I Holmen står Magdalena med födelsedatum 13 november 1782. Samma datum står för dottern Magdalena hos Magnus Andersson och Maria Jonsdotter i Ryttartorp. Födelseboken anger samma föräldrar och dop den 15 november. Prästen har rättat orten till Ryttartorp. Åldern 26 år i Saras första födelsenotis 1808 stämmer ungefär. Uppgiften 30 år 1809 avviker med tre år. [Ramundeboda C/1 s. 275](https://sok.riksarkivet.se/bildvisning/C0001222_00150) · [A I/3 s. 24](https://sok.riksarkivet.se/bildvisning/C0001210_00034) · [A I/4 s. 95](https://sok.riksarkivet.se/bildvisning/C0001211_00106)
+**Starkt stöd för identiteten.** I Holmen står Magdalena med födelsedatum 13 november 1782. Samma datum står för dottern Magdalena hos Magnus Andersson och Maria Jonsdotter i Ryttartorp. Födelseboken anger samma föräldrar och dop den 15 november. Åldern 26 år i Saras första födelsenotis 1808 stämmer ungefär. Uppgiften 30 år 1809 avviker med tre år. [Ramundeboda C/1 s. 275](https://sok.riksarkivet.se/bildvisning/C0001222_00150) · [A I/3 s. 24](https://sok.riksarkivet.se/bildvisning/C0001210_00034) · [A I/4 s. 95](https://sok.riksarkivet.se/bildvisning/C0001211_00106)
 
 ### Gustaf Gustafsson i Fallet
 
-Carl född 25 mars 1772 har Gustaf Gustafsson som far. Exporten anger 1741 för Gustaf. MyHeritage anger 5 april 1741 och död 1803. Årtalet behöver jämföras med husförhören. [Ramundeboda C/1 s. 218](https://sok.riksarkivet.se/bildvisning/C0001222_00122)
+Carl född 25 mars 1772 har Gustaf Gustafsson som far. Hans födelseår behöver kontrolleras mot husförhören. [Ramundeboda C/1 s. 218](https://sok.riksarkivet.se/bildvisning/C0001222_00122)
 
 ### Stina Jansdotter i Fallet
 
-Födelsenotisen för Carl 1772 anger Stina Jansdotter som mor. Exporten har namnformen Christina och födelseåret 1748. MyHeritage anger Kerstin Stina Jansdotter, född 10 september 1748 och död 14 mars 1826. Årtalet är ännu öppet. [Ramundeboda C/1 s. 218](https://sok.riksarkivet.se/bildvisning/C0001222_00122)
+Födelsenotisen för Carl 1772 anger Stina Jansdotter som mor. Hennes födelseår är ännu öppet. [Ramundeboda C/1 s. 218](https://sok.riksarkivet.se/bildvisning/C0001222_00122)
 
 ### Magnus Andersson i Ryttartorp
 
 **Far till Magdalena.** I Ryttartorp står Magnus, född 1749, som son till änkan Catharina Mattsdotter. I nästa längd står han med Maria Jonsdotter och dottern Magdalena. En senare längd anger flytt till Finnerödja. [Ramundeboda A I/2 s. 24](https://sok.riksarkivet.se/bildvisning/C0001209_00034) · [A I/3 s. 24](https://sok.riksarkivet.se/bildvisning/C0001210_00034) · [A I/4 s. 111](https://sok.riksarkivet.se/bildvisning/C0001211_00123)
 
-Den 24 februari 1749, datumet i exporten, föddes **Måns**, son till Anders Månsson och Catharina Mattsdotter. Dopet skedde 1 mars. Moderns namn och födelseåret talar för samma pojke. Namnbytet behöver följas i äldre längder. [Ramundeboda C/1 s. 93](https://sok.riksarkivet.se/bildvisning/C0001222_00057)
+Den 24 februari 1749 föddes **Måns**, son till Anders Månsson och Catharina Mattsdotter. Dopet skedde 1 mars. Moderns namn och födelseåret talar för samma pojke. Namnbytet behöver följas i äldre längder. [Ramundeboda C/1 s. 93](https://sok.riksarkivet.se/bildvisning/C0001222_00057)
 
 ### Anders Månsson i Ryttartorp
 
-**Anders Månsson i båda kyrkböckerna.** MyHeritage och exporten anger Anders Mårtensson. Skogvaktaren Anders Månsson i Ryttartorp dog den 21 februari 1775, 53 år gammal, och begravdes den 5 mars. Båda datumen stämmer med exporten. Föräldrarna var torparen Måns Persson och Carin Persdotter. Åldern stöder födelse omkring 1722. [Ramundeboda C/1 s. 566](https://sok.riksarkivet.se/bildvisning/C0001222_00299)
+Skogvaktaren Anders Månsson i Ryttartorp dog den 21 februari 1775, 53 år gammal, och begravdes den 5 mars. Föräldrarna var torparen Måns Persson och Carin Persdotter. Åldern stöder födelse omkring 1722. [Ramundeboda C/1 s. 566](https://sok.riksarkivet.se/bildvisning/C0001222_00299)
 
 Födelsenotisen för Måns den 24 februari 1749 anger Anders Månsson och Catharina Mattsdotter i Truva. I Ryttartorp står senare änkan Catharina med sonen Magnus, född 1749. Moderns namn, sonens födelseår och orten i dödboken talar för att Måns och Magnus är samma son. [Ramundeboda C/1 s. 93](https://sok.riksarkivet.se/bildvisning/C0001222_00057) · [A I/2 s. 24](https://sok.riksarkivet.se/bildvisning/C0001209_00034)
 
@@ -556,7 +554,7 @@ Födelsenotisen för Måns den 24 februari 1749 anger Anders Månsson och Cathar
 
 ### Per Larsson i Vinna
 
-**Far till Måns enligt dödboken.** Namnet och Vinna stämmer med exporten. Årtalet 1635 återstår att belägga. [Ramundeboda C/1 s. 559](https://sok.riksarkivet.se/bildvisning/C0001222_00294)
+**Far till Måns enligt dödboken.** Årtalet 1635 återstår att belägga. [Ramundeboda C/1 s. 559](https://sok.riksarkivet.se/bildvisning/C0001222_00294)
 
 ### Lars, uppgiven far till Per Larsson
 
@@ -564,7 +562,7 @@ Per i Vinna kallas Larsson i sonen Måns dödsnotis. Patronymikonet stöder för
 
 ### Cecilia Eriksdotter i Vinna
 
-**Mor till Måns enligt dödboken.** Jag läser namnet som Cecilia Eriksdotter i Vinna. Namnet och gården stämmer med exporten. [Ramundeboda C/1 s. 559](https://sok.riksarkivet.se/bildvisning/C0001222_00294)
+**Mor till Måns enligt dödboken.** Jag läser namnet som Cecilia Eriksdotter i Vinna. [Ramundeboda C/1 s. 559](https://sok.riksarkivet.se/bildvisning/C0001222_00294)
 
 ### Carin Persdotter
 
@@ -572,7 +570,7 @@ Per i Vinna kallas Larsson i sonen Måns dödsnotis. Patronymikonet stöder för
 
 ### Catharina Matsdotter i Ryttartorp
 
-**Starkt stöd för moderskapet.** I Ryttartorp står änkan Catharina Matsdotter, född 1723 i församlingen, med sonen Magnus 1749. Hon har samma namn som modern vid Måns födelse 1749. **Dödsdagen behöver rättas.** Änkan Karin Matsdotter i Ryttartorp dog den 22 december 1796 och begravdes 6 januari 1797. Hon var 73 år. Föräldrarna anges som Mathias Falk och hustrun Ingrid vid Lekaråsen. Namnformen Karin avviker från Catharina. Ort, ålder och föräldranamn talar för samma kvinna. [Ramundeboda C/1 s. 617](https://sok.riksarkivet.se/bildvisning/C0001222_00333) [Ramundeboda A I/2 s. 24](https://sok.riksarkivet.se/bildvisning/C0001209_00034) · [C/1 s. 93](https://sok.riksarkivet.se/bildvisning/C0001222_00057)
+**Starkt stöd för moderskapet.** I Ryttartorp står änkan Catharina Matsdotter, född 1723 i församlingen, med sonen Magnus 1749. Hon har samma namn som modern vid Måns födelse 1749. Änkan Karin Matsdotter i Ryttartorp dog den 22 december 1796 och begravdes 6 januari 1797. Hon var 73 år. Föräldrarna anges som Mathias Falk och hustrun Ingrid vid Lekaråsen. Namnformen Karin avviker från Catharina. Ort, ålder och föräldranamn talar för samma kvinna. [Ramundeboda C/1 s. 617](https://sok.riksarkivet.se/bildvisning/C0001222_00333) [Ramundeboda A I/2 s. 24](https://sok.riksarkivet.se/bildvisning/C0001209_00034) · [C/1 s. 93](https://sok.riksarkivet.se/bildvisning/C0001222_00057)
 
 ### Mattias Svensson Falk i Ryttartorp
 

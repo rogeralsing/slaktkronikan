@@ -148,6 +148,7 @@ function dnaPage() {
       <div class="kicker ruled">Vem var Maj-Britts far?</div>
       <h1>DNA-spåren</h1>
       <p>Rutan för fadern är tom i födelseboken. Ett sekel senare leder en DNA-träff oss till en flicka som döptes i Ålesund året före Maj-Britts födelse.</p>
+      ${typeof dnaGrenarPage==='function' ? `<a class="dna-branches-link" href="#dna/grenar">Jämför kandidaternas släktträd ${svg('right')}</a>` : ''}
     </div>
 
     <section class="dna-start">

@@ -283,13 +283,15 @@ function navigate() {
     route==='attlingar' && typeof attlingarPage==='function' ? route :
     ['slakttrad','biografier','dna'].includes(route)?route:'start';
   const saved=history.state?.page===location.hash ? history.state : null;
+  const compareDna = view==='dna' && key==='grenar' && typeof dnaGrenarPage==='function';
   mast(view);
-  leaf.innerHTML = view==='person'?biography(key):
+  leaf.innerHTML = compareDna?dnaGrenarPage():view==='person'?biography(key):
     view==='biografier'?directory():view==='slakttrad'?ancestry(key):view==='dna'?dnaPage():
     view==='graf'?grafPage():view==='attlingar'?attlingarPage(key):cover();
   if (view==='graf') closeGraph=setupGraf(leaf,key);
   if (view==='attlingar') setupAttlingar(leaf);
-  if (view==='dna') setupDna(leaf);
+  if (compareDna) setupDnaGrenar(leaf);
+  else if (view==='dna') setupDna(leaf);
   if (view==='biografier') {
     $('#find').value=searchText;
     filterNames(searchText);

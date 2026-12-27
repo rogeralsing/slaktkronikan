@@ -23,6 +23,7 @@ Kör `python3 kronika/packa.py` efter ändringar och kontrollera resultatet för
 | `#slakttrad/karl` | Äldre direktlänk som nu öppnar samma träd |
 | `#slakttrad/norge` | Samma hypotes med ytterligare en generation i Norge |
 | `#dna` | DNA-spåren, prövning av möjliga fäder, triangulering och källor |
+| `#dna/grenar` | Jämför kandidater och öppna släktvägarna via Bernt, Regine och Barbaras gren. En bock visar en möjlig väg. |
 | `#biografier` | Personregister med sökning på namn och plats |
 | `#person/maj` | Maj-Britts biografi, familjekrets, bilder och källor |
 | `#1890` | Den äldre årskrönikan |

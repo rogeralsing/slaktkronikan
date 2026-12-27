@@ -173,10 +173,10 @@ const attlingarFamiljer = [
 
   // Övriga familjer i krönikan.
   ['ferdinand', 'amanda', [['astrid']]],
-  ['perErngren', 'britaWikstrom', [['engren', 'familjeuppgift', 'Enligt familjens MyHeritage-träd.']]],
+  ['perErngren', 'gretaJansdotterVendel', [['engren']]],
   ['fredrik', 'engren', [['johan']]],
   ['jacob', 'stina', [
-    ['annaSofia', 'osäker', 'Troliga föräldrar enligt folkräkningarna i Fröskog.'],
+    ['annaSofia'],
     ['kristina', 'osäker'], ['bettyJakob'], ['johanJakob'], ['larsGustaf'], ['mathilda']
   ]],
   ['olofJ', 'annaSofia', [['olofAlbert'], ['carlJohan'], ['aldre'], ['johnAlfred']]],
@@ -192,6 +192,7 @@ const attlingarAr = {
   magdalena: '1889–?', ragnhild: '1912–2004', bjarne: '1914 eller 1915–1995',
   ruth: '1917–1993', reidar: '1925–2009', sigvart: '1892–1940', petter: '1893–?',
   betty: '1895–1974', edmund: '1893–1988', kristine: '1915–1986',
+  perErngren: '1808–?', gretaJansdotterVendel: '1797–?',
   fredrik: '1834–?', engren: '1835–?', jacob: '1811–?', stina: '1818–?',
   kristina: '1856–?', augusta: '1847–?', signe: '1874–?', louise: '1876–?'
 };
@@ -494,8 +495,6 @@ const attlingarExtra = {
   oleLeikanger: ['Ole Karolus Leikanger', '1908–1967'],
   bjorg: ['Bjørg Leikanger', ''],
   kathrin: ['Kathrin Stenersen', ''],
-  perErngren: ['Per Erngren', ''],
-  britaWikstrom: ['Brita Wikström', ''],
   bettyJakob: ['Betty Jakobsdotter', ''],
   johanJakob: ['Johan Jakobsson', ''],
   larsGustaf: ['Lars Gustaf Jakobsson', ''],

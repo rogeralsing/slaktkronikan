@@ -45,7 +45,7 @@ I [1860 års hushåll](kronika/portratt/sagaren1860.jpg) finns sågaren J. Erson
 
 De fem sista notiserna hänvisar alla till sidan 51. Johans notis är daterad tio dagar efter att Carl Evald föddes i Stockholm. Vi vet inte om händelserna hade ett samband. [R16, R121, R122]
 
-**Föräldrarna är mycket sannolika.** Initialen, födelseåret, socknen, gårdsnamnet, familjens flyttningar och återföreningen i Stockholm pekar åt samma håll. För direkt bekräftelse behövs [födelseboken i Fröskog C/5](https://sok.riksarkivet.se/bildvisning/C0045660) eller [husförhöret AI/13, s. 178](https://sok.riksarkivet.se/bildvisning/C0045647). [Genomgång av alla flyttnotiser och juni 1864 i Adolf Fredrik](mormor-forskning/research/arkiv/jansson-anna/README.md).
+**Anna Sofias föräldrar var Jakob Erson och Stina Larsdotter.** Födelseboken anger Lisefors i Fröskog, den 26 mars 1843. Hon döptes den 27 mars. [Fröskog C/5, s. 134 nr 11](https://sok.riksarkivet.se/bildvisning/C0045660_00079) · [Genomgång av alla flyttnotiser och juni 1864 i Adolf Fredrik](mormor-forskning/research/arkiv/jansson-anna/README.md).
 
 ## Tre kvinnor i samma hus
 

@@ -2,8 +2,8 @@
 
 **Person-ID:** `stina-larsdotter`  
 **Livsdata:** 1818 – okänt  
-**Roll i utredningen:** Sannolik mor till Anna Sofia och mormor till Carl Evald.  
-**Status:** Privat forskningsakt. Släktskapet till Anna Sofia är en sammanvägd bedömning.
+**Roll i utredningen:** Mor till Anna Sofia och mormor till Carl Evald.  
+**Status:** Privat forskningsakt. Anna Sofias födelsenotis i [Fröskog C/5, s. 134 nr 11](https://sok.riksarkivet.se/bildvisning/C0045660_00079) anger båda föräldrarna. [R124]
 
 [År 1870 i Fröskog](../mormor-forskning/research/arkiv/jansson-anna/froskog-1870-familj.jpg) står Stina, född 1818, som hustru till [Jacob Erson](jacob-erson.md). Hennes födelseort läses preliminärt som Hesselskog. Jämför samma ort på hennes rad i Stockholm år 1900. [R120, R113]
 

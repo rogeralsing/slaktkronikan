@@ -52,7 +52,7 @@ function includeTreeAncestors(members,graph) {
       const role = attlingarAnroller[a] || 'Förälder';
       const relation = type==='fosterförälder' ? 'Foster'+role.toLowerCase() :
         type==='adoptivförälder' ? 'Adoptiv'+role.toLowerCase() : role;
-      const prefix = {sannolik:'Sannolik',öppen:'Möjlig',omstridd:'Omstridd',uppgift:'Uppgiven'}[status];
+      const prefix = {öppen:'Möjlig',omstridd:'Omstridd',uppgift:'Uppgiven'}[status];
       person.parents.set(id,prefix ? prefix+' '+relation.toLowerCase() : relation);
       if (!members.has(id)) {
         members.set(id,{name:node.name,years:node.years,graphId:a,parents:new Map(),groups:[]});
@@ -75,15 +75,13 @@ function treeParentRole(child,id,role,status,band,imported) {
     // Samma formulering som i biografins familjekrets, även vid flera fadersspår.
     const relative = kin[child]?.find(person=>person.id===id);
     if (relative) return relative.role;
-    if (child==='laura') return id==='ane' ? 'Mor' : 'Sannolik far';
+    if (child==='laura') return id==='ane' ? 'Mor' : 'Far';
     if (child==='oddPeder' && id==='oleanna') return 'Mor';
   }
   return ({
     osäker:'Möjlig '+noun,
-    sannolik:'Sannolik '+noun,
     olikaFäder:'Omstridd far',
-    hushåll:role+' i hushållet',
-    familjeuppgift:role+' enligt familjen'
+    hushåll:role+' i hushållet'
   })[status] || role;
 }
 
@@ -206,7 +204,7 @@ function treeParents(members, root) {
   const order = role=>role.toLowerCase().includes('mor') ? 0 : 1;
   const links = [...parents].sort((a,b)=>order(a[1])-order(b[1])).map(([id,role])=>{
     const parent = members.get(id);
-    const tentative = /^(Möjlig|Trolig|Sannolik|Förmodad|Uppgiven|Omstridd)/.test(role);
+    const tentative = /^(Möjlig|Trolig|Förmodad|Uppgiven|Omstridd)/.test(role);
     return `<a class="tree-parent${tentative?' tentative':''}" href="${treeLink(id)}">
       ${treePortrait(id,parent)}
       <span><span class="tree-parent-role">${treeText(role)}</span> ${treeYears(parent)}
@@ -243,12 +241,10 @@ function attlingarPage(key) {
           omstridd:'Omstritt föräldraskap',
           olikaFäder:'Olika uppgifter om fadern',
           adopterad:'Adoptivbarn',
-          hushåll:'Barn i hushållet',
-          sannolik:'Sannolikt föräldraskap',
-          familjeuppgift:'Familjeuppgift'
+          hushåll:'Barn i hushållet'
         }[status];
         const description = treeText(person.name);
-        return `<li class="${status ? 'tree-marked' : ''}">
+        return `<li class="${label ? 'tree-marked' : ''}">
           <div class="tree-row">
             ${nested ? `<button class="tree-toggle" aria-expanded="true" aria-label="Grenen efter ${description}">${svg('chev')}</button>` : ''}
             <div class="tree-name">${treePortrait(child,person)}

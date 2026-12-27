@@ -18,7 +18,7 @@ const nameIndex = (id)=>normalize([printName(id),labels[id],people[id]?.[0],live
 
 panels.aboutBook = () => heading('Om krönikan','Mormors släkt') +
   `<p>Vem var Maj-Britts far? Den frågan förde oss från Hammar vid Vättern till Stockholm och vidare till Norge. Här samlar vi berättelserna om människorna vi mött på vägen.</p>
-  <h3>Att läsa trädet</h3><p>Trädet utgår från Maj-Britt. Karl Evald Westman är hennes förmodade far enligt familjens bedömning. En streckad linje markerar ett obekräftat föräldraskap. För Karl Evalds egen far visar vi två hypoteser sida vid sida.</p>
+  <h3>Att läsa trädet</h3><p>Trädet utgår från Maj-Britt. Karl Evald Westman är hennes förmodade far. En streckad linje markerar ett obekräftat föräldraskap. För Karl Evalds egen far visar vi två hypoteser sida vid sida.</p>
   <h3>Bilder och källor</h3><p>De runda porträtten är AI-genererade akvareller efter fotografier i familjens album och släktträd. Bernts porträtt följer familjens identifiering av mannen bredvid Regine 1912. Där vi saknar porträtt visas initialer. Öppna porträttet mitt i en familjekrets för att se fotografiet som akvarellen bygger på. Vissa fotografier har koloriserats.</p><p>Under varje händelse kan du läsa vilka handlingar uppgifterna bygger på. Några arkiv kräver inloggning eller biblioteksbesök.</p>
   <p class="fineprint">${artInfo}</p><a class="source" href="#1890">Läs krönikan år för år, 1890–1951 ${svg('right')}</a>`;
 panels.gallery = id=>heading('Bilder och handlingar',printName(id))+imageList(photosOf(id));
@@ -179,16 +179,16 @@ panels.ana = id=>{
       target="_blank" rel="noopener noreferrer">Hela granskningen ${svg('out')}</a>`;
 };
 
-// Följ föräldrar bakåt. Ett osäkert led påverkar alla anor ovanför det.
+// Öppna föräldralänkar markeras även i de äldre leden.
 function astridAnor() {
   const people = new Map(grafData.nodes.map(person=>[person.id,person]));
   const parents = grafData.links.filter(link=>link.type==='förälder');
   const root = people.get('astrid');
   function branch(person, status, inherited) {
     const links = parents.filter(link=>link.b===person.id);
-    const uncertain = status!=='belagd';
+    const uncertain = status==='öppen';
     const conditional = inherited || uncertain;
-    const mark = status==='öppen' ? 'Möjlig förälder' : status==='sannolik' ? 'Sannolik förälder' : '';
+    const mark = uncertain ? 'Möjlig förälder' : '';
     const name = treeText(person.name);
     const label = `<span>${name}</span> ${treeYears(person)} ${mark ? `<em>${mark}</em>` : ''}`;
     const actions = `<span class="ana-actions">

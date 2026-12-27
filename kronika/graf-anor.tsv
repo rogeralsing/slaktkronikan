@@ -55,6 +55,8 @@ ana-peter-andersson	Peter Andersson		ana-anders-petter-eklund	öppen
 ana-anna-greta-persdotter	Anna Greta Persdotter	1787	ana-anders-petter-eklund	sannolik
 ana-hindric-brandt	Hindric Brandt	1781	ana-eva-lotta-brandt	belagd
 ana-anna-jansdotter	Anna Jansdotter	1751	ana-hindric-brandt	belagd
+ana-jan-johan-andersson-i-naset	Jan Johan Andersson i Näset		ana-anna-jansdotter	öppen
+ana-anna-pehrsdotter-i-naset-mojlig-mormor-till-hindrich	Anna Pehrsdotter i Näset, möjlig mormor till Hindrich		ana-anna-jansdotter	öppen
 ana-jean-schiloth	Jean Schiloth	1729	ana-hindric-brandt	öppen
 ana-maja-lisa-carlsdotter	Maja Lisa Carlsdotter	1781	ana-eva-lotta-brandt	belagd
 ana-carl-hagbom	Carl Hagbom		ana-maja-lisa-carlsdotter	belagd
@@ -83,6 +85,8 @@ ana-magdalena-magnusdotter-i-holmen	Magdalena Magnusdotter i Holmen	1782	ana-sar
 ana-gustaf-gustafsson-i-fallet	Gustaf Gustafsson i Fallet		ana-carl-gustafsson-i-holmen	belagd
 ana-stina-jansdotter-i-fallet	Stina Jansdotter i Fallet		ana-carl-gustafsson-i-holmen	belagd
 ana-magnus-andersson-i-ryttartorp	Magnus Andersson i Ryttartorp	1749	ana-magdalena-magnusdotter-i-holmen	belagd
+ana-anders-martensson-i-ryttartorp	Anders Mårtensson i Ryttartorp		ana-magnus-andersson-i-ryttartorp	öppen
+ana-catharina-matsdotter-i-ryttartorp	Catharina Matsdotter i Ryttartorp	1723	ana-magnus-andersson-i-ryttartorp	belagd
 ana-maria-jonsdotter-i-ryttartorp	Maria Jonsdotter i Ryttartorp	1760	ana-magdalena-magnusdotter-i-holmen	belagd
 ana-peter-larsson-i-askersunds-by	Peter Larsson i Askersunds by		ana-anna-greta-persdotter	öppen
 ana-anna-brita-andersdotter-i-askersunds-by	Anna Brita Andersdotter i Askersunds by		ana-anna-greta-persdotter	belagd
@@ -100,6 +104,12 @@ ana-gustaf-persson	Gustaf Persson	1766	ana-pehr-gustaf-gustafsson	belagd
 ana-kajsa-andersdotter	Kajsa Andersdotter	1778	ana-pehr-gustaf-gustafsson	belagd
 ana-anders-jonsson-i-norra-nyckelhult	Anders Jönsson i Norra Nyckelhult		ana-kajsa-andersdotter	belagd
 ana-maria-mansdotter-i-norra-nyckelhult	Maria Månsdotter i Norra Nyckelhult	1753	ana-kajsa-andersdotter	belagd
+ana-jons-larsson-i-norra-nyckelhult	Jöns Larsson i Norra Nyckelhult		ana-anders-jonsson-i-norra-nyckelhult	belagd
+ana-cecilia-larsdotter-i-norra-nyckelhult	Cecilia Larsdotter i Norra Nyckelhult	1718	ana-anders-jonsson-i-norra-nyckelhult	belagd
+ana-lars-jonsson-i-ronne	Lars Jönsson i Rönne		ana-jons-larsson-i-norra-nyckelhult	sannolik
+ana-lars-eriksson-i-norra-nyckelhult	Lars Eriksson i Norra Nyckelhult		ana-cecilia-larsdotter-i-norra-nyckelhult	sannolik
+ana-mans-persson-i-sodra-nyckelhult	Måns Persson i Södra Nyckelhult		ana-maria-mansdotter-i-norra-nyckelhult	belagd
+ana-karin-johansdotter	Karin Johansdotter		ana-maria-mansdotter-i-norra-nyckelhult	öppen
 ana-lovisa-carlsdotter	Lovisa Carlsdotter	1816	ana-clara-lovisa-persdotter	sannolik
 ana-carl-mansson	Carl Månsson	1768	ana-lovisa-carlsdotter	belagd
 ana-anna-jansdotter-i-sodra-dalskogen	Anna Jansdotter i Södra Dalskogen	1774	ana-lovisa-carlsdotter	belagd

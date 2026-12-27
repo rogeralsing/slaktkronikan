@@ -2,7 +2,7 @@
 
 Utgångspunkt är [Johansson på MyHeritage](https://www.myheritage.se/pedigree-tree-OYYV6VRTLNZ3DGX2GZ2SRKG2BYN2OUQ-14500001/johansson#14500002). Doris, Maj-Britt och John Bertil är givna. Karl Evald Westmans gren är undantagen. Uppgifter från GEDCOM-exporten 2018 används som sökingångar. Kyrkbokslänkarna går till lästa originalbilder hos Riksarkivet.
 
-**Läget i granskningen.** Exporten från 2018 innehåller 174 personer i de aktuella leden. Antalet avser registrerade anor, även när släktskapet är osäkert. Alla 45 personer i de första fyra generationerna ovanför Maj-Britt och John Bertil har egna avsnitt med källor. Ytterligare 38 personer i femte generationen, 20 i sjätte och fem i sjunde har egna avsnitt. För 66 äldre anor återstår en egen genomgång. Två avsnitt gäller Amandas bror och en möjlig far.
+**Läget i granskningen.** Exporten från 2018 innehåller 174 personer i de aktuella leden. Antalet avser registrerade anor, även när släktskapet är osäkert. Alla 45 personer i de första fyra generationerna ovanför Maj-Britt och John Bertil har egna avsnitt med källor. Ytterligare 38 personer i femte generationen, 24 i sjätte och nio i sjunde har egna avsnitt. För 58 äldre anor återstår en egen genomgång. Två avsnitt gäller Amandas bror och en möjlig far.
 
 ## Maj-Britts mor
 
@@ -282,6 +282,14 @@ Modern i födelsenotisen 1818 är 31 år. Det stämmer med exportens Anna Greta 
 
 **Två andra barn förklarar exportens motstridiga datum.** Anna som döptes 3 mars föddes 2 mars och hade en far som hette Anders. Anna som föddes 16 maj döptes 19 maj och var dotter till Johan Pehrsson och Sara Olofsdotter. Ingen av dessa notiser anger föräldraparet i exporten. Tillägget Dorotea saknar fortfarande belägg. [Godegård C/3 a s. 170–171](https://sok.riksarkivet.se/bildvisning/C0015739_00096)
 
+### Jan Johan Andersson i Näset
+
+**Möjlig morfar till Hindrich.** I födelseboken den 21 april 1751 står Johan Andersson i Näset som far till Anna. Det är samma föräldrapar och gård som vid Lisas födelse 1765. Exporten har ett eget avsnitt för Jan Johan Andersson, född 1708. Om Anna i Näset är Hindrichs mor kan det röra sig om samma man som Lisas far, registrerad med två olika födelseår. [Godegård C/3 a bild 96](https://sok.riksarkivet.se/bildvisning/C0015739_00096) · [s. 229](https://sok.riksarkivet.se/bildvisning/C0015739_00126)
+
+### Anna Pehrsdotter i Näset, möjlig mormor till Hindrich
+
+**Möjlig dubbelregistrering.** Anna Pehrsdotter står som mor till Anna 1751 och Lisa 1765. Båda notiserna anger Näset och Johan Andersson. Exporten har två kvinnor med födelseåren 1721 och 1720. Dödsåret 1766 stämmer med den rättade dödsnotisen för Lisas mor. Kopplingen till Hindrich beror på om dottern Anna kan följas till bruket. [Godegård C/3 a bild 96](https://sok.riksarkivet.se/bildvisning/C0015739_00096) · [s. 229](https://sok.riksarkivet.se/bildvisning/C0015739_00126) · [C/3 b bild 60](https://sok.riksarkivet.se/bildvisning/C0015740_00060)
+
 ### Jean Schiloth
 
 **Faderskapet är öppet.** Jean eller Jan Schildt, född 1729, är en konkret kandidat. Han bodde på bruket med hustrun Sara och barnen Anna Maja och Jan Abraham. Anna var piga i deras hushåll före Hindrichs födelse. Födelsenotisen anger Johan Jansson Schildt som dopvittne och saknar namngiven far. I längden 1782–1783 står Hendrich kvar hos Schildts efter att Anna försvunnit från uppslaget. Hushållet visar en nära anknytning. Faderskap kräver ytterligare belägg, exempelvis ett erkännande eller en dom. [Godegård A I/2 s. 70](https://sok.riksarkivet.se/bildvisning/C0015719_00043) · [s. 138](https://sok.riksarkivet.se/bildvisning/C0015719_00077) · [s. 273](https://sok.riksarkivet.se/bildvisning/C0015719_00146) · [C/3 b s. 297](https://sok.riksarkivet.se/bildvisning/C0015740_00007)
@@ -424,6 +432,14 @@ Födelsenotisen för Carl 1772 anger Stina Jansdotter som mor. Exporten har namn
 
 Den 24 februari 1749, datumet i exporten, föddes **Måns**, son till Anders Månsson och Catharina Mattsdotter. Dopet skedde 1 mars. Moderns namn och födelseåret talar för samma pojke. Namnbytet behöver följas i äldre längder. [Ramundeboda C/1 s. 93](https://sok.riksarkivet.se/bildvisning/C0001222_00057)
 
+### Anders Mårtensson i Ryttartorp
+
+**Namnformen behöver kontrolleras.** Exporten har Anders Mårtensson. Födelsenotisen för Måns den 24 februari 1749 anger Anders Månsson och Catharina Mattsdotter. I Ryttartorp står senare änkan Catharina med sonen Magnus 1749. Sambandet mellan Måns och Magnus avgör om detta är rätt far. [Ramundeboda C/1 s. 93](https://sok.riksarkivet.se/bildvisning/C0001222_00057) · [A I/2 s. 24](https://sok.riksarkivet.se/bildvisning/C0001209_00034)
+
+### Catharina Matsdotter i Ryttartorp
+
+**Starkt stöd för moderskapet.** I Ryttartorp står änkan Catharina Matsdotter, född 1723 i församlingen, med sonen Magnus 1749. Hon har samma namn som modern vid Måns födelse 1749. Uppgifterna om Lekaråsen och dödsdagen den 28 december 1796 är ännu öppna. [Ramundeboda A I/2 s. 24](https://sok.riksarkivet.se/bildvisning/C0001209_00034) · [C/1 s. 93](https://sok.riksarkivet.se/bildvisning/C0001222_00057)
+
 ### Maria Jonsdotter i Ryttartorp
 
 **Mor till Magdalena.** Födelseboken anger Maria Jonsdotter. I husförhöret står hon med Magnus Andersson, födelseåret 1760 och orten Askersund. Familjen kan följas vidare i Ryttartorp fram till anteckningen om Finnerödja. Hennes födelsenotis återstår att hitta. [Ramundeboda C/1 s. 275](https://sok.riksarkivet.se/bildvisning/C0001222_00150) · [A I/2 s. 24](https://sok.riksarkivet.se/bildvisning/C0001209_00034) · [A I/3 s. 24](https://sok.riksarkivet.se/bildvisning/C0001210_00034) · [A I/4 s. 111](https://sok.riksarkivet.se/bildvisning/C0001211_00123)
@@ -488,11 +504,35 @@ Född 3 mars 1783, döpt 4 mars i Runsala. Fadern är Jan Ersson. Husförhöret 
 
 ### Anders Jönsson i Norra Nyckelhult
 
-**Far till Cajsa född 1778.** I husförhöret står 1745. Dopboken anger Anders i Norra Nyckelhult den 15 juni 1744. Fadern står som Jöns. Dödboken anger bergsmannen Anders Jönsson från Norra Nyckelhult, död den 31 juli 1803, begravd den 2 augusti, 60 år. Åldern ligger närmare 1744. Datumet 15 juni avser dopet. [Lerbäck C/1 s. 98](https://sok.riksarkivet.se/bildvisning/C0000857_00107) · [C/2 bild 82](https://sok.riksarkivet.se/bildvisning/C0000858_00082) · [A I/1 s. 210](https://sok.riksarkivet.se/bildvisning/C0000828_00124) · [F/1 bild 12](https://sok.riksarkivet.se/bildvisning/C0000862_00012)
+**Far till Cajsa född 1778.** I husförhöret står 1745. Dopboken anger Anders i Norra Nyckelhult den 15 juni 1744. Fadern står som Jöns Larsson. Dödboken anger bergsmannen Anders Jönsson från Norra Nyckelhult, död den 31 juli 1803, begravd den 2 augusti, 60 år. Åldern ligger närmare 1744. Datumet 15 juni avser dopet. [Lerbäck C/1 s. 98](https://sok.riksarkivet.se/bildvisning/C0000857_00107) · [C/2 bild 82](https://sok.riksarkivet.se/bildvisning/C0000858_00082) · [A I/1 s. 210](https://sok.riksarkivet.se/bildvisning/C0000828_00124) · [F/1 bild 12](https://sok.riksarkivet.se/bildvisning/C0000862_00012)
 
 ### Maria Månsdotter i Norra Nyckelhult
 
-**Mor till Cajsa enligt husförhöret.** Maria står som Anders Jönssons hustru, född 1753. Dödboken anger änkan Maja Månsdotter från Norra Nyckelhult, död den 8 februari 1827 och begravd den 11:e, 74 år. Årtal, ort och dödsdag stämmer med exporten. Födelsedatumet 6 september återstår att belägga. [Lerbäck A I/1 s. 210](https://sok.riksarkivet.se/bildvisning/C0000828_00124) · [F/1 bild 41](https://sok.riksarkivet.se/bildvisning/C0000862_00041)
+**Mor till Cajsa enligt husförhöret.** Maria står som Anders Jönssons hustru, född 1753. Dödboken anger änkan Maja Månsdotter från Norra Nyckelhult, död den 8 februari 1827 och begravd den 11:e, 74 år. Årtal, ort och dödsdag stämmer med exporten. Födelseboken anger Maria i Södra Nyckelhult, född den 6 september 1753 och döpt den 9:e. Fadern var Måns Persson. [Lerbäck C/2 s. 2](https://sok.riksarkivet.se/bildvisning/C0000858_00009) · [Lerbäck A I/1 s. 210](https://sok.riksarkivet.se/bildvisning/C0000828_00124) · [F/1 bild 41](https://sok.riksarkivet.se/bildvisning/C0000862_00041)
+
+### Jöns Larsson i Norra Nyckelhult
+
+**Far till Anders enligt dopboken.** Den 15 juni 1744 står Anders i Norra Nyckelhult som Jöns Larssons barn. Den 2 juli 1716 döptes en Jöns i Rönne, son till Lars Jönsson. Två vittnen kom från Nyckelhult. Det stöder kopplingen till Jöns i Norra Nyckelhult. [Lerbäck C/1 s. 3](https://sok.riksarkivet.se/bildvisning/C0000857_00011) · [s. 98](https://sok.riksarkivet.se/bildvisning/C0000857_00107)
+
+### Cecilia Larsdotter i Norra Nyckelhult
+
+**Belagd som Anders mor.** I två längder står ”modern Cecilia” hos Anders Jönsson och Maria Månsdotter, med födelseåret 1719. Dopboken anger Cecilia i Norra Nyckelhult den 3 augusti 1718, dotter till Lars Eriksson. Dödboken anger änkan Cecilia Larsdotter i Norra Nyckelhult, 82 år. Jag läser dödsdagen som **17 februari 1801** och begravningsdagen som den 22:e. Exporten anger den 19:e. Åldern stöder 1718. [Lerbäck A I/1 s. 210](https://sok.riksarkivet.se/bildvisning/C0000828_00124) · [A I/2 s. 381](https://sok.riksarkivet.se/bildvisning/C0000829_00205) · [C/1 s. 13](https://sok.riksarkivet.se/bildvisning/C0000857_00020) · [F/1 bild 9](https://sok.riksarkivet.se/bildvisning/C0000862_00009)
+
+### Lars Jönsson i Rönne
+
+**Far till Jöns döpt 1716.** Dopboken anger Lars Jönsson i Rönne. Även vid ett dop den 15 juli finns en Lars Jönsson från Rönne bland vittnena. Exportens födelseår 1690 är öppet. [Lerbäck C/1 s. 3](https://sok.riksarkivet.se/bildvisning/C0000857_00011)
+
+### Lars Eriksson i Norra Nyckelhult
+
+**Far till Cecilia döpt 1718.** Dopboken anger Lars Erichsson i Norra Nyckelhult. Namn och ort stämmer med exportens uppgifter om Cecilia. Födelseåret 1690 för Lars är ännu öppet. [Lerbäck C/1 s. 13](https://sok.riksarkivet.se/bildvisning/C0000857_00020)
+
+### Måns Persson i Södra Nyckelhult
+
+**Far till Maria född 1753.** Födelseboken anger Måns Persson vid Maria den 6 september. Ett vittne är Per Jönsson med hustru i Södra Nyckelhult. Födelseår och ursprung för Måns behöver ytterligare belägg. [Lerbäck C/2 s. 2](https://sok.riksarkivet.se/bildvisning/C0000858_00009)
+
+### Karin Johansdotter
+
+**Möjlig mor till Maria.** Exporten anger Karin Johansdotter. Födelsenotisen för Maria i Södra Nyckelhult anger bara fadern Måns Persson och dopvittnena. En vigsel eller ett äldre husförhör behövs för att knyta Karin till familjen. [Lerbäck C/2 s. 2](https://sok.riksarkivet.se/bildvisning/C0000858_00009)
 
 ### Lovisa Carlsdotter
 

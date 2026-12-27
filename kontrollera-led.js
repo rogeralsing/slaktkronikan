@@ -126,3 +126,42 @@ assert.equal(imported.size,4);
 assert.deepEqual(Object.fromEntries(imported.get('g3').parents),{g1:'Mor'});
 assert.deepEqual(Object.fromEntries(imported.get('g4').parents),{g1:'Mor',g2:'Adoptivfar'});
 console.log('Föräldralänkar i båda riktningarna, fadersspår och GEDCOM kontrollerade.');
+
+// En träff kan ha flera möjliga vägar, men visas en gång i varje öppnad ruta.
+const branchCode = ['graf-data.js', 'dna-grenar-data.js']
+  .map(file => fs.readFileSync(path.join(__dirname, 'kronika', file), 'utf8')).join('\n');
+const branches = JSON.parse(vm.runInNewContext(branchCode+'\nJSON.stringify(dnaGrenData())'));
+const expected = [
+  [12,26,3], [12,26,3], [12,26,3], [12,0,3], [0,26,3], [0,26,3], [12,0,3]
+];
+const matches = new Set();
+assert.equal(branches.rows.length,expected.length);
+for (const [i,row] of branches.rows.entries()) {
+  const counts = row.sides.map(trees => {
+    const seen = new Set();
+    for (const {root,cand,links} of trees) {
+      for (const id of root) assert.ok(branches.names[id],id);
+      for (const chain of [...cand,...links]) {
+        assert.ok(chain.length);
+        for (const [id,status] of chain) {
+          assert.ok(branches.names[id],id);
+          assert.ok(['belagd','sannolik','uppgift','öppen','omstridd'].includes(status),status);
+        }
+      }
+      for (const chain of links) {
+        const id=chain.at(-1)[0];
+        assert.ok(!seen.has(id),row.title+' / '+id);
+        assert.ok(branches.obs[id]?.length,id);
+        seen.add(id);
+        matches.add(id);
+      }
+    }
+    return seen.size;
+  });
+  assert.deepEqual(counts,expected[i],row.title);
+}
+assert.deepEqual(matches,new Set(Object.keys(branches.obs)));
+assert.equal(matches.size,41);
+assert.ok(!matches.has('bjorg-leikanger') && !matches.has('kathrin-stenersen'));
+assert.ok(!matches.has('ragnhild-hellebostad'));
+console.log('DNA-grenar kontrollerade för sju kandidatrader och 41 spårade poster.');

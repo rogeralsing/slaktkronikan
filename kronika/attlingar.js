@@ -8,20 +8,83 @@ function attlingarRegister(familjer, extra, imported=false) {
         name: name || printName(id),
         years: years || lives[id]?.years || attlingarAr[id] || '',
         note: note || (imported ? '' : attlingarNotiser[id]) || '',
-        groups: []
+        groups: [],
+        parents: new Map()
       });
     }
     return members.get(id);
   };
   for (const id of Object.keys(extra)) add(id);
   if (!imported) for (const id of [...Object.keys(lives), ...Object.keys(treePhotos)]) add(id);
-  for (const [first, second, children] of familjer) {
-    for (const [id, partner] of [[first,second],[second,first]]) {
-      if (id) add(id).groups.push({partner, children});
+  for (const [father, mother, children] of familjer) {
+    for (const [id, partner, role] of [[mother,father,'Mor'],[father,mother,'Far']]) {
+      if (!id) continue;
+      add(id).groups.push({partner, children});
+      for (const [child,status,,band] of children) {
+        const parents = add(child).parents;
+        const label = treeParentRole(child,id,role,status,band,imported);
+        if (!parents.has(id) || label.startsWith('Adoptiv')) parents.set(id,label);
+      }
     }
-    for (const [child] of children) add(child);
   }
+  if (!imported && typeof grafData!=='undefined') includeTreeAncestors(members,grafData);
   return members;
+}
+
+// Följ bara föräldralänkar uppåt från personer i Ättlingar. Makar och
+// DNA-träffar i grafen ska inte ge nya släktled i den här vyn.
+function includeTreeAncestors(members,graph) {
+  const nodes = new Map(graph.nodes.map(node=>[node.id,node]));
+  const parents = new Map();
+  for (const link of graph.links) {
+    if (!link.type.endsWith('förälder')) continue;
+    const child = nodes.get(link.b);
+    const key = child.view || child.id;
+    if (!parents.has(key)) parents.set(key,[]);
+    parents.get(key).push(link);
+  }
+  // Map går också igenom de anor som läggs till under traverseringen.
+  for (const [child,person] of members) {
+    for (const {a,type,status} of parents.get(child) || []) {
+      const node = nodes.get(a);
+      const id = node.view || a;
+      if (person.parents.has(id)) continue;
+      const role = attlingarAnroller[a] || 'Förälder';
+      const relation = type==='fosterförälder' ? 'Foster'+role.toLowerCase() :
+        type==='adoptivförälder' ? 'Adoptiv'+role.toLowerCase() : role;
+      const prefix = {sannolik:'Sannolik',öppen:'Möjlig',omstridd:'Omstridd',uppgift:'Uppgiven'}[status];
+      person.parents.set(id,prefix ? prefix+' '+relation.toLowerCase() : relation);
+      if (!members.has(id)) {
+        members.set(id,{name:node.name,years:node.years,graphId:a,parents:new Map(),groups:[]});
+      }
+      const state = {sannolik:'sannolik',öppen:'osäker',omstridd:'omstridd',uppgift:'familjeuppgift'}[status];
+      const band = type==='fosterförälder' ? 'Fosterbarn' : type==='adoptivförälder' ? 'Adoptivbarn' : '';
+      members.get(id).groups.push({children:[[child,state,band]]});
+    }
+  }
+}
+
+function treeParentRole(child,id,role,status,band,imported) {
+  const noun = role.toLowerCase();
+  if (status==='adopterad') {
+    if (band && band!==(role==='Mor'?'WIFE':'HUSB')) return role;
+    return 'Adoptiv'+noun;
+  }
+  if (band==='foster') return 'Foster'+noun;
+  if (!imported && status==='osäker') {
+    // Samma formulering som i biografins familjekrets, även vid flera fadersspår.
+    const relative = kin[child]?.find(person=>person.id===id);
+    if (relative) return relative.role;
+    if (child==='laura') return id==='ane' ? 'Mor' : 'Sannolik far';
+    if (child==='oddPeder' && id==='oleanna') return 'Mor';
+  }
+  return ({
+    osäker:'Möjlig '+noun,
+    sannolik:'Sannolik '+noun,
+    olikaFäder:'Omstridd far',
+    hushåll:role+' i hushållet',
+    familjeuppgift:role+' enligt familjen'
+  })[status] || role;
 }
 
 let fileMembers;
@@ -106,13 +169,14 @@ function treePhoto(id) {
 
 function treePortrait(id, person) {
   if (Object.hasOwn(treePhotos,id)) return treePhoto(id);
-  if (!fileMembers?.has(id) && !Object.hasOwn(attlingarExtra,id)) return portrait(id);
+  if (!person.graphId && !fileMembers?.has(id) && !Object.hasOwn(attlingarExtra,id)) return portrait(id);
   const parts=person.name.trim().split(/\s+/);
   const letters=parts[0][0]+(parts.length>1 ? parts.at(-1)[0] : '');
   return `<span class="likeness letters" aria-hidden="true"><span>${treeText(letters)}</span></span>`;
 }
 
 function treeDetails(id, person) {
+  if (person.graphId) return `<a class="tree-bio" href="#graf/${person.graphId}" aria-label="Visa ${treeText(person.name)} i släktgrafen">${svg('people')}</a>`;
   if (fileMembers?.has(id) || Object.hasOwn(attlingarExtra,id)) return '';
   const label = lives[id] ? 'Biografi' : 'Personnotis';
   const action = lives[id] ? `href="#person/${id}"` : `data-notice="${id}"`;
@@ -134,6 +198,23 @@ function treeSources(members, child, parents) {
     return `<div>${label} · Lokal källa ${treeText(source.split('/').pop())}</div>`;
   });
   return rows.length ? `<details class="tree-sources"><summary>${rows.length > 1 ? 'Föräldrar och källor' : 'Förälder och källa'}</summary>${rows.join('')}</details>` : '';
+}
+
+function treeParents(members, root) {
+  const parents = members.get(root).parents;
+  if (!parents.size) return '';
+  const order = role=>role.toLowerCase().includes('mor') ? 0 : 1;
+  const links = [...parents].sort((a,b)=>order(a[1])-order(b[1])).map(([id,role])=>{
+    const parent = members.get(id);
+    const tentative = /^(Möjlig|Trolig|Sannolik|Förmodad|Uppgiven|Omstridd)/.test(role);
+    return `<a class="tree-parent${tentative?' tentative':''}" href="${treeLink(id)}">
+      ${treePortrait(id,parent)}
+      <span><span class="tree-parent-role">${treeText(role)}</span> ${treeYears(parent)}
+        <span class="tree-parent-name">${treeText(parent.name)}</span></span>
+      ${svg('up')}
+    </a>`;
+  }).join('');
+  return `<nav class="tree-parents" aria-label="Föräldrar till ${treeText(members.get(root).name)}">${links}</nav>`;
 }
 
 function attlingarPage(key) {
@@ -159,6 +240,7 @@ function attlingarPage(key) {
         const details = [note,person.note,repeated?'Visas också i en annan gren.':''].filter(Boolean).join(' ');
         const label = {
           osäker:'Osäkert föräldraskap',
+          omstridd:'Omstritt föräldraskap',
           olikaFäder:'Olika uppgifter om fadern',
           adopterad:'Adoptivbarn',
           hushåll:'Barn i hushållet',
@@ -203,14 +285,15 @@ function attlingarPage(key) {
     <p class="tree-error" role="alert"></p>
     <div class="tree-root">
       ${treePortrait(root,start)}
-      <div>
+      <div class="tree-root-info">
         <h2>${treeText(start.name)}</h2>
         <div>${treeYears(start)} ${treeDetails(root,start)}</div>
         <p>${count ? `${count} ${count===1?'person':'personer'} i ${depth} ${depth===1?'generation':'generationer'}` : 'Inga kända barn i den här översikten.'}</p>
         ${start.note ? `<div class="tree-note">${treeText(start.note)}</div>` : ''}
         ${treeDnaButton(root)}
+        ${root==='bernt' ? '' : '<a class="quiet" href="#attlingar/bernt">'+(fromFile?'Till krönikan':'Familjen Baardsen')+' '+svg('right')+'</a>'}
       </div>
-      ${root==='bernt' ? '' : '<a class="quiet" href="#attlingar/bernt">'+(fromFile?'Till krönikan':'Familjen Baardsen')+' '+svg('right')+'</a>'}
+      ${treeParents(members,root)}
     </div>
     ${tree ? `<div class="tree-toolbar">
       ${matches.length ? `<button data-match-list>${svg('search')}DNA i trädet (${matches.length})</button>` : '<span>Välj ett namn för att följa den personens ättlingar.</span>'}

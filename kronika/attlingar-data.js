@@ -1,5 +1,5 @@
 // Privat familjematerial. Personnycklar från slakt.js, kronika.js och tilläggen här.
-// En familj anger två föräldrar och deras barn. Status och kommentar gäller
+// Varje familj anges som [far, mor, barn]. Status och kommentar gäller
 // länken till barnet. Ett tomt föräldrafält betyder att bara en förälder visas.
 const attlingarFamiljer = [
   // Baardsen. Dödsanmälan 1923, dopböckerna i Ålesund och Hareid.
@@ -10,9 +10,8 @@ const attlingarFamiljer = [
   ['bernt', 'ane', [
     ['laura', 'osäker', 'Dopböckerna anger fiskaren Bernt Baardsen i Ålesund. Det var sannolikt Bernt Olaus.']
   ]],
-  // Westman och Jansson. Modern är känd. De alternativa fäderna visas
-  // bara när man utgår från en av dem eller deras föräldrar.
-  ['berntine', null, [['marianne'], ['margareta'], ['karl']]],
+  // Westman och Jansson. Modern är känd. Varje fadersspår har en egen rad.
+  [null, 'berntine', [['marianne'], ['margareta'], ['karl']]],
   ['evald', null, [
     ['marianne', 'osäker', 'Berntine uppgav Evald Janson som far vid dopet.'],
     ['margareta', 'osäker', 'Berntine uppgav Evald Janson som far vid dopet.']
@@ -23,39 +22,39 @@ const attlingarFamiljer = [
     ['karl', 'osäker', 'Johan Emil är en av två möjliga fäder.']
   ]],
   ['aldre', null, [['karl', 'osäker', 'Carl Evald Jansson är en av två möjliga fäder.']]],
-  ['marianne', 'gustaf', [['bertil']]],
-  ['astrid', null, [['maj']]],
+  ['gustaf', 'marianne', [['bertil']]],
+  [null, 'astrid', [['maj']]],
   ['karl', null, [['maj', 'osäker', 'Karl Evald är Maj-Britts förmodade far. Faderskapet är öppet.']]],
   ['erik', null, [['maj', 'osäker', 'Erik Jansson står som uppgiven far i barnavårdsakten.']]],
   // Johansson på MyHeritage, Närmaste familj. Namn och år från personkorten.
-  ['maj', 'johnBertil', [['doris', 'familjeuppgift'], ['maud', 'familjeuppgift'], ['anitaKarlsson', 'familjeuppgift']]],
+  ['johnBertil', 'maj', [['doris', 'familjeuppgift'], ['maud', 'familjeuppgift'], ['anitaKarlsson', 'familjeuppgift']]],
   // USA. Folkräkningarna, Jenny-USA.md, Lynnes dödsruna och familjens uppgifter.
   ['jakobHelle', 'ingeborgFjeld', [
     ['jensine'], ['jensHelle'], ['tomasHelle'], ['ragnvaldHelle'], ['ingerHelle'], ['erlingHelle'], ['knudHelle']
   ]],
   ['bernhard', 'jensine', [['birger'], ['jenny']]],
   ['birger', null, [['richardBaardsen', 'familjeuppgift'], ['nealJohn', 'familjeuppgift']]],
-  ['jenny', 'johnSchappert', [
+  ['johnSchappert', 'jenny', [
     ['lynne'], ['barbara'], ['johnJunior', 'osäker', 'Lynnes bror enligt dödsrunan. Föräldrarna är obekräftade.'],
     ['jeanne', 'osäker', 'Lynnes syster enligt dödsrunan. Föräldrarna är obekräftade.']
   ]],
-  ['lynne', null, [['christine']]],
-  ['barbara', null, [['tpmclaugh', 'familjeuppgift']]],
-  ['christine', null, [['kristian', 'familjeuppgift', 'Lynnes barnbarn enligt dödsrunan. Familjen anger Christine som mor.']]],
+  [null, 'lynne', [['christine']]],
+  [null, 'barbara', [['tpmclaugh', 'familjeuppgift']]],
+  [null, 'christine', [['kristian', 'familjeuppgift', 'Lynnes barnbarn enligt dödsrunan. Familjen anger Christine som mor.']]],
   // Knut, Marie och Laura. BAARDSEN-ATTLINGAR.md och personakterna.
   ['knut', 'oleanna', [['oddPeder', 'osäker', 'Johansson-trädet anger Knut som far. Faderskapet behöver kontrolleras.']]],
   ['knut', 'magdalena', [['ragnhild'], ['bjarne']]],
-  ['ragnhild', 'pederRodseth', [['anita', 'adopterad']]],
-  ['magdalena', 'jetmund', [['jonny']]],
-  ['marie', 'petter', [['ruth']]],
-  ['ruth', null, [['randiBrekke', 'familjeuppgift'], ['karlBrekke', 'familjeuppgift']]],
-  ['marie', 'sigvart', [['reidar']]],
-  ['laura', 'myre', [['arnvid']]],
-  ['laura', 'paulsen', [['nelly'], ['olavPaulsen','familjeuppgift'], ['arneMagnus'], ['annePaulsen','familjeuppgift'], ['oddnyPaulsen','familjeuppgift']]],
+  ['pederRodseth', 'ragnhild', [['anita', 'adopterad']]],
+  ['jetmund', 'magdalena', [['jonny']]],
+  ['petter', 'marie', [['ruth']]],
+  [null, 'ruth', [['randiBrekke', 'familjeuppgift'], ['karlBrekke', 'familjeuppgift']]],
+  ['sigvart', 'marie', [['reidar']]],
+  ['myre', 'laura', [['arnvid']]],
+  ['paulsen', 'laura', [['nelly'], ['olavPaulsen','familjeuppgift'], ['arneMagnus'], ['annePaulsen','familjeuppgift'], ['oddnyPaulsen','familjeuppgift']]],
   ['olavPaulsen', 'hannaFosnavag', [['lisbethPaulsen','familjeuppgift']]],
-  ['nelly', null, [['anneNelly','familjeuppgift']]],
-  ['anneNelly', null, [['bengtMyrstad','familjeuppgift']]],
-  ['nelly', 'kareSandnes', [['kjellSandnes', 'familjeuppgift', 'Enligt släktträdet D09.']]],
+  [null, 'nelly', [['anneNelly','familjeuppgift']]],
+  [null, 'anneNelly', [['bengtMyrstad','familjeuppgift']]],
+  ['kareSandnes', 'nelly', [['kjellSandnes', 'familjeuppgift', 'Enligt släktträdet D09.']]],
   ['kjellSandnes', null, [['kristin', 'familjeuppgift', 'Enligt släktträdet D09.']]],
 
   // Bårds barn och syskon. SKORGEN-KJERSEM.md, SILJE-REKDAL.md och LIED-ANOR.md.
@@ -64,53 +63,53 @@ const attlingarFamiljer = [
   ['bard', 'sigrid', [['aneSevrine']]],
   ['bard', 'berthe', [['bernt'], ['karolineSevrine'], ['johan1865'], ['farbror']]],
   // KUSINLED.tsv och KUSINER-AALESUND-ARKIV.md. Två av de tre levde 1927.
-  ['karolineSevrine', 'oleAntonAlesund', [['haraldOverland'], ['marieRypdal'], ['walborg']]],
+  ['oleAntonAlesund', 'karolineSevrine', [['haraldOverland'], ['marieRypdal'], ['walborg']]],
   ['haraldOverland', 'margretheGamlem', [
     ['ingerMargrethe', 'sannolik', 'Familjens notiser 1968 och 1990 knyter henne till Harald och Margrethe.']
   ]],
   // Minnestexten bekräftar modern. Stödet för fadern kommer från familjens annonser.
-  ['ingerMargrethe', null, [['vigdisBjornoy']]],
+  [null, 'ingerMargrethe', [['vigdisBjornoy']]],
   ['oddmundBjornoy', null, [['vigdisBjornoy', 'sannolik', 'I annonsen 2018 kallas Oddmund pappa och morfar.']]],
-  ['vigdisBjornoy', null, [
+  [null, 'vigdisBjornoy', [
     ['rafaelGren', 'sannolik', 'Inger-Margrethe nämns som mormor. Det är sannolikt att Vigdis är hans mor.']
   ]],
-  ['walborg', 'raymondCarlsen', [
+  ['raymondCarlsen', 'walborg', [
     ['karinCarlsen', 'sannolik', 'Karin återkommer i familjens annonser 1933, 1951, 1968 och 1977.']
   ]],
   // KUSINER-REKDAL-ARKIV.md och KUSINER-REKDAL-USA.md.
-  ['aneSevrine', 'andersRekdal', [
+  ['andersRekdal', 'aneSevrine', [
     ['marit'], ['seriannaRekdal'], ['gjertrudLid'], ['andersRekdal1887'],
     ['ingeborgRekdal'], ['hansRekdal'], ['annaEmilie']
   ]],
-  ['marit', 'oleBaardsnes', [
+  ['oleBaardsnes', 'marit', [
     ['ingeborgBaardsnes'], ['kristianBaardsnes'], ['ingaRegineBaardsnes'],
     ['andersBaardsnes'], ['astrid1908'], ['annaBaardsnes'],
     ['ragnaBaardsnes'], ['oskarBaardsnes'], ['rickardBaardsnes'],
     ['astridBaardsnes']
   ]],
-  ['seriannaRekdal', null, [['alfredRekdal']]],
-  ['gjertrudLid', 'johanTomren', [['ingvaldBaardsnes']]],
-  ['gjertrudLid', 'lasseLid', [
+  [null, 'seriannaRekdal', [['alfredRekdal']]],
+  ['johanTomren', 'gjertrudLid', [['ingvaldBaardsnes']]],
+  ['lasseLid', 'gjertrudLid', [
     ['nilsLid'],
     ['andreasLid'], ['kristianLid'], ['arturLid'], ['nellyLid'], ['annieLid']
   ]],
-  ['annaEmilie', 'oleRikardRekdal', [['kasparaRekdal'], ['aslaugRekdal'], ['karstenRekdal']]],
-  ['astridBaardsnes', null, [['siljeMor','familjeuppgift']]],
-  ['siljeMor', null, [['siljeSchild','familjeuppgift']]],
+  ['oleRikardRekdal', 'annaEmilie', [['kasparaRekdal'], ['aslaugRekdal'], ['karstenRekdal']]],
+  [null, 'astridBaardsnes', [['siljeMor','familjeuppgift']]],
+  [null, 'siljeMor', [['siljeSchild','familjeuppgift']]],
   // Tre separata grenar i Johansson-trädet. Namn saknas för mellanleden.
-  ['annaEmilie', null, [['lillMor','familjeuppgift'], ['karianneFarmor','familjeuppgift','Identiteten är öppen.'], ['linnMormor','familjeuppgift']]],
-  ['lillMor', null, [['lillDragnes','familjeuppgift']]],
-  ['lillDragnes', null, [['kennethDragnes','familjeuppgift'], ['annaDragnes','familjeuppgift']]],
-  ['karianneFarmor', null, [['karianneFar','familjeuppgift']]],
+  [null, 'annaEmilie', [['lillMor','familjeuppgift'], ['karianneFarmor','familjeuppgift','Identiteten är öppen.'], ['linnMormor','familjeuppgift']]],
+  [null, 'lillMor', [['lillDragnes','familjeuppgift']]],
+  [null, 'lillDragnes', [['kennethDragnes','familjeuppgift'], ['annaDragnes','familjeuppgift']]],
+  [null, 'karianneFarmor', [['karianneFar','familjeuppgift']]],
   ['karianneFar', null, [['karianne','familjeuppgift']]],
-  ['linnMormor', null, [['linnMor','familjeuppgift']]],
-  ['linnMor', null, [['linnAnett','familjeuppgift']]],
-  ['ingelev', 'pederEllingsgaard', [['knud1844'], ['knud1849'], ['ingelevPedersdatter'], ['jakobVike']]],
+  [null, 'linnMormor', [['linnMor','familjeuppgift']]],
+  [null, 'linnMor', [['linnAnett','familjeuppgift']]],
+  ['pederEllingsgaard', 'ingelev', [['knud1844'], ['knud1849'], ['ingelevPedersdatter'], ['jakobVike']]],
   ['knud1849', 'hille', [['ludvig']]],
   ['ludvig', 'kristineSylte', [['hazel', 'osäker', 'Enligt antavlan.']]],
-  ['ingelevPedersdatter', 'ingebrigt', [['kristiana'], ['eline'], ['martaJohanna']]],
+  ['ingebrigt', 'ingelevPedersdatter', [['kristiana'], ['eline'], ['martaJohanna']]],
   ['jakobVike', 'kristianna', [['karolinaVike']]],
-  ['karolinaVike', 'oleLied', [['trygveLied'], ['margretheLied'], ['jonLied']]],
+  ['oleLied', 'karolinaVike', [['trygveLied'], ['margretheLied'], ['jonLied']]],
   ['jonLied', 'ingaDavik', [['oleKLied', 'familjeuppgift', 'Enligt antavlan på MyHeritage.']]],
 
   // Regines syskon och deras familjer. KVALSVIK-FAMILJ.md, KUSINLED-KONTROLL.md,
@@ -118,7 +117,7 @@ const attlingarFamiljer = [
   ['magnusLangeland', 'martheLangeland', [['larsLangeland'], ['hansJacob'], ['jacobLangeland'], ['paulTronstad']]],
   ['larsLangeland', 'anneOlsdatter', [['gabriel']]],
   ['larsLangeland', null, [['ingebor']]],
-  ['ingebor', 'iverFivelstad', [['larsMartinus']]],
+  ['iverFivelstad', 'ingebor', [['larsMartinus']]],
   ['jacobLangeland', 'sicilia', [['magnusSkodje'], ['anneMartha'], ['nicolineSkodje']]],
   ['paulTronstad', 'anneTronstad', [['magnusTronstad'], ['johannesTronstad'], ['jorgen']]],
   ['knudVolsdal', 'synneveVolsdal', [['massi'], ['ragnild'], ['dorthe']]],
@@ -128,7 +127,7 @@ const attlingarFamiljer = [
   ['petterKvalsvik', 'annaGurine', [['severinJohan'], ['andreasElias']]],
   ['madsKvalsund', 'aneMortensdatter', [['mina']]],
   ['severinJohan', 'mina', [['anneAndrea'], ['margit'], ['petraAnni']]],
-  ['petraAnni', null, [['turid', 'familjeuppgift', 'Båda namnen förekommer på samma tidningssida 2013. Släktskapet är öppet.']]],
+  [null, 'petraAnni', [['turid', 'familjeuppgift', 'Båda namnen förekommer på samma tidningssida 2013. Släktskapet är öppet.']]],
   ['andreasKvalsvik', 'annaKvalsvik', [
     ['martaNikoline'], ['marthaSophie'], ['nicolinePetra'], ['oleJoakim'], ['nikolineElen'],
     ['johanOlav'], ['lydia'], ['gjertNikolai'], ['karlMartinKvalsvik'], ['karenMarie']
@@ -136,7 +135,7 @@ const attlingarFamiljer = [
   ['oleJoakim', 'marieVidnes', [['arnfinn'], ['kjellaug'], ['arneGjert'], ['osvald1922'], ['osvald']]],
   ['osvald', null, [['audun', 'familjeuppgift', 'Uppgiften i antavlan har visst stöd i tidningsindex. Släktskapsord saknas.']]],
   ['johanOlav', 'henna', [['annaNelly'], ['trygveKvalsvik', 'sannolik', 'Föräldrarnas namn och födelseår stämmer med dopböckerna.']]],
-  ['annaNelly', null, [['rita', 'familjeuppgift', 'Enligt familjens MyHeritage-träd.']]],
+  [null, 'annaNelly', [['rita', 'familjeuppgift', 'Enligt familjens MyHeritage-träd.']]],
   ['knutRasmus', 'hansine', [['hansine1882'], ['johanKornelius'], ['hansGustav'], ['karlHerman'], ['son1888']]],
   ['johanKornelius', 'petraKarolineGiske', [
     ['nellyGiske'], ['baraGiske'], ['eliasKonrad'], ['henryGiske'], ['hansineKonstanse'],
@@ -147,41 +146,41 @@ const attlingarFamiljer = [
   ['hansGustav', 'judith', [['hansine1924'], ['signeGiske'], ['eliasKare'], ['knutIngolf', 'osäker', 'Tidningsindex ger visst stöd. En direkt familjehandling saknas.']]],
   ['odd', null, [['kjellArne', 'olikaFäder', 'Testprofilens antavla anger Odd Olgar. I den äldre trädbilden (D10) står hans bror Kåre Elias.']]],
   ['knutIngolf', null, [['line', 'olikaFäder', 'Testprofilens antavla anger Knut Ingolf. I den äldre trädbilden (D11) står Elias Kåre.']]],
-  ['jorgine', 'ingvart', [
+  ['ingvart', 'jorgine', [
     ['anton', 'osäker'], ['nally', 'osäker'], ['caroline', 'osäker'], ['carlMartin', 'osäker'],
     ['ruby', 'osäker'], ['hulda', 'osäker'], ['oskar', 'osäker']
   ]],
   ['carlMartin', null, [['richard', 'osäker', 'Enligt familjens träd och Ancestry.']]],
   ['richard', null, [['winnie', 'familjeuppgift'], ['gail', 'osäker', 'Enligt Ancestrys förslag.']]],
-  ['winnie', null, [['robert', 'osäker', 'Enligt Ancestrys förslag.'], ['suzanneDock','osäker','Enligt Ancestrys förslag.']]],
-  ['gail', null, [['naomi', 'osäker', 'Enligt Ancestrys förslag.']]],
+  [null, 'winnie', [['robert', 'osäker', 'Enligt Ancestrys förslag.'], ['suzanneDock','osäker','Enligt Ancestrys förslag.']]],
+  [null, 'gail', [['naomi', 'osäker', 'Enligt Ancestrys förslag.']]],
 
   // Volsdal och Molnes. VOLSDAL-ANOR.md och MOLNES-BERG.md.
-  ['dorthe', 'johanMolnes', [['petrineAndrine'], ['pederJohann'], ['severinMolnes']]],
+  ['johanMolnes', 'dorthe', [['petrineAndrine'], ['pederJohann'], ['severinMolnes']]],
   ['severinMolnes', 'petrineBerent', [['nicolineMolnes'], ['johanMolnesSon'], ['berentMolnes']]],
-  ['nicolineMolnes', 'olafBerg', [
+  ['olafBerg', 'nicolineMolnes', [
     ['mildredBerg'], ['sigurdBerg'], ['olgaBerg'], ['herbertBerg'], ['berthaBerg']
   ]],
   ['sigurdBerg', 'grace', [['phyllis'], ['richardBerg'], ['robertBerg']]],
-  ['phyllis', null, [['lindaWoodrome', 'osäker', 'Phyllis B. Woodrome står med dottern Linda R. i folkräkningen 1950. Identiteten är sannolik.'], ['chrisFoster','osäker','Enligt Ancestrys förslag.']]],
-  ['lindaWoodrome', null, [['lindaSanders','osäker','Enligt Ancestrys förslag.']]],
+  [null, 'phyllis', [['lindaWoodrome', 'osäker', 'Phyllis B. Woodrome står med dottern Linda R. i folkräkningen 1950. Identiteten är sannolik.'], ['chrisFoster','osäker','Enligt Ancestrys förslag.']]],
+  [null, 'lindaWoodrome', [['lindaSanders','osäker','Enligt Ancestrys förslag.']]],
 
   // Lauras syskon på mödernet. BETTYS-SYSKON.md och BJORG-SLATSKAP.md.
-  ['ane', 'andreas', [['betty'], ['andrea'], ['elias'], ['einar']]],
-  ['betty', 'edmund', [['kristine'], ['marieJakobine'], ['bergljot']]],
-  ['kristine', 'oleLeikanger', [['bjorg', 'familjeuppgift', 'Enligt familjens träd och Stenersens antavla.']]],
-  ['bjorg', null, [['kathrin', 'familjeuppgift', 'Enligt MyHeritage.']]],
+  ['andreas', 'ane', [['betty'], ['andrea'], ['elias'], ['einar']]],
+  ['edmund', 'betty', [['kristine'], ['marieJakobine'], ['bergljot']]],
+  ['oleLeikanger', 'kristine', [['bjorg', 'familjeuppgift', 'Enligt familjens träd och Stenersens antavla.']]],
+  [null, 'bjorg', [['kathrin', 'familjeuppgift', 'Enligt MyHeritage.']]],
 
   // Övriga familjer i krönikan.
-  ['amanda', 'ferdinand', [['astrid']]],
+  ['ferdinand', 'amanda', [['astrid']]],
   ['perErngren', 'britaWikstrom', [['engren', 'familjeuppgift', 'Enligt familjens MyHeritage-träd.']]],
   ['fredrik', 'engren', [['johan']]],
   ['jacob', 'stina', [
     ['annaSofia', 'osäker', 'Troliga föräldrar enligt folkräkningarna i Fröskog.'],
     ['kristina', 'osäker'], ['bettyJakob'], ['johanJakob'], ['larsGustaf'], ['mathilda']
   ]],
-  ['annaSofia', 'olofJ', [['olofAlbert'], ['carlJohan'], ['aldre'], ['johnAlfred']]],
-  ['augusta', 'gustafLothigius', [['signe'], ['louise']]]
+  ['olofJ', 'annaSofia', [['olofAlbert'], ['carlJohan'], ['aldre'], ['johnAlfred']]],
+  ['gustafLothigius', 'augusta', [['signe'], ['louise']]]
 ];
 
 const attlingarAr = {
@@ -502,4 +501,170 @@ const attlingarExtra = {
   larsGustaf: ['Lars Gustaf Jakobsson', ''],
   mathilda: ['Mathilda Jakobsdotter', ''],
   gustafLothigius: ['Gustaf Fredrik Lothigius', '']
+};
+
+// Roll för anor som bara förekommer i släktgrafen. Själva släktleden och
+// deras källstatus läses från grafen så att separata versioner inte uppstår.
+const attlingarAnroller = {
+  'alv-knudsen-lerstad': 'Far',
+  'ana-alfred-severin-karlsson': 'Far',
+  'ana-anders-andersson': 'Far',
+  'ana-anders-andersson-i-anderstorp': 'Far',
+  'ana-anders-gustaf-olsson': 'Far',
+  'ana-anders-jansson-i-fnasbyn': 'Far',
+  'ana-anders-jansson-i-norra-karra': 'Far',
+  'ana-anders-jonsson-i-norra-nyckelhult': 'Far',
+  'ana-anders-martensson-i-ryttartorp': 'Far',
+  'ana-anders-pehrsson': 'Far',
+  'ana-anders-petter-eklund': 'Far',
+  'ana-anna-andersdotter-i-stora-forsa': 'Mor',
+  'ana-anna-brita-andersdotter-i-askersunds-by': 'Mor',
+  'ana-anna-elisabeth-jansdotter': 'Mor',
+  'ana-anna-greta-persdotter': 'Mor',
+  'ana-anna-jansdotter': 'Mor',
+  'ana-anna-jansdotter-i-sodra-dalskogen': 'Mor',
+  'ana-anna-jonsdotter-i-snickartorp': 'Mor',
+  'ana-anna-olofsdotter-i-runsala': 'Mor',
+  'ana-anna-pehrsdotter-i-naset-mojlig-mormor-till-hindrich': 'Mor',
+  'ana-anna-persdotter-i-naset': 'Mor',
+  'ana-beata-jansdotter': 'Mor',
+  'ana-beata-lotta-carlsdotter': 'Mor',
+  'ana-brita-persdotter-i-dammen': 'Mor',
+  'ana-cajsa-eriksdotter-i-norra-svaldre': 'Mor',
+  'ana-carl-adam-carlsson': 'Far',
+  'ana-carl-fredric-carlsson': 'Far',
+  'ana-carl-fredrik-larsson': 'Far',
+  'ana-carl-fredrik-olsson': 'Far',
+  'ana-carl-gustaf-ersson': 'Far',
+  'ana-carl-gustafsson-i-holmen': 'Far',
+  'ana-carl-hagbom': 'Far',
+  'ana-carl-jansson': 'Far',
+  'ana-carl-johan-alfred-karlsson': 'Far',
+  'ana-carl-mansson': 'Far',
+  'ana-catharina-andersdotter-i-guldsmedsboda': 'Mor',
+  'ana-catharina-matsdotter-i-ryttartorp': 'Mor',
+  'ana-catharina-persdotter-i-tillefard': 'Mor',
+  'ana-cecilia-larsdotter-i-norra-nyckelhult': 'Mor',
+  'ana-christina-carolina-andersdotter': 'Mor',
+  'ana-clara-lovisa-persdotter': 'Mor',
+  'ana-elisabet-andersdotter-i-berga': 'Mor',
+  'ana-eric-askerling': 'Far',
+  'ana-eric-nilsson-i-svinnersta-vastergard': 'Far',
+  'ana-eric-parsson': 'Far',
+  'ana-erik-joakimsson-i-lofallet': 'Far',
+  'ana-eva-lotta-brandt': 'Mor',
+  'ana-fredric-johansson-i-stora-forsa': 'Far',
+  'ana-frida-sofia-eugenia-pettersson': 'Mor',
+  'ana-greta-lisa-askerling': 'Mor',
+  'ana-gustaf-gustafsson-i-fallet': 'Far',
+  'ana-gustaf-persson': 'Far',
+  'ana-gustava-charlotta-eklund': 'Mor',
+  'ana-hindric-brandt': 'Far',
+  'ana-jakob-viktor-pettersson': 'Far',
+  'ana-jan-andersson-i-naset': 'Far',
+  'ana-jan-ersson-i-runsala': 'Far',
+  'ana-jan-jansson-i-norra-svaldre': 'Far',
+  'ana-jan-johan-andersson-i-naset': 'Far',
+  'ana-jan-olofsson-i-lidan': 'Far',
+  'ana-jan-parsson-i-tillefard': 'Far',
+  'ana-jean-schiloth': 'Far',
+  'ana-johan-andersson-i-fnasbyn': 'Far',
+  'ana-johan-fredriksson-i-stora-forsa': 'Far',
+  'ana-johan-pehrsson-mojligen-kempe': 'Far',
+  'ana-jons-andersson-i-guldsmedsboda': 'Far',
+  'ana-jons-larsson-i-norra-nyckelhult': 'Far',
+  'ana-kajsa-andersdotter': 'Mor',
+  'ana-karin-johansdotter': 'Mor',
+  'ana-karin-larsdotter-i-fnasbyn': 'Mor',
+  'ana-karin-thyrsdotter-i-anderstorp': 'Mor',
+  'ana-katarina-olsdotter-i-lidan': 'Mor',
+  'ana-kerstin-larsdotter-i-sodra-dalskogen': 'Mor',
+  'ana-kerstin-pehrsdotter-i-qviddgolen': 'Mor',
+  'ana-kerstin-persdotter-i-lofallet': 'Mor',
+  'ana-kerstin-persdotter-i-svinnersta-vastergard': 'Mor',
+  'ana-lars-eriksson-i-norra-nyckelhult': 'Far',
+  'ana-lars-jonsson-i-ronne': 'Far',
+  'ana-lars-olofsson-i-berga': 'Far',
+  'ana-lisa-jansdotter': 'Mor',
+  'ana-lisa-persdotter': 'Mor',
+  'ana-lisken-johansdotter': 'Mor',
+  'ana-lovisa-carlsdotter': 'Mor',
+  'ana-magdalena-magnusdotter-i-holmen': 'Mor',
+  'ana-magnus-andersson-i-ryttartorp': 'Far',
+  'ana-magnus-persson-i-sodra-dalskogen': 'Far',
+  'ana-maja-andersdotter': 'Mor',
+  'ana-maja-lisa-carlsdotter': 'Mor',
+  'ana-maja-stina-andersdotter': 'Mor',
+  'ana-mans-persson-i-sodra-nyckelhult': 'Far',
+  'ana-maria-hemmingsdotter-i-kampelandet': 'Mor',
+  'ana-maria-jonsdotter-i-ryttartorp': 'Mor',
+  'ana-maria-josefina-andersdotter': 'Mor',
+  'ana-maria-kallberg': 'Mor',
+  'ana-maria-mansdotter-i-norra-nyckelhult': 'Mor',
+  'ana-olof-jansson-i-lidan': 'Far',
+  'ana-pehr-gustaf-gustafsson': 'Far',
+  'ana-pehr-hansson-i-kampelandet': 'Far',
+  'ana-pehr-olofsson-i-dammen': 'Far',
+  'ana-pehr-pehrsson-i-dammen': 'Far',
+  'ana-peter-andersson': 'Far',
+  'ana-peter-carlsson': 'Far',
+  'ana-peter-larsson-i-askersunds-by': 'Far',
+  'ana-peter-pehrsson-i-winnasjon': 'Far',
+  'ana-petter-ersson-i-ostra-perstorp': 'Far',
+  'ana-petter-persson': 'Far',
+  'ana-petter-persson-fodd-1766': 'Far',
+  'ana-sara-carlsdotter': 'Mor',
+  'ana-sara-persdotter': 'Mor',
+  'ana-sara-stina-andersdotter': 'Mor',
+  'ana-stina-eriksdotter-i-fnasbyn': 'Mor',
+  'ana-stina-goransdotter': 'Mor',
+  'ana-stina-jansdotter': 'Mor',
+  'ana-stina-jansdotter-i-fallet': 'Mor',
+  'ana-stina-larsdotter-i-stora-forsa': 'Mor',
+  'ana-stina-lisa-ersdotter-i-winnasjon': 'Mor',
+  'anders-olsen-rekdal': 'Far',
+  'andreas-cornelius-larsen-brandal': 'Far',
+  'anne-helene-grevsnes': 'Mor',
+  'anne-marta-gjertsdatter-kvalsvik': 'Mor',
+  'anne-marthe-pedersdatter-hatloy': 'Mor',
+  'anne-nilsdatter-lerstad-molnes': 'Mor',
+  'anne-rasmusdatter-runde': 'Mor',
+  'anne-robertsdatter-kvalsund': 'Mor',
+  'berthe-elene-knudsdatter-ekornesvaag': 'Mor',
+  'berthe-kanutte-storo': 'Mor',
+  'christian-nilssen-abelset': 'Far',
+  'elias-kare-giske': 'Far',
+  'elias-steffensen-roren': 'Far',
+  'erich-ebbesen-aalesund': 'Far',
+  'gjert-clausen-kvalsvik': 'Far',
+  'gjertrud-olsdatter-froystadvag': 'Mor',
+  'hans-martinus-berntsen-overa': 'Far',
+  'ingebor-pedersdatter-sorsylte': 'Mor',
+  'ingelev-hansdatter-skare': 'Mor',
+  'jacobine-caroline-ellingsdatter': 'Mor',
+  'josefine-marie-birgitte': 'Mor',
+  'kare-elias-giske': 'Far',
+  'knud-olsen-runde': 'Far',
+  'lars-larsen-talberg': 'Far',
+  'lars-michelsen-talberg': 'Far',
+  'marit-frostad': 'Mor',
+  'marit-larsdatter-talberg': 'Mor',
+  'marit-pedersdatter-talberg': 'Mor',
+  'marte-andersdatter-kvalsvik': 'Mor',
+  'marthe-larsdatter-lerstad': 'Mor',
+  'marthe-maria-rasmusdatter': 'Mor',
+  'nicoline-robertsdatter-kvalsund': 'Mor',
+  'nille-alvsdatter-lerstad': 'Mor',
+  'ole-anderssen-rekdal': 'Far',
+  'ole-knudsen-ekornesvaag': 'Far',
+  'ole-lars-cornelius-knudsen-runde': 'Far',
+  'ole-olsen-molnes': 'Far',
+  'peder-andreas-litleoy': 'Far',
+  'peder-jonsen-sorsylte': 'Far',
+  'rasmus-knudsen-froystadvag': 'Far',
+  'regine-gurine-berge': 'Mor',
+  'samund-samundsen-kvalsund': 'Far',
+  'severin-gabriel-overa': 'Far',
+  'sjur-nilsen-gjelsten': 'Far',
+  'synnove-jonsdatter-sorsylte': 'Mor',
 };

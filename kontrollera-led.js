@@ -27,8 +27,8 @@ for (const id of ['barbara','kristian']) {
   assert.ok(!records[id].ranges.some(([label])=>label.startsWith('Bernhard själv')||label.startsWith('Rickard själv')));
   assert.ok(records[id].ranges.some(([label])=>label.startsWith('En av Rickards fem bröder')));
 }
-assert.ok(families.some(([p,,c])=>p==='nelly'&&c.some(([child])=>child==='anneNelly')));
-assert.ok(families.some(([p,,c])=>p==='laura'&&c.some(([child])=>child==='annePaulsen')));
+assert.ok(families.some(([,p,c])=>p==='nelly'&&c.some(([child])=>child==='anneNelly')));
+assert.ok(families.some(([,p,c])=>p==='laura'&&c.some(([child])=>child==='annePaulsen')));
 assert.equal(records.bengtMyrstad.matches.length,0);
 console.log('Källskilda mätningar, 4 respektive 2 led från Bernhard, Rickard enbart som släkting och två Anne Marie kontrollerade.');
 
@@ -66,3 +66,63 @@ for (const [a,b,kids] of families) {
 }
 assert.deepEqual([...sources.keys()],[],'Saknade led i ättlingavyn');
 console.log(count+' föräldrauppgifter stämmer mellan kusinregistret och släktvyn.');
+
+// Samma register som i Ättlingar, inklusive föräldrar från släktgrafen.
+const script = name=>fs.readFileSync(path.join(__dirname,'kronika',name+'.js'),'utf8');
+const bookPeople = script('kronika').match(/^const people = \{[^]+?^\};/m)[0];
+const tree = vm.runInNewContext([
+  bookPeople, ...['liv-sverige','liv-norge','liv-jansson','slakt','attlingar-data',
+    'graf-data','attlingar-gedcom','attlingar'].map(script),
+  '({chronicleMembers,attlingarRegister,lasGedcom})'
+].join('\n'),{panels:{},dialog:{addEventListener(){}}});
+const members=tree.chronicleMembers;
+for (const [child,person] of members) {
+  for (const [parent] of person.parents) {
+    assert.ok(members.get(parent).groups.some(group=>group.children.some(([id])=>id===child)),parent+' / '+child);
+  }
+  for (const group of person.groups) {
+    for (const [kid] of group.children) assert.ok(members.get(kid).parents.has(child),kid);
+  }
+}
+function parentsOf(child,expected) {
+  assert.deepEqual(Object.fromEntries(members.get(child).parents),expected,child);
+}
+parentsOf('bernt',{berthe:'Mor',bard:'Far'});
+parentsOf('bard',{syneve:'Mor',knudSkorgen:'Far'});
+parentsOf('berthe',{'berthe-elene-knudsdatter-ekornesvaag':'Sannolik mor','ole-knudsen-ekornesvaag':'Sannolik far'});
+parentsOf('maj',{astrid:'Mor',karl:'Förmodad far',erik:'Uppgiven far'});
+parentsOf('karl',{berntine:'Mor',johan:'Möjlig far',aldre:'Möjlig far'});
+parentsOf('laura',{ane:'Mor',bernt:'Sannolik far'});
+parentsOf('betty',{ane:'Mor',andreas:'Far'});
+parentsOf('anita',{ragnhild:'Adoptivmor',pederRodseth:'Adoptivfar'});
+parentsOf('vigdisBjornoy',{ingerMargrethe:'Mor',oddmundBjornoy:'Sannolik far'});
+parentsOf('kjellArne',{odd:'Omstridd far',kareElias:'Omstridd far'});
+assert.equal(members.get('arneMolnes').parents.get('anne-nilsdatter-lerstad-molnes'),'Fostermor');
+
+// En ensam WIFE, ett barn i både CHIL och FAMC samt en ensidig adoption.
+const parsed=tree.lasGedcom(`0 HEAD
+0 @I1@ INDI
+1 NAME Anna
+0 @I2@ INDI
+1 NAME Erik
+0 @I3@ INDI
+1 NAME Lena
+1 FAMC @F1@
+0 @I4@ INDI
+1 NAME Per
+1 ADOP
+2 FAMC @F2@
+3 ADOP HUSB
+0 @F1@ FAM
+1 WIFE @I1@
+1 CHIL @I3@
+0 @F2@ FAM
+1 HUSB @I2@
+1 WIFE @I1@
+1 CHIL @I4@
+0 TRLR`);
+const imported=tree.attlingarRegister(parsed.familjer,parsed.extra,true);
+assert.equal(imported.size,4);
+assert.deepEqual(Object.fromEntries(imported.get('g3').parents),{g1:'Mor'});
+assert.deepEqual(Object.fromEntries(imported.get('g4').parents),{g1:'Mor',g2:'Adoptivfar'});
+console.log('Föräldralänkar i båda riktningarna, fadersspår och GEDCOM kontrollerade.');

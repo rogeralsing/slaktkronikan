@@ -47,7 +47,40 @@
 .tree-root .likeness {--size:clamp(86px,10vw,122px)}
 #book .tree-root h2 {font-size:clamp(32px,3.2vw,48px)}
 .tree-root p {font-style:italic;margin:2px 0 0}
-.tree-root .quiet {margin-left:auto;flex:none}
+.tree-root-info {flex:1;min-width:0}
+.tree-parents {
+  display:grid;
+  gap:10px;
+  flex:0 0 37%;
+  min-width:0;
+  border-left:1px solid var(--line);
+  padding-left:clamp(18px,2.4vw,36px);
+}
+.tree-parent {
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto;
+  gap:13px;
+  align-items:center;
+  color:var(--ink);
+  font:600 21px/1.15 var(--serif);
+  padding:4px 0;
+}
+.tree-root .tree-parent .likeness {--size:48px;padding:2px}
+.tree-parent-role {
+  font:600 13px/1.3 var(--sans);
+  text-transform:uppercase;
+  color:var(--russet);
+  letter-spacing:.09em;
+  margin-right:4px;
+}
+.tree-parent-name {display:block}
+.tree-parent>svg {width:20px;height:20px;color:var(--russet)}
+.tree-parent:hover .tree-parent-name,.tree-parent:focus-visible .tree-parent-name {
+  color:var(--russet);
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+.tree-parent:focus-visible {outline:2px solid var(--russet);outline-offset:4px}
 .tree-bio {display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;color:var(--russet);vertical-align:middle}
 .tree-toolbar {justify-content:space-between;gap:12px;padding:12px 0;font:400 16px/1.35 var(--sans);color:var(--sage)}
 .tree-toolbar button {min-height:40px;color:var(--russet);flex:none}
@@ -76,8 +109,10 @@
 .tree-partner small,.tree-row small,.tree-root small,#tree-results small {
   color:var(--sage);
   font:400 15px/1.3 var(--sans);
-  white-space:nowrap;
+  overflow-wrap:anywhere;
 }
+.tree-partner small {white-space:nowrap}
+.tree-parents .tree-parent small {font-size:14px}
 .tree-row {position:relative;min-height:70px;gap:16px;border-bottom:1px solid var(--faint)}
 .tree-name {flex:1;align-self:stretch;gap:16px;padding:10px 0;font:600 23px/1.2 var(--serif);overflow-wrap:anywhere;min-width:0}
 .tree-name a {display:block}
@@ -134,11 +169,22 @@
 .descendants .endnote {margin-top:20px;border-top:1px solid var(--line)}
 #tree-search {font-size:20px}
 #tree-results {margin-top:16px;overflow-wrap:anywhere}
+@media(max-width:900px) {
+  .tree-root {flex-wrap:wrap}
+  .tree-parents {
+    flex-basis:100%;
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));
+    border-left:0;
+    border-top:1px solid var(--faint);
+    padding:12px 0 0;
+    gap:6px 24px;
+  }
+}
 @media(max-width:760px) {
   .tree-root {gap:14px;flex-wrap:wrap;padding:16px 0}
-  .tree-root>div {flex:1;min-width:0}
-  .tree-root .quiet {width:100%;margin-left:0}
   .tree-root .likeness {--size:74px}
+  .tree-root .tree-parent .likeness {--size:42px}
+  .tree-parent {gap:11px;font-size:20px}
   .tree-toolbar {font-size:14px}
   .tree-row {gap:6px}
   .tree-name {font-size:20px;gap:9px}

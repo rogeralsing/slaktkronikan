@@ -77,16 +77,16 @@ function lasGedcom(text) {
       if (band === 'HUSB' || band === 'WIFE') {
         const adoptiv = band === 'HUSB' ? far : mor;
         const notis = adoptiv ? 'Adopterad av ' + extra[adoptiv][0] : 'Adoption enligt GEDCOM';
-        barn.push([person.id, 'adopterad', notis]);
+        barn.push([person.id, 'adopterad', notis, band]);
       } else if (band === 'adopted') {
         barn.push([person.id, 'adopterad']);
       } else if (band && band !== 'birth') {
-        barn.push([person.id, 'osäker', band === 'foster' ? 'Fosterbarn' : 'Släktskap enligt GEDCOM']);
+        barn.push([person.id, 'osäker', band === 'foster' ? 'Fosterbarn' : 'Släktskap enligt GEDCOM', band]);
       } else {
         barn.push([person.id]);
       }
     }
-    if (barn.length) familjer.push([far || mor, far ? mor || null : null, barn]);
+    if (barn.length) familjer.push([far || null, mor || null, barn]);
   }
   if (!familjer.length) throw new Error(fel);
   return {familjer, extra};

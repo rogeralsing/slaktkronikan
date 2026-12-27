@@ -1,11 +1,19 @@
 # Carl Fredrik Westman
 
 **Person-ID:** `carl-fredrik-westman`  
-**Livsdata:** 1834-09-19 i Hammarby – okänt  
+**Livsdata:** 1834-09-19 i Hammarby (AB) – okänt  
 **Roll i utredningen:** Johan Emils far.  
-**Status:** Privat forskningsakt. Födelseort och datum enligt två inflyttningsböcker i Stockholm. [R83]
+**Status:** Privat forskningsakt. Födelsen, föräldrarna och vigseln har kontrollerats mot kyrkböckerna. [R125–R129]
+
+## Från Thorsåker till Stockholm
+
+Carl Fredric föddes i [Thorsåker i Hammarby, Stockholms län](https://sok.riksarkivet.se/bildvisning/C0047653_00157) den 19 september 1834 och döptes den 21 september. Föräldrarna var [Carl Petter Westman](carl-petter-westman.md) och [Catharina Sophia Lundberg](catharina-sophia-lundberg.md). De flyttade till Ytterenhörna 1835 och tillbaka till Lunda 1836. Modern dog den 16 juni 1838. [R126, R144, R145]
+
+På [Piparberget](https://sok.riksarkivet.se/bildvisning/C0048123_00111) står han som fosterbarn och uttryckligen som Carl Petter Westmans son. Vid [flytten till Skepptuna 1854](https://sok.riksarkivet.se/bildvisning/00057796_00071) och vid [inflyttningen i Hedvig Eleonora 1857](https://sok.riksarkivet.se/bildvisning/C0054235_00327) namnges båda föräldrarna. [Hela källkedjan](../WESTMAN-ANOR.md#carl-fredriks-föräldrar) [R128, R129]
 
 ## Familjen i Stockholm
+
+[Försäkran den 28 november 1862](https://sok.riksarkivet.se/bildvisning/00012363_00169) anger makarnas födelsedagar och födelsesocknar. [Vigselboken i Hedvig Eleonora](https://sok.riksarkivet.se/bildvisning/00012413_00016) bekräftar den 17 januari 1863. [R125]
 
 I sonens födelsebok står Carl Fredrik som murarearbetare. I den norska vigselhandlingen 1906 kallas han murmästare. Förnamnet stavas där Karl och efternamnet Westmann. [R12, NV]
 

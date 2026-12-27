@@ -71,7 +71,7 @@ K. K. är sannolikt [Kristian John-Paul Kendall](JENNY-USA.md). Vi räknar en pe
 
 - **4–7.** Från Johan Ferdinand går vägen genom Carl Fredric och Carl Fredrik till Anna Elisabeth Jansdotter. Träffarnas gren går genom hennes syster Maria Christina.
 - **11.** MyHeritage föreslår ”förälders pyssling” till Doris. I Johanssons träd syns endast ett ingifte genom Brandt–Ramstedt. Den biologiska släktvägen är öppen.
-- **12–15.** I grenen Erngren/Wikström går vägen via Britas syster Kristina och Katarina Stina. Där delar den sig i de tre grenarna ovan. Hos Maud fanns två Thomas Jansson med 23,4 och 22,4 cM samt Mats Erik Thomas Jansson med 25,8 cM. Ingen av dem kan väljas ut enbart efter namn och närhet till 23 cM.
+- **12–15.** [Brita och Christina var systrar enligt kyrkböckerna](WESTMAN-ANOR.md#två-generationer-i-uddarby). I trädet går den föreslagna vägen vidare genom Christinas dotter Katarina Stina. Där delar den sig i de tre grenarna ovan. Hos Maud fanns två Thomas Jansson med 23,4 och 22,4 cM samt Mats Erik Thomas Jansson med 25,8 cM. Ingen av dem kan väljas ut enbart efter namn och närhet till 23 cM.
 - **16.** De båda direkta listorna i **Ancestry** visar 135 cM med Doris och 175 cM med Maud. De står utanför MyHeritage-kolumnerna.
 - **23.** Linjen i [bilden på s. 13](mormor-forskning/research/extracted/context-13.png) går via Jon till hans mor Karolina. Båda antavlorna visar fem led till Knud. [Kyrkböckerna för Lied](LIED-ANOR.md) bekräftar Jons föräldrar.
 - **25.** Rapporten på s. 12 anger 20 cM. Vid sökning på Winnie Stiansen fanns en Winnie Pedersen med 21,7 cM hos Maud. Identiteten är osäker.

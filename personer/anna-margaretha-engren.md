@@ -3,9 +3,11 @@
 **Person-ID:** `anna-margaretha-engren`  
 **Livsdata:** 1835-03-28 i Vendel – okänt  
 **Roll i utredningen:** Johan Emils mor.  
-**Status:** Privat forskningsakt. Födelsedatum och födelseort framgår av tre inflyttningsnotiser i Stockholm. [R83]
+**Status:** Privat forskningsakt. Födelsen, föräldrarna och vigseln har kontrollerats mot kyrkböckerna. [R83, R123, R125]
 
 ## Familjen i Stockholm
+
+[Inflyttningen från Klara](https://sok.riksarkivet.se/bildvisning/00012041_00069) ger Anna Greta Erngren den 14 oktober 1862. I [lysningshandlingen](https://sok.riksarkivet.se/bildvisning/00012363_00169) står Anna Margareta Erngren med samma födelsedag, socken och adress, Skepparegatan 15. [Vigseln i Hedvig Eleonora](https://sok.riksarkivet.se/bildvisning/00012413_00016) står under nr 6 år 1863. [R125]
 
 I sonens födelsebok läser vi namnet som **Anna Margaretha Erngren**. I den tidigare avskriften föll ett r bort. Bokstaven syns tydligare i inflyttningsböckerna, där förnamnet också skrivs Margreta och Margareta. Ett av dopvittnena 1876 var fru Johanna Erngren. Hennes eventuella släktskap med Anna Margaretha är okänt. Vid sonens vigsel i Kristiania 1906 står Anna Margrethe Enggren. [R12, R83, NV]
 
@@ -15,9 +17,11 @@ När familjen flyttade från Nikolai till Hedvig Eleonora 1878 antecknades att A
 
 ## Familjen i Vendel
 
-I födelseboken står **Anna Greta**, född den 28 mars 1835 och döpt den 30 mars. Föräldrarna var torparen **Per Erngren** och hans hustru **Greta Jansdotter** i Stubböl. Samma födelsedatum och föräldrar står i två husförhör. Där finns även syskonen Maja Stina och Carl Erik. [R123]
+I födelseboken står **Anna Greta**, född den 28 mars 1835 och döpt den 30 mars. Föräldrarna var torparen [Per Erngren](per-erngren.md) och hans hustru [Greta Jansdotter](greta-jansdotter-loddby.md) i Stubböl. Samma födelsedatum och föräldrar står i två husförhör. Där finns även syskonen Maja Stina och Carl Erik. [R123]
 
-Husförhören anger att Per föddes i Dannemora 1808 och Greta i Vendel 1797. De kom från Dannemora 1834. Där föddes sonen Carl Erik den 25 december 1832. Födelsenotisen anger Pehr Erngren och Greta Jansdotter som föräldrar. [Dannemora C/3, bild 157 nr 31](https://sok.riksarkivet.se/bildvisning/C0003326_00157) Uppgiften om Brita Wikström som Pers mor behöver stöd i en källa som namnger hans föräldrar.
+Familjen kom från Dannemora 1834. Där föddes sonen [Carl Erik den 25 december 1832](https://sok.riksarkivet.se/bildvisning/C0003326_00157). Per föddes i [Film den 22 mars 1808](https://sok.riksarkivet.se/bildvisning/C0003463_00255). På [samma rad i husförhöret](https://sok.riksarkivet.se/bildvisning/C0003441_00026) står moderns båda namn, Brita Bengtsdotter och Wikström. Senare längder ändrar födelseorten till Dannemora och dagen till den 28 mars.
+
+Gretas födelseort i Vendels husförhör är Alunda. [Födelseboken där](https://sok.riksarkivet.se/bildvisning/C0002825_00186) ger den 14 september 1797. Hennes mor är osäker. Se [antavlan och källorna](../WESTMAN-ANOR.md) för de båda flyttkedjorna och moderns olika namn. [R131–R142]
 
 ## Källor
 

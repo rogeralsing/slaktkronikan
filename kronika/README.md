@@ -25,6 +25,7 @@ Kör `python3 kronika/packa.py` efter ändringar och kontrollera resultatet för
 | `#attlingar/bernhard` | Bernhards efterkommande. Välj ett namn i trädet eller sök efter en startperson. |
 | `#slakttrad` | Maj-Britts antavla från vänster till höger. Båda föräldragrenarna visas samtidigt. |
 | `#slakttrad/astrid` | Astrid Karlssons antavla. Öppna en gren för att se föräldrarna. Streckade linjer markerar osäker härstamning. |
+| `#slakttrad/johan` | [Johan Emil Westmans anor](../WESTMAN-ANOR.md) med kyrkboksbilder per person. Streckade linjer visar vilka grenar som beror på ett osäkert led. |
 | `#slakttrad/karl` | Äldre direktlänk som nu öppnar samma träd |
 | `#slakttrad/norge` | Ytterligare en generation på båda sidor av trädet. |
 | `#dna` | DNA-spåren, prövning av möjliga fäder, triangulering och källor |
@@ -49,6 +50,7 @@ Kör `node kronika/bygg-graf.js` för att uppdatera [graf-data.js](graf-data.js)
 
 ## Ändra innehåll
 
+- För Johan Emils anor hämtar [bygg-graf.js](bygg-graf.js) bedömningen och boklänkarna från de två första styckena under **Källkontroll** i personakten. Ange relation och källstatus i [graf-familj.tsv](graf-familj.tsv).
 - [attlingar-data.js](attlingar-data.js) samlar familjerna i ättlingavyn. Varje familj skrivs som `[far, mor, barn]`. Lämna en okänd förälders plats som `null`. Under Ättlingar kan man följa länkarna vid startpersonen en generation uppåt. Markera osäkra länkar, adoptioner och familjeuppgifter på respektive barn. [attlingar.js](attlingar.js) visar grenarna från valfri startperson.
 - [attlingar-dna.js](attlingar-dna.js) kopplar DNA-uppgifter till personnycklar i krönikan. Välj **DNA i trädet** för att se de markerade personerna i den aktuella grenen. Varje DNA-knapp visar avlästa värden per testpar, kända kromosomintervall och referensintervall för släktskap. Triangulerade delsegment visas separat. Bengt Arne Myrstad har en etikett i Johansson-trädet utan angivet testpar.
 - Öppna en GEDCOM-fil i UTF-8 från MyHeritage med **Öppna GEDCOM**. [Läsaren](attlingar-gedcom.js) visar filens släktträd i webbläsaren tills sidan laddas om. Krönikans egna uppgifter ligger kvar i en separat vy.

@@ -37,6 +37,9 @@ for (const line of register.split('\n')) {
   const role = plain(info.split(' | ').at(-1));
   const title = text.split('\n')[0].replace(/^# /,'').trim();
   nodes.set(id,{id,name,years,role,group,source,other:title!==name ? title : ''});
+  // En källkontroll i personakten har en bedömning följd av ett stycke med boklänkar.
+  const check = text.match(/^## Källkontroll\n\n([^\n]+\n\n[^\n]+)/m);
+  if (check && check[1].includes('https://sok.riksarkivet.se/bildvisning/')) addEvidence(nodes.get(id),check[1]);
   for (const [,to] of text.matchAll(/\]\((?:\.\/|\.\.\/personer\/)?([\w-]+)\.md(?:#[^)]*)?\)/g)) {
     if (to!==id) references.push([id,to]);
   }
@@ -119,15 +122,19 @@ for (const [id,,,children,status] of reviewed) {
     connect(id,'förälder',child,status,nodes.get(id).review || nodes.get(id).source);
   }
 }
+function addEvidence(person,text) {
+  const images = [...text.matchAll(/\[([^\]]+)\]\((https:\/\/sok\.riksarkivet\.se\/bildvisning\/[^)]+)\)/g)];
+  person.archive = [...new Map(images.map(([,label,url])=>[url,label]))];
+  person.evidence = text.split(/\n+/).map(line=>plain(line.replace(/\[([^\]]+)\]\([^)]+\)/g,'')
+    .replace(/\s*·\s*/g,' '))).filter(Boolean);
+}
+
 // Gör kyrkboksbilderna tillgängliga även i den fristående antavlan.
 const ancestry = new Set(['astrid']);
 for (const id of ancestry) {
   const person = nodes.get(id);
   const text = sections.get(person.name);
-  const images = [...text.matchAll(/\[([^\]]+)\]\((https:\/\/sok\.riksarkivet\.se\/bildvisning\/[^)]+)\)/g)];
-  person.archive = [...new Map(images.map(([,label,url])=>[url,label]))];
-  person.evidence = text.split(/\n+/).map(line=>plain(line.replace(/\[([^\]]+)\]\([^)]+\)/g,'')
-    .replace(/\s*·\s*/g,' '))).filter(Boolean);
+  addEvidence(person,text);
   for (const link of links.values()) {
     if (link.type==='förälder' && link.b===id) ancestry.add(link.a);
   }

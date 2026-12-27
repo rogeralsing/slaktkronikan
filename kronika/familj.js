@@ -155,6 +155,7 @@ function biography(id) {
         <div class="kicker">${years}</div><h1>${name}</h1>
         <div class="where">${svg('pin')}${place}</div><p>${intro}</p>
         <div class="bio-actions"><button class="read-life" data-story>Livsberättelsen ${svg('down')}</button>${albumLink(id)}
+          ${id==='johan' ? `<a class="quiet" href="#slakttrad/johan">Anor ${svg('right')}</a>` : ''}
           ${typeof attlingarPage==='function' ? `<a class="quiet" href="#attlingar/${id}">Ättlingar ${svg('right')}</a>` : ''}</div>
         ${['karl','maj','astrid','berntine','bernhard','bernt','regine','knut','peder'].includes(id)?dnaLink():''}
       </div>
@@ -180,19 +181,21 @@ panels.ana = id=>{
 };
 
 // Öppna föräldralänkar markeras även i de äldre leden.
-function astridAnor() {
+function antavla(rootId, title) {
   const people = new Map(grafData.nodes.map(person=>[person.id,person]));
   const parents = grafData.links.filter(link=>link.type==='förälder');
-  const root = people.get('astrid');
+  const root = people.get(rootId);
   function branch(person, status, inherited) {
     const links = parents.filter(link=>link.b===person.id);
     const uncertain = status==='öppen';
-    const conditional = inherited || uncertain;
-    const mark = uncertain ? 'Möjlig förälder' : '';
+    const mark = {öppen:'Möjlig förälder', sannolik:'Sannolik förälder', omstridd:'Omstridd förälder', uppgift:'Enligt uppgift'}[status];
+    const conditional = inherited || !!mark;
     const name = treeText(person.name);
     const label = `<span>${name}</span> ${treeYears(person)} ${mark ? `<em>${mark}</em>` : ''}`;
+    const source = person.evidence ? `data-ana="${person.id}"` :
+      notices[person.view] ? `data-notice="${person.view}"` : `data-citation="${person.view}/0"`;
     const actions = `<span class="ana-actions">
-      <button data-ana="${person.id}" aria-label="Källor för ${name}">Källor</button>
+      <button ${source} aria-label="Källor för ${name}">Källor</button>
       <a href="#graf/${person.id}" aria-label="Visa ${name} i släktgrafen">Graf</a>
     </span>`;
     const missing = person.id==='amanda-karlsdotter' || person.id==='ana-maria-josefina-andersdotter'
@@ -205,7 +208,7 @@ function astridAnor() {
   }
   return `<div class="descendants antavla">
     <a class="quiet" href="#slakttrad">${svg('left')}Släktträd</a>
-    <h1>Astrids anor</h1>
+    <h1>${title}</h1>
     <div class="tree-key"><span>Belagt släktled</span><span>Osäker härstamning</span></div>
     <div class="tree-branches"><ul>${branch(root,'belagd',false)}</ul></div>
   </div>`;
@@ -213,7 +216,8 @@ function astridAnor() {
 
 // Den gamla länken #slakttrad/karl går till samma vy som #slakttrad.
 function ancestry(branch) {
-  if (branch==='astrid') return astridAnor();
+  if (branch==='astrid') return antavla('astrid','Astrids anor');
+  if (branch==='johan') return antavla('johan-emil-westman','Johan Emil Westmans anor');
   const older=branch==='norge';
   const generations=older ? 5 : 4;
   const cards=[], branches=[];
@@ -252,7 +256,10 @@ function ancestry(branch) {
   addPerson('maj',1);
   return `<div class="tree">
     <div class="tree-heading"><h1>Släktträd</h1>
-      <a href="#slakttrad/astrid">${svg('right')}Visa Astrids anor</a>
+      <div class="tree-roots">
+        <a href="#slakttrad/astrid">${svg('right')}Astrids anor</a>
+        <a href="#slakttrad/johan">${svg('right')}Johan Emils anor</a>
+      </div>
       <a href="#slakttrad${older?'':'/norge'}">${svg(older?'left':'right')}${older?'Visa färre generationer':'Visa fler generationer'}</a>
     </div>
     <div class="grove" tabindex="0" role="region" aria-label="Maj-Britts släktträd">
@@ -341,7 +348,7 @@ function navigate() {
     filterNames(searchText);
     $('#find').oninput=e=>filterNames(e.target.value);
   }
-  if (view==='slakttrad' && key!=='astrid') {
+  if (view==='slakttrad' && $('.canvas')) {
     familySize.observe($('.canvas'));
     for (const card of leaf.querySelectorAll('.ancestor')) familySize.observe(card);
   }

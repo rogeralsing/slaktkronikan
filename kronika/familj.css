@@ -337,7 +337,7 @@ html:not(.reading) {scroll-snap-type:none;scroll-padding-top:0}
 .tree {padding:clamp(16px,2.4svh,42px) 0 42px;text-align:center;overflow:hidden}
 #book .tree h1 {font-size:clamp(44px,min(5vw,6.6svh),76px)}
 .tree-heading a {display:inline-flex;align-items:center;gap:7px;min-height:36px;font:500 17px/1.2 var(--serif);color:var(--russet)}
-.tree-heading a+a {margin-left:24px}
+.tree-roots {display:inline-flex;flex-wrap:wrap;justify-content:center;gap:0 18px;margin-right:18px}
 .tree-heading svg {width:17px}
 .tree-heading a:hover {color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .descendants.antavla {--indent:clamp(14px,2.4vw,32px)}
@@ -351,7 +351,7 @@ html:not(.reading) {scroll-snap-type:none;scroll-padding-top:0}
 .antavla .ana-actions {position:relative;z-index:1;float:right;display:flex;gap:14px;align-items:center;margin-left:12px;min-height:70px;color:var(--russet);font:500 15px/1.4 var(--sans)}
 .antavla .ana-actions > * {padding:12px 0}
 @media (max-width:640px) {
-  .tree-heading a+a {margin-left:0}
+  .tree-roots {display:block;margin-right:0}
   .tree-heading a {display:flex;justify-content:center}
   .antavla .tree-row {font-size:19px;padding:12px 0}
   .antavla .ana-actions {flex-direction:column;gap:0;align-items:flex-end}
@@ -443,7 +443,8 @@ html:not(.reading) {scroll-snap-type:none;scroll-padding-top:0}
 .compare-portraits [aria-pressed=true] {border-color:var(--russet);color:var(--russet)}
 @media(min-width:960px) {
   .tree-heading {position:relative}
-  .tree-heading a:first-of-type {position:absolute;left:var(--margin);top:50%;transform:translateY(-50%)}
-  .tree-heading a+a {margin-left:0;position:absolute;right:var(--margin);top:50%;transform:translateY(-50%)}
+  .tree-roots,.tree-heading > a {position:absolute;top:50%;transform:translateY(-50%)}
+  .tree-roots {left:var(--margin);gap:16px;margin-right:0}
+  .tree-heading > a {right:var(--margin)}
   .tree {padding-top:2svh}
 }

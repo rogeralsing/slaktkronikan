@@ -87,6 +87,10 @@ for (const [child,person] of members) {
 function parentsOf(child,expected) {
   assert.deepEqual(Object.fromEntries(members.get(child).parents),expected,child);
 }
+parentsOf('johan',{fredrik:'Far',engren:'Mor'});
+parentsOf('fredrik',{carlPetterWestman:'Far',catharinaLundberg:'Mor'});
+parentsOf('perErngren',{pehrOlssonErngren:'Far',britaWikstrom:'Mor'});
+parentsOf('gretaJansdotterVendel',{janJanssonLoddby:'Far',margtaJacobsdotter:'Sannolik mor'});
 parentsOf('bernt',{berthe:'Mor',bard:'Far'});
 parentsOf('bard',{syneve:'Mor',knudSkorgen:'Far'});
 parentsOf('berthe',{'berthe-elene-knudsdatter-ekornesvaag':'Sannolik mor','ole-knudsen-ekornesvaag':'Sannolik far'});

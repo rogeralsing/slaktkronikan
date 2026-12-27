@@ -42,7 +42,7 @@ const people = {
   strom: ['Karl Gottfrid Teodor Ström', 'Artillerist nummer 11. Regementets kyrkbok anger samma rymningsdag för honom som för Johan Emil Westman.'],
   peter: ['Peter Knud Andreas Baardsen', 'Berntines bror. Född 1882. Typograf. Köpte huset på Øvre Strandgate 6 där han senare bodde med föräldrarna.'],
   nikolai: ['Johan Nikolai Severin Baardsen', 'En av Berntines yngre bröder. Familjen kallas Baarsen i folkräkningen 1900.'],
-  severin: ['Karl Severin Baardsen', 'Berntines lillebror, född 1896. Bodde hos föräldrarna i Ålesund 1910.'],
+  severin: ['Karl Severin Baardsen', 'Berntines yngste bror, 1896–1970. Springpojke och senare rörläggare i Ålesund. Gift med Valborg Larsen, tidigare Bjåstad.'],
   ragnhild: ['Ragnhild Mary Baardsen', 'Knut och Magdalenas dotter, född i Stockholm 1912.'],
   jenny: ['Jenny Regine Baardsen', 'Bernhards och Jensines dotter. Registrerad för resa från Stavanger till USA 1929.'],
   bernt: ['Bernt Olaus Baardsen', 'Berntines far, född 1857. Sjöman och fiskare i Ålesund, senare eldare och lagerarbetare. Dog 1923. På parets porträtt från 1912 har familjen identifierat Regine. Mannen är sannolikt Bernt.'],

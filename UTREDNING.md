@@ -250,7 +250,7 @@ Tabellen beskriver släktled under respektive antagande. Faderskapet behöver pr
 | [Johan Nikolai Severin Baardsen](personer/johan-nikolai-severin-baardsen.md), 1885 | Med hustru i Ålesund 1920. Båda står i emigrantprotokollet i Kristiansand 1928 med USA som hemvist | Resor och vistelse 1922 saknas |
 | [Knud Anton Martin Baardsen](personer/knud-anton-martin-baardsen.md), 1890 | Barn födda i Stockholm. Verkstad i Ålesund 1919 och annons där 27 mars 1922. [R31, NB51, NB52] | Resor våren 1922 okända |
 | [Peder Johan Baardsen](personer/johan-peder-baardsen.md), 1892 | Rörläggare, emigrantprotokoll 1909. Anges i Amerika 1923; fiskare och gift med systerdottern Marianne 1948. [R34] | Vistelse 1922 och dödsdatum |
-| [Karl Severin Baardsen](personer/karl-severin-baardsen.md), 1896 | Uppgivet straffregister före 1923 | Exakta anstaltsperioder och faktisk vistelse |
+| [Karl Severin Baardsen](personer/karl-severin-baardsen.md), 1896 | Fängelse 1921 och häkte 16 april–8 maj 1922. [NB122] | Vistelsen i mars 1922 |
 | [Erik Jansson](personer/erik-jansson-uppgiven.md) | Namn angivet i barnavårdsakt | Personidentitet ej styrkt; adressen/uppgiftslämnaren måste kontrolleras |
 
 Bernts dödsanmälan den 31 mars 1923 anger Peder i Amerika och de övriga fem bröderna i Ålesund. Berntine anges i Stockholm och Marie i Ålesund. Det ger en senare hållpunkt för bostadsorterna. [NB23]

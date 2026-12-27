@@ -5,6 +5,8 @@
 **Roll i utredningen:** Berntines make. Det är en öppen fråga vilka av de tre barnen han var biologisk far till.  
 **Status:** Privat forskningsakt. Källförteckningen anger granskade original och uppgifter från tidigare forskning.
 
+[Antavla med källkritik](../WESTMAN-ANOR.md) · [Följ anorna i krönikan](../index.html#slakttrad/johan)
+
 ## Uppväxt och familj
 
 Johan Emil föddes den 6 september 1876 i S:t Nicolai (Storkyrkoförsamlingen) i Stockholm och döptes den 13 september. Föräldrarna var murarearbetaren [Carl Fredrik Westman](carl-fredrik-westman.md) och [Anna Margaretha Erngren](anna-margaretha-engren.md). Han var deras sjätte barn. Födelseboken anger att de gifte sig den 17 januari 1863 och att båda var 41 år när Johan föddes. Familjen bodde i kvarteret Lychaon nr 7 vid Klockgjutaregränd. Bland dopvittnena fanns fru Johanna Erngren. [R12]

@@ -30,6 +30,23 @@ assert.deepEqual(parents(view('betty')).map(e=>e.a).sort(),[view('ane'),view('an
 assert.equal(parents(view('maj')).find(e=>e.a===view('karl')).status,'öppen');
 // Kontrollera att två namnar och en make inte blir föräldrar genom en felaktig koppling.
 const parentIds = child=>parents(child).map(link=>link.a).sort();
+for (const child of ['britaWikstrom','christinaWikstrom']) {
+  assert.deepEqual(parentIds(view(child)),[view('bengtWikstrom'),view('stinaMatsdotterUddarby')].sort());
+}
+assert.deepEqual(parentIds(view('catharinaLundberg')),[]);
+const westman = new Set([view('johan')]);
+for (const id of westman) {
+  const person=nodes.find(node=>node.id===id);
+  if (person.group==='Johan Emil Westmans anor och närstående') {
+    assert(person.archive?.length && person.evidence?.length,id+' saknar källor i antavlan');
+  }
+  for (const link of parents(id)) {
+    assert.match(link.detail,/^https:\/\/sok\.riksarkivet\.se\/bildvisning\//);
+    assert(['belagd','sannolik'].includes(link.status),link.a);
+    westman.add(link.a);
+  }
+}
+assert(westman.has(view('matsJonssonKullbol')) && westman.has(view('kerstinErsdotterBylet')));
 assert.deepEqual(parentIds(view('astrid')), [view('amanda'),view('ferdinand')].sort());
 assert.deepEqual(parentIds('ana-maria-josefina-andersdotter'), ['ana-sara-andersdotter-i-sanntorp']);
 assert.deepEqual(parentIds('ana-sara-andersdotter-i-sanntorp'), ['ana-anders-andersson','ana-sara-persdotter']);

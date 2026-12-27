@@ -173,6 +173,16 @@ const attlingarFamiljer = [
 
   // Övriga familjer i krönikan.
   ['ferdinand', 'amanda', [['astrid']]],
+  ['carlPetterWestman', 'catharinaLundberg', [['fredrik']]],
+  ['pehrWestman', 'stinaPehrsdotterPersbo', [['carlPetterWestman', 'sannolik', 'Barnet i Järlåsa stämmer med den vuxne i Lunda. Flyttkedjan är ofullständig.']]],
+  ['pehrOlssonErngren', 'britaWikstrom', [['perErngren']]],
+  ['bengtWikstrom', 'stinaMatsdotterUddarby', [['britaWikstrom'], ['christinaWikstrom']]],
+  ['matsJonssonKullbol', 'britaJohansdotterKullbol', [['stinaMatsdotterUddarby']]],
+  // Födelsenotisen och husförhören ger olika namn på Gretas mor.
+  ['janJanssonLoddby', null, [['gretaJansdotterVendel']]],
+  [null, 'margtaJacobsdotter', [['gretaJansdotterVendel', 'sannolik', 'I födelseboken står Greta Andersdotter. Husförhör och syskonens dop stöder Margta Jacobsdotter.']]],
+  ['janJanssonFinnbol', 'kerstinAndersdotterFinnbol', [['janJanssonLoddby']]],
+  ['jacobJacobssonBylet', 'kerstinErsdotterBylet', [['margtaJacobsdotter']]],
   ['perErngren', 'gretaJansdotterVendel', [['engren']]],
   ['fredrik', 'engren', [['johan']]],
   ['jacob', 'stina', [
@@ -192,7 +202,25 @@ const attlingarAr = {
   magdalena: '1889–?', ragnhild: '1912–2004', bjarne: '1914 eller 1915–1995',
   ruth: '1917–1993', reidar: '1925–2009', sigvart: '1892–1940', petter: '1893–?',
   betty: '1895–1974', edmund: '1893–1988', kristine: '1915–1986',
-  perErngren: '1808–?', gretaJansdotterVendel: '1797–?',
+  perErngren: '1808–?',
+  gretaJansdotterVendel: '1797–?',
+  carlPetterWestman: '1802–?',
+  catharinaLundberg: '1804–1838',
+  pehrWestman: '1765 eller 1769–?',
+  stinaPehrsdotterPersbo: '1771–1819',
+  pehrOlssonErngren: 'ca 1769–1822',
+  britaWikstrom: '1774–?',
+  christinaWikstrom: '1778–?',
+  bengtWikstrom: 'ca 1752–1798',
+  stinaMatsdotterUddarby: '1747–?',
+  matsJonssonKullbol: 'ca 1723–?',
+  britaJohansdotterKullbol: 'ca 1722–?',
+  janJanssonLoddby: '1761–1812',
+  margtaJacobsdotter: '1767–?',
+  janJanssonFinnbol: 'ca 1734–?',
+  kerstinAndersdotterFinnbol: 'ca 1721–?',
+  jacobJacobssonBylet: 'ca 1736–?',
+  kerstinErsdotterBylet: 'ca 1726–?',
   fredrik: '1834–?', engren: '1835–?', jacob: '1811–?', stina: '1818–?',
   kristina: '1856–?', augusta: '1847–?', signe: '1874–?', louise: '1876–?'
 };

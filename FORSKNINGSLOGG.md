@@ -377,3 +377,12 @@ Det går nu att jämföra två person-ID:n i [källkontrollen](kontrollera-kusin
 - **Rättelse till den första läsningen av B04.** Sökning på Karl Severin respektive Sevrin Bårdsen i Nasjonalbiblioteket och jämförelse med MyHeritage 14502171. [Förhöret](personer/karl-severin-baardsen.md#kipperviktorget-och-rättsuppgörelsen-1945) gällde en folksamling 1943 och möjliga följder för andra personer. Karl uppgav i sitt svar att han köpt sprit och tobak. Texten om sex månader förekommer bland äldre straff. Häktningsbeslut omnämns för gruppen. Kontrollera utfallet i Sunnmøre politikammer, Anr. 412. [NB123]
 - [Polisalbumet och rättsfallen](personer/karl-severin-baardsen.md#polisfotot-och-de-äldre-rättsfallen). Karl har bildnummer 17394 i albumet från 1920–21. Polititidende bekräftar 15 mars som födelsedag och häktningen 16 april–8 maj 1922. Ingen av de funna perioderna täcker mars. [NB122]
 - [Valborg](personer/valborg-larsen.md) identifierad genom Karls dödsannons, lysning, första vigseln och födelsedatumet i dödsregistret. Äktenskapet är belagt. Vigseldagen och eventuella barn återstår att kontrollera. Alla femton bilder i Johansson-profilen genomgångna. Inga ändringar i MyHeritage. [NB124, MH28]
+
+## 27 december 2026 · Johan Emil Westmans anor
+
+[Antavla och källkritik](WESTMAN-ANOR.md) · [101 sparade uppslag med kontrollsummor](mormor-forskning/research/arkiv/westman-anor/README.md) · [Krönikans antavla](index.html#slakttrad/johan)
+
+- Föräldrarnas lysningsärende 1862 och vigsel 1863 i Hedvig Eleonora bekräftar Hammarby och Vendel. Carl Fredriks föräldrar namnges vid födseln 1834 och i två flyttnotiser. Modern dog i Lunda 1838. Sonen växte därefter upp som fosterbarn på Piparberget.
+- Per Erngren föddes i Film den 22 mars 1808. I Films husförhör står Brita Bengtsdotter Wikström med båda namnen. Hennes syster Christina och föräldrarna Bengt och Stina är belagda. Träffarnas föreslagna väg från Christina återstår att kontrollera.
+- Greta Jansdotter kom från Alunda. Födelsenotisen ger Greta Andersdotter som mor. Flyttvägen, brodern vid lysningen och syskonens dop talar för Margta Jacobsdotter. Föräldraledet är markerat som sannolikt.
+- Sambandet mellan barnet Carl Petter i Pehrsbo och den vuxne i Lunda har starkt stöd men en lucka 1821–1826. Christina Larsdotter i Gälsätra och Stina Pehrsdotter i Pehrsbo har olika patronymikon. Grenen ovanför Stina hålls öppen.

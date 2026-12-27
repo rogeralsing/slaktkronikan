@@ -34,13 +34,14 @@ Registret kompletterar [överlämningen](Westman-Codex-handoff.md). En person ha
 - [Trädets DNA-etiketter och tester](DNA-MATCHNINGAR.md)
 - [Gjert, Ole Joakim och Auduns DNA](KVALSVIK-DNA.md) · [Dopböckerna för Giske](ODD-GISKE.md) · [Knut Ingolf](KNUT-GISKE.md)
 - [Kromosomer och triangulerade segment](DNA-SEGMENT.md)
+- [Johan Emil Westmans antavla](WESTMAN-ANOR.md) · [Kyrkboksbilder](mormor-forskning/research/arkiv/westman-anor/README.md)
 - [Familjen Jansson i Fröskog och Stockholm](JANSSON-FAMILJEN.md)
 - [Baardsens syskon och efterkommande](BAARDSEN-ATTLINGAR.md)
 - [Gemensam tidslinje](TIDSLINJE.md)
 - [Källregister](KÄLLOR.md)
 - [Forskningslogg](FORSKNINGSLOGG.md)
 
-**668 personakter** inklusive hänvisningar, oidentifierade uppslag och privata DNA-matchningar. Samma person kan förekomma under flera visningsnamn. [Källkontroll av släktavstånden](LEDKONTROLL.md).
+**687 personakter** inklusive hänvisningar, oidentifierade uppslag och privata DNA-matchningar. Samma person kan förekomma under flera visningsnamn. [Källkontroll av släktavstånden](LEDKONTROLL.md).
 
 ## Mormor och hennes närmaste
 
@@ -59,7 +60,7 @@ Registret kompletterar [överlämningen](Westman-Codex-handoff.md). En person ha
 |---|---|---|
 | [Karl Evald Westman / Vestman (född 1903)](personer/karl-evald-westman-1903.md) | 1903-04-20 – 1975-06-02 | Gravregistret anger Karl Evard. Huvudkandidat till Maj-Britts biologiska far. |
 | [Johan Emil Westman / Vestman](personer/johan-emil-westman.md) | 1876-09-06 – 1943-02-03 | Bertines make; biologisk far till de tre barnen är en öppen fråga. |
-| [Carl Fredrik Westman](personer/carl-fredrik-westman.md) | 1834-09-19 – okänt | Johan Emils far. Född i Hammarby enligt inflyttningsböckerna. |
+| [Carl Fredrik Westman](personer/carl-fredrik-westman.md) | 1834-09-19 – okänt | Johan Emils far. Född i Thorsåker i Hammarby, Stockholms län. |
 | [Anna Margaretha Erngren](personer/anna-margaretha-engren.md) | 1835-03-28 – okänt | Johan Emils mor. Född i Vendel. Tidigare läst Engren. Även Enggren i vigselprotokollet. |
 | [Karl Evald Jansson (den äldre)](personer/karl-evald-jansson-aldre.md) | 1876-10-03 – 1939-02-21 | Separat identitet; möjlig biologisk far till Bertines barn. |
 | [Olof Jansson](personer/olof-jansson.md) | 1838-07-21 – 1894-01-31 | Far till Carl Evald Jansson. Timmerman och snickare i Stockholm. |
@@ -79,6 +80,30 @@ Registret kompletterar [överlämningen](Westman-Codex-handoff.md). En person ha
 | [Erik Jansson (uppgiven far; oidentifierad)](personer/erik-jansson-uppgiven.md) | Okänt | Namn i barnavårdsakten; inte en verifierad personidentitet. |
 | [Karl Gottfrid Teodor Ström](personer/karl-gottfrid-teodor-strom.md) | 1880-06-26 – okänt | Oberoende militärt spår till Johan Emils försvinnande. |
 | [Hedvig Andersson](personer/hedvig-andersson.md) | Okänt | Äldre Janssons tidigare hyresvärd eller hushållskontakt. |
+
+## Johan Emil Westmans anor och närstående
+
+| Person | Livsdata | Roll |
+|---|---|---|
+| [Carl Petter Westman](personer/carl-petter-westman.md) | 1802 – okänt | Far till Carl Fredrik. Torpare i Stenhagen i Lunda. |
+| [Catharina Sophia Lundberg](personer/catharina-sophia-lundberg.md) | 1804 – 1838-06-16 | Mor till Carl Fredrik. Från Stockholm till Lunda och Hammarby. |
+| [Per Erngren](personer/per-erngren.md) | 1808-03-22 – okänt | Far till Anna Greta. Torpare i Stubböl. Född i Film. |
+| [Greta Jansdotter](personer/greta-jansdotter-loddby.md) | 1797-09-14 – okänt | Mor till Anna Greta. Född i Löddby i Alunda. |
+| [Pehr Westman](personer/pehr-westman-pehrsbo.md) | 1765 eller 1769 – okänt | Sannolik far till Carl Petter i Lunda. Sadelmakare i Pehrsbo. |
+| [Stina Pehrsdotter](personer/stina-pehrsdotter-pehrsbo.md) | 1771 – 1819-02-10 | Sannolik mor till Carl Petter i Lunda. Död i Pehrsbo. |
+| [Pehr Olsson Erngren](personer/pehr-olsson-erngren.md) | cirka 1769 – 1822-02-05 | Far till Per Erngren. Gruvdräng på Uddarby ägor i Dannemora. |
+| [Brita Bengtsdotter Wikström](personer/brita-bengtsdotter-wikstrom.md) | 1774-02-05 – okänt | Mor till Per Erngren. Även Brita Bengtsdotter och Brita Wikström. |
+| [Jan Jansson](personer/jan-jansson-loddby.md) | 1761-03-23 – 1812-05 | Far till Greta Jansdotter. Född i Finnbol i Stavby. Bonde i Löddby. |
+| [Margta Jacobsdotter](personer/margta-jacobsdotter-loddby.md) | 1767-07 – okänt | Sannolik mor till Greta Jansdotter. Födelsenotisen anger ett annat namn. |
+| [Bengt Wikström](personer/bengt-wikstrom-uddarby.md) | cirka 1752 – 1798-05-22 | Far till Brita och Christina. Även Vigström i Dannemora. |
+| [Stina Matsdotter](personer/stina-matsdotter-uddarby.md) | 1747-11-26 – okänt | Mor till Brita och Christina i Uddarby. Döpt Christina i Dannemora. |
+| [Jan Jansson i Finnbol](personer/jan-jansson-finnbol.md) | cirka 1734 – okänt | Far till Jan Jansson i Löddby. Torpare i Finnbol. |
+| [Kerstin Andersdotter](personer/kerstin-andersdotter-finnbol.md) | cirka 1721 – okänt | Mor till Jan Jansson i Löddby. Bosatt i Finnbol i Stavby. |
+| [Jacob Jacobsson](personer/jacob-jacobsson-bylet.md) | cirka 1736 – okänt | Far till Margta Jacobsdotter. Torpare i Bylet och Glupen. |
+| [Kerstin Ersdotter](personer/kerstin-ersdotter-bylet.md) | cirka 1726 – okänt | Mor till Margta Jacobsdotter. Kallas Stina Ersdotter i Stavby. |
+| [Mats Jonsson](personer/mats-jonsson-kullbol.md) | cirka 1723 – okänt | Far till Stina Matsdotter. Gruvdräng i Dannemora. |
+| [Brita Johansdotter](personer/brita-johansdotter-kullbol.md) | cirka 1722 – okänt | Mor till Stina Matsdotter. Bosatt i Kullbol och på Uddarby ägor. |
+| [Christina Bengtsdotter](personer/christina-bengtsdotter-uddarby.md) | 1778-10-07 – okänt | Syster till Brita Bengtsdotter Wikström. Sidogren i Dannemora. |
 
 ## Baardsen – kärnfamiljen och barn
 

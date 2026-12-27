@@ -11,6 +11,12 @@
 - [Doris](doris-johansson.md), [Kristin](kristin-wiig-sandnes.md) och Ole triangulerar på 9,4 cM på kromosom 3. Bjørg ingick inte i det urvalet. Ole K. Lied ska hållas isär från Ole Karolius Leikanger, som anges som far till Bjørg i Stenersens träd. [Segmentprotokollet](../DNA-SEGMENT.md)
 - Antavlan till DNA-profilen anger Jon och Inga Davik som föräldrar. Oles farmor där heter Karoline Vike. Dopböckerna för Jon stöder den placeringen. En Ole Karsten, född 1924, hör till Jons generation och får inte förväxlas med profilen. [Arkivkontroll](../LIED-ANOR.md) · [MH9](../KÄLLOR.md)
 
+## Två vägar genom Ingelevs mor
+
+Genom Bergitte går en gren till [Lars Nielsen Eidhammer](../output/norska-dna/eidhammer.md) och en annan till [Peter Olsen Kjersem](../output/norska-dna/kiersem.md). Bård når Peter genom sin mor Synnøve. Därför kan ett gemensamt segment med andra ättlingar inte automatiskt hänföras till Knud Jacobsen. Kopplingen mellan testpersonen och Jon bygger ännu på träden.
+
+[De nya jämförelserna](../output/norska-dna/harvold.md) ger 6,8 cM på kromosom 3 med bland andra Doris, Kristin, Lill och Marit Harvold. På kromosom 10 finns en separat triangulering på 9,5 cM med Doris och Marit Søholt Stokes.
+
 ## Relaterade personakter
 
 - [Karolina Jakobsdatter Vike](karolina-jakobsdatter-vike.md)

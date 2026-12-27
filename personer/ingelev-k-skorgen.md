@@ -6,7 +6,7 @@
 **Status:** Privat forskningsakt. Dop och vigsel har granskats i original. Dödsåret kommer från D13.
 
 - Född 1814, död 1885 enligt D13.
-- D13 anger Ingeborg Eidhammar som mor. Dopnotisens Birgithe Larsdatter och skiftets Ingeborg Bergitte Larsdatter avser samma kvinna. Gårdsnamnet Eidhammar är sannolikt.
+- D13 anger Ingeborg Eidhammar som mor. Dopnotisens Birgithe Larsdatter och skiftets Ingeborg Bergitte Larsdatter avser samma kvinna. I [morfaderns skifte 1829](https://media.digitalarkivet.no/view/24625/373) och [mormoderns 1833](https://media.digitalarkivet.no/view/24626/89) står Ingelev som dotterdotter genom Bergitte på Skorgen. Gårdsnamnet Eidhammer är därmed belagt. [Även hennes och Bårds mödrar var släkt](../output/norska-dna/kiersem.md).
 - D13 och matchens egen antavla visar fem led från Ole till Knud via Jon, Karolina, Jakob och Ingelev. [Jons dop och personkontroll](../LIED-ANOR.md).
 
 ## Uppgifter i Digitalarkivet

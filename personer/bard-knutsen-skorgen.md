@@ -12,6 +12,10 @@
 - Ingelev var hans halvsyster genom Knud Jacobsen Skorgen. [Dopnotisen från 1814](https://goto.digitalarkivet.no/kb20070904670336) anger hennes mor som Birgithe Larsdatter. D13 anger Ingeborg Eidhammar. [Skiftet efter Ingeborg Bergitte Larsdatter](https://media.digitalarkivet.no/view/24625/209) förenar förnamnen och nämner änklingen Knud och dottern Ingelev. [Knuds omgifte med Bårds mor bör dateras 1825](../BJORG-ALTERNATIV.md).
 - Matchningar rapporteras via Berents dotter Laura (Kristin), via Ane (Lill) och via Ingelev (Ole). Dessa grenar pekar mot den fädernefamiljen, förutsatt att träden och matcherna stämmer.
 
+## Ett andra släktskap med Ingelev
+
+[Morfadern Børge Pedersens skifte på Kjersem 1854](https://media.digitalarkivet.no/view/24628/422) anger Bård som dotterson nr 11. Børge var halvbror till Ingelev Pettersdatter på Eidhammer enligt [skiftet 1799](https://media.digitalarkivet.no/view/24621/411). Deras döttrar Synnøve och Bergitte var halvkusiner. Bård och Ingelev Knudsdatter hade alltså samma far och dessutom **Peter Olsen på Kjersem som gemensam ana på mödernet**. [Beläggen led för led](../output/norska-dna/kiersem.md).
+
 ## Uppgifter i Digitalarkivet
 
 - Baard Knudsen Skorgen föddes den 4 maj 1832 enligt dopboken i Veøy. Han döptes hemma och dopet stadfästes den 31 maj i Tresfjord. Föräldrarna var Knud Jacobsen Skorgen och Syneve Børgesdatter. Folkräkningen 1910 anger 21 april 1832. [Veøy, dop 1832, s. 82 nr 15](https://goto.digitalarkivet.no/kb20070904670712), [Ålesund 1910](https://www.digitalarkivet.no/en/census/person/pf01036746003622)

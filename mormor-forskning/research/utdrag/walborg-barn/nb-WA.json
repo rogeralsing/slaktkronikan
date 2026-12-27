@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://api.nb.no/catalog/v1/items/d09e94d1435bac419a02520436c2bbae/contentfragments?q=%22mor%20Walborg%20Carlsen%20f%20Olsen%22",
+    "page": "23",
+    "pageid": "URN:NBN:no-nb_digavis_aftenposten_null_null_19770613_118_263_1-1_023_null",
+    "excerpt": "... <em>mor Walborg Carlsen f. Olsen</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/d09e94d1435bac419a02520436c2bbae/contentfragments?q=%225%20juni%201977%20Karin%22",
+    "page": "23",
+    "pageid": "URN:NBN:no-nb_digavis_aftenposten_null_null_19770613_118_263_1-1_023_null",
+    "excerpt": "... <em>5. juni 1977. Karin</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/d09e94d1435bac419a02520436c2bbae/contentfragments?q=%22Walborg%20Carlsen%20f%20Olsen%20%C3%85lesund%205%20juni%20Karin%22~12",
+    "page": "23",
+    "pageid": "URN:NBN:no-nb_digavis_aftenposten_null_null_19770613_118_263_1-1_023_null",
+    "excerpt": "... <em>Walborg Carlsen f. Olsen</em> ..."
+  }
+]

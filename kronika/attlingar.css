@@ -1,0 +1,170 @@
+@media(min-width:901px) {
+  .plates {grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.8vw,32px)}
+  #book .plate h2 {font-size:clamp(32px,3.55vw,56px)}
+  .plate p {font-size:clamp(17px,1.45vw,22px)}
+}
+@media(min-width:621px) and (max-width:900px) {
+  .plates {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .plate img,.dna-vignette {height:19vw}
+}
+@media(max-width:760px) {
+  .mast:has(#paths a) .wordmark {font-size:0;gap:0}
+  #paths {gap:clamp(8px,2.8vw,20px)}
+}
+@media(max-width:440px) {
+  .mast:has(#paths a) #paths {font-size:clamp(14px,4vw,16px);gap:2.8vw}
+  .mast:has(#paths a) .wordmark img {width:26px}
+}
+@media(max-width:350px) {
+  .mast:has(#paths a) #paths {gap:2.2vw;font-size:14px}
+  .mast:has(#paths a) .wordmark img {width:22px}
+}
+@media(min-width:901px) {
+  .plate {justify-content:flex-start}
+  .plate p {flex:1}
+  .plate .dna-vignette {flex:none}
+}
+
+.descendants {
+  width:min(1020px,100% - var(--margin)*2);
+  margin:auto;
+  padding:clamp(30px,5vh,65px) 0;
+  --indent:clamp(30px,5vw,62px);
+  --branch:#b39d6f;
+}
+.descendants .kicker {margin-bottom:6px}
+.tree-tools,.tree-toolbar,.tree-root,.tree-row,.tree-name {display:flex;align-items:center}
+.tree-tools {gap:20px;flex-wrap:wrap}
+.tree-tools button {min-height:44px}
+.tree-error:not(:empty) {margin:16px 0;color:var(--russet)}
+.tree-root {
+  gap:24px;
+  padding:26px 0;
+  margin-top:26px;
+  border-block:1px solid var(--line);
+  overflow-wrap:anywhere;
+}
+.tree-root .likeness {--size:clamp(86px,10vw,122px)}
+#book .tree-root h2 {font-size:clamp(32px,3.2vw,48px)}
+.tree-root p {font-style:italic;margin:2px 0 0}
+.tree-root .quiet {margin-left:auto;flex:none}
+.tree-bio {display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;color:var(--russet);vertical-align:middle}
+.tree-toolbar {justify-content:space-between;gap:12px;padding:12px 0;font:400 16px/1.35 var(--sans);color:var(--sage)}
+.tree-toolbar button {min-height:40px;color:var(--russet);flex:none}
+.tree-toolbar button:hover,.tree-partner a:hover,.tree-name a:hover .tree-label {text-decoration:underline;text-underline-offset:4px}
+.tree-branches {padding-bottom:12px}
+.tree-branches ul {padding:0;margin:0;list-style:none}
+.tree-branches li {position:relative;padding-left:var(--indent)}
+.tree-branches li::before,.tree-branches li::after {
+  content:"";
+  position:absolute;
+  left:0;
+  top:0;
+  border-left:1px solid var(--branch);
+  height:100%;
+}
+.tree-branches li:last-child::before {height:35px}
+.tree-branches li::after {top:35px;width:calc(var(--indent) - 7px);height:0;border-top:1px solid var(--branch)}
+.tree-branches li.tree-marked::after {border-top:2px dashed var(--russet)}
+.tree-partner {
+  padding:16px 0 8px;
+  font:italic 19px/1.32 var(--serif);
+  color:var(--sage);
+  overflow-wrap:anywhere;
+}
+.tree-partner a {color:var(--ink);font-weight:600}
+.tree-partner small,.tree-row small,.tree-root small,#tree-results small {
+  color:var(--sage);
+  font:400 15px/1.3 var(--sans);
+  white-space:nowrap;
+}
+.tree-row {position:relative;min-height:70px;gap:16px;border-bottom:1px solid var(--faint)}
+.tree-name {flex:1;align-self:stretch;gap:16px;padding:10px 0;font:600 23px/1.2 var(--serif);overflow-wrap:anywhere;min-width:0}
+.tree-name a {display:block}
+.tree-name>div {flex:1;min-width:0}
+.tree-name a:hover {color:var(--russet)}
+.tree-name:has(a:hover) .likeness {box-shadow:0 0 0 3px #a6834759}
+.tree-dna,.tree-toolbar [data-match-list] {
+  display:flex;
+  justify-content:flex-start;
+  align-items:center;
+  gap:8px;
+  min-height:36px;
+  color:#215c54;
+  font:500 15px/1.4 var(--sans);
+  text-align:left;
+}
+.tree-dna strong {font-weight:700;letter-spacing:.04em}
+.tree-dna svg {width:17px}
+.tree-dna:hover,.tree-match a:hover {text-decoration:underline;text-underline-offset:4px}
+.tree-match {padding:12px 0;border-top:1px solid var(--line);font:600 22px/1.25 var(--serif)}
+.tree-related {display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:18px}
+.dna-measure {
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:12px;
+  padding:12px 0;
+  border-top:1px solid var(--line);
+  font:500 18px/1.35 var(--serif);
+}
+.dna-measure b {flex:none;white-space:nowrap;color:#215c54}
+.dna-measure small {line-height:1.4;margin-top:4px}
+.dna-measure small:empty {display:none}
+.tree-dna-details .fineprint {margin:14px 0}
+.tree-name .likeness {--size:48px;padding:2px;align-self:flex-start}
+.tree-photo>span {position:relative;overflow:hidden}
+.tree-photo>span img {position:absolute;height:auto;max-width:none;top:50%;left:50%;transform:translate(-50%,-50%)}
+.tree-photo>span img[style] {transform:none;border-radius:0}
+.tree-partner .tree-photo {--size:38px;display:inline-grid;vertical-align:middle;margin-right:10px;padding:2px}
+.tree-toggle {
+  position:absolute;
+  z-index:1;
+  top:15px;
+  left:calc(-1 * var(--indent) - 20px);
+  width:40px;
+  height:40px;
+  color:var(--russet);
+}
+.tree-toggle svg {width:24px;height:24px;background:var(--paper);border:1px solid var(--branch);border-radius:50%}
+.tree-toggle[aria-expanded=false] svg {transform:rotate(-90deg)}
+.tree-level {color:var(--sage);font:400 15px/1.3 var(--sans);text-align:right}
+.tree-row em {font:italic 17px/1.3 var(--serif);color:var(--russet);margin-left:8px}
+.tree-note {display:block;font:400 17px/1.35 var(--serif);color:var(--body);margin-top:4px}
+.descendants .endnote {margin-top:20px;border-top:1px solid var(--line)}
+#tree-search {font-size:20px}
+#tree-results {margin-top:16px;overflow-wrap:anywhere}
+@media(max-width:760px) {
+  .tree-root {gap:14px;flex-wrap:wrap;padding:16px 0}
+  .tree-root>div {flex:1;min-width:0}
+  .tree-root .quiet {width:100%;margin-left:0}
+  .tree-root .likeness {--size:74px}
+  .tree-toolbar {font-size:14px}
+  .tree-row {gap:6px}
+  .tree-name {font-size:20px;gap:9px}
+  .tree-name .likeness {--size:40px;margin-top:4px}
+  .tree-level {display:none}
+  .tree-row em,.tree-note {display:block;font-size:16px;margin:3px 0 0}
+  .tree-row small {display:block;font-size:14px;margin-top:3px}
+  .tree-partner {font-size:17px}
+  .tree-tools {gap:6px 18px;margin-top:8px}
+  .tree-tools .quiet {font-size:17px;gap:5px}
+  .tree-row .tree-bio {width:32px}
+  .tree-dna,.tree-toolbar [data-match-list] {font-size:14px;min-height:44px}
+  .tree-dna {flex-wrap:wrap;gap:4px 8px;padding:6px 0}
+  .tree-dna svg {display:none}
+  .dna-measure {font-size:17px}
+  .tree-toolbar {flex-wrap:wrap}
+}
+@media(max-width:520px) {
+  .descendants {--indent:21px}
+  .tree-branches {padding-left:6px}
+  .tree-nested .tree-nested .likeness.letters {display:none}
+  .tree-nested .tree-nested .tree-nested {margin-left:-14px}
+  .tree-toggle svg {width:20px;height:20px}
+}
+
+.tree-sources {margin-top:5px;color:var(--sage);font:400 14px/1.45 var(--sans)}
+.tree-sources summary {cursor:pointer;width:fit-content}
+.tree-sources a {margin-top:4px;text-decoration:underline;text-underline-offset:3px}
+.tree-sources summary:hover {color:var(--russet)}

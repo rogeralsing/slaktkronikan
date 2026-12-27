@@ -25,7 +25,7 @@ const livSverige = {
         'Maj-Britt är fjorton år när hon förlorar Amanda. I dödsannonsen från Norrtorp nämns hon tillsammans med de andra barnbarnen. Familjen har också sparat ett porträtt av Maj-Britt som ung, utan uppgift om när det togs.',
         'MH4 R51 B01', 'maj-ung'],
       ['2013', 'Familjens album', 'Maj-Britt som mormor',
-        'Maj-Britt blev själv mamma till två döttrar och så småningom vår mormor. Hon dog 2013. DNA-träffar knyter hennes familj till Bernhard Baardsens släktgren i Ålesund. I vår familj räknar vi Bernhards systerson Karl Evald Westman som Maj-Britts förmodade far. Även andra släktled kan förklara DNA-träffarna.',
+        'Maj-Britt blev själv mamma till tre döttrar, Doris, Maud och Anita, och så småningom vår mormor. Hon dog 2013. Doris och Maud delar DNA med ett barnbarn till Bernhard Baardsen från Ålesund. I vår familj räknar vi Bernhards systerson Karl Evald Westman som Maj-Britts förmodade far. Även andra släktled kan förklara DNA-träffarna.',
         'B01 H SharedCM', 'maj-aldre']
     ]
   },
@@ -144,7 +144,7 @@ const livSverige = {
         'Efter ännu åtta månader på Svartsjö reser Karl hem till Solna. På hans personblad står ”Gått hemma – arbetslös”. Där finns också ett löfte om arbete hos en plåtslagare i Stockholm. Vem som lovade honom arbetet och var verkstaden låg vet vi inte.',
         'R37', ''],
       ['1922', 'Våren', 'Kan Karl ha varit Maj-Britts far?',
-        'Karl är arton och i frihet i mars, då Maj-Britt kan ha blivit till. Först den 20 juli återvänder han till Svartsjö för sex månaders tvångsarbete. Familjens DNA-träffar pekar mot Karls släkt på mödernet, men flera personer i familjen Baardsen kan förklara släktskapet. Vi vet ännu inte om Karl träffade Astrid.',
+        'Karl är arton och i frihet i mars, då Maj-Britt kan ha blivit till. Först den 20 juli återvänder han till Svartsjö för sex månaders tvångsarbete. DNA från två av Maj-Britts tre döttrar pekar mot Karls släkt på mödernet, men flera personer i familjen Baardsen kan förklara släktskapet. Vi vet ännu inte om Karl träffade Astrid.',
         'R07 R37 R51 H SharedCM', ''],
       ['1925', 'Januari · Stockholm', 'En stöld vid Drottninggatan',
         'Den 22 januari förs Karl till Stockholms stads rannsakningsfängelse. Två dagar senare berättar Aftonbladet att han har erkänt stölden av drygt trehundra kronor i ett hus vid Drottninggatan. Rådhusrätten dömer honom till fem månaders straffarbete.',

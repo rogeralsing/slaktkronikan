@@ -1,0 +1,12 @@
+# Källarkivet ligger i Git. GitHub Pages publicerar webbfilerna.
+exclude:
+  - mormor-forskning
+  - dna-simulering
+  - personer
+  - "*.md"
+  - "*.tsv"
+  - "kontrollera-*"
+  - "kronika/*.md"
+  - "kronika/*.tsv"
+  - "kronika/*.py"
+  - "kronika/bygg-graf.js"

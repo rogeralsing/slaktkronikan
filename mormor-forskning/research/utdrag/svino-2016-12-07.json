@@ -1,0 +1,29 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://api.nb.no/catalog/v1/items/b0be57ae7f931a169d28a6013d090bcd/contentfragments?q=%22Margit%20Helga%20Svin%C3%B8%22"
+    }
+  },
+  "contentFragments": [
+    {
+      "_links": {
+        "thumbnail_custom": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_nyttiuka_null_null_20161207_32_45_1-1_008_null/full/{width},{height}/0/native.jpg",
+          "templated": true
+        },
+        "thumbnail_large": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_nyttiuka_null_null_20161207_32_45_1-1_008_null/full/0,200/0/native.jpg"
+        },
+        "thumbnail_medium": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_nyttiuka_null_null_20161207_32_45_1-1_008_null/full/0,128/0/native.jpg"
+        },
+        "thumbnail_small": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_nyttiuka_null_null_20161207_32_45_1-1_008_null/full/0,64/0/native.jpg"
+        }
+      },
+      "pageNumber": "8",
+      "pageid": "URN:NBN:no-nb_digavis_nyttiuka_null_null_20161207_32_45_1-1_008_null",
+      "text": "... <em>Margit Helga Svinø</em> ..."
+    }
+  ]
+}

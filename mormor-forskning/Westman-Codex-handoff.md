@@ -1,0 +1,76 @@
+# Släktforskningsprojekt: Karl Evald Westman och Baardsen
+Handoff till Codex, 24 december 2026. Privat forskningsmaterial. 
+
+## Mål
+Undersök systematiskt om Karl (Carl) Evald Westman/Vestman, född 20 april 1903, kan vara biologisk far till Roger Johanssons okända ana (modern Doris och mostern Mauds morfarslinje / okända far till deras mor, enligt den nuvarande hypotesen; kontrollera exakt släktled med Roger innan slutsatser). Kartlägg framför allt Karl Evalds dokumenterade uppehållsorter under relevant tid och skilj honom från hans namne Karl Evald Jansson. Parallellt, utred om Johan Emil Westman kan ha varit biologisk far till Bertines tre barn eller om Karl Evald Jansson var det, och om den förres vistelse i Norge 1898–1902 kan styrkas.
+
+Arbeta tills verifierbara arkivspår är uttömda; fastna inte på ett register. För en forskningslogg med vad som är sökt, negativa resultat, säkra belägg, nästa åtgärd och direkta permanenta länkar. För varje person: håll en separat identitet med exakt födelsedatum, alternativa namn, adress, datum, yrke, källserie/volym/sida och vilken uppgift källan faktiskt bevisar. Markera osäker handskrift och skillnaden mellan kyrkoskrivning och faktisk vistelse. Undvik att bekräfta en hypotes enbart för att den är lockande. Beställ inte handlingar mot betalning, kommunicera inte med DNA-matchningar eller andra personer, och publicera inte privata uppgifter utan Rogers godkännande. Be om hjälp vid verkliga åtkomsthinder.
+
+## Forskningsfrågor
+1. Var Karl Evald Westman biologisk far till den okända anan? Vilka andra kandidater passar DNA, tid och plats?
+2. Var befann sig Karl vid relevant konceptionsperiod? Hämta exakta födelsedatum och plats för den okända anan, samt barnavårdsaktens diarienummer/arkivsignum från Roger om de saknas.
+3. Var befann sig Johan Emil Westman 1898–1902? Var han i Norge tillsammans med Bertine? Använde han möjligen ett annat namn? Detta är en hypotes, inte ett belagt identitetsbyte.
+4. Vem var Karl Evald Jansson, äldre namnliknande man? Bekräfta hans födelsedatum och kyrkoskrivningskedja från originalhandlingar och skilj bort antagandet att han var född 1866 eller att han var född samma år som Johan Emil tills källorna talar.
+5. Finns dokumenterade biologiska, rättsliga eller sociala föräldrarelationer för Bertines tre barn?
+6. Varför anges Erik Jansson i barnavårdsakten? Var adressen Kungsholmsgatan 19 ett boende, arbetsställe eller falsk uppgift? Identifiera samtidiga boende/företag via mantalslängder och adresskalendrar.
+
+## Personer (historiska)
+- **Karl Evald Westman/Vestman**, f. 1903-04-20, Södra BB, Stockholm (Maria församling i senare handlingar). Uppväxt i Solna/Hagalund. Plåtslagare/plåtslageriarbetare; värnpliktskortets yrkesrad behöver tydas på nytt. Svensk födelse är belagd; det var tidigare oklart om han var född i Norge.
+- **Johan Emil Westman/Vestman**, f. 1876-09-06 i Storkyrkoförsamlingen, d. 1943-02-03, Hagavägen 58, Hagalund. Före detta artillerist vid Svea artilleriregementets 6:e batteri, nr 39. Rymde 1898-07-15.
+- **Inga Maria Berntine/Bertine Westman**, född Baardsen/Baartsen. Gift med Johan Emil i Kristiania 1906 (originalvigseln saknas). Förnamn och efternamnsvarianter viktiga i norska register. Har enligt Rogers tidigare forskning levt med en man registrerad som Evald Jansson i Norge före vigseln.
+- **Marianne Andersson, född Vestman**, f. 1899-12-28, skild 1926-03-15 enligt Johan Emils bouppteckning. Född i Norge enligt Rogers forskning.
+- **Margareta Vestman**, f. 1901-01-30, Norge enligt Rogers forskning.
+- **Karl Evald Jansson**, den äldre mannen, arbetare. D. 1939-02-21. Tidigare inneboende hos Hedvig Andersson, Saltmätaregatan 11, Stockholm. Enligt Roger registrerad i Stockholm under perioden då Bertine levde i Norge; detta måste granskas källkritiskt. Uppgift om sista år på mentalsjukhus och inga barn som ärvde honom är Rogers minnesuppgift, ännu inte verifierad mot full bouppteckning.
+- **Karl Gottfrid Teodor Ström**, f. 1880-06-26 enligt regementets kyrkobok, tidigare artillerist vid 6:e batteriet, nr 11. Rymde samma dag som Johan Emil: 1898-07-15. Potentiellt oberoende spår; gemensam rymning eller gemensam destination inte bevisad.
+- **Richard Baardsen**, en av sönerna i Baardsen-familjen och morfar till Barbara, en DNA-matchning i USA. Roger anger att övriga grenar i hennes träd huvudsakligen är tyska och amerikanska och att norska kopplingen är Baardsen.
+
+## DNA (privata uppgifter, från Rogers egna skärmbilder)
+- Doris Johansson – Barbara Jensen: 135 cM, 2 %, moderns sida, Ancestry föreslår sysslingbarn (inte bevisad relation).
+- Maud Persson – Barbara Jensen: 175 cM, 3 %, moderns sida, Ancestry föreslår förälders syssling.
+- Doris – Maud: 2370 cM, helsyskon.
+- Roger har många norska DNA-träffar som kan härledas till Baardsen och bedömer familjekopplingen som mycket övertygande. Han bedömer att Karl Evald Westman är en bättre kandidat än de norska Baardsen-sönerna utifrån DNA-avstånd samt tid och plats. Detta behöver testas med verifierade släktträd, flera oberoende matcher och överlappande cM-intervall, inte enbart Ancestrys etiketter. Doris och Maud är syskon, deras träffar är därmed inte oberoende bevis. Faderskap kräver starkare belägg än dessa två träffar.
+
+## Primärkällor med permanenta länkar
+| Datum/arkiv | Källa | Observerat |
+|---|---|---|
+| 1899–1907, Svea artilleriregementes församlings kyrkoarkiv, A II a/1, s. 390, rad 23 och 18 | https://sok.riksarkivet.se/bildvisning/00025499_00326 | Johan Emil Westman f. 6/9 1876, f.d. artill. 6 batteriet nr 39, Rymd 15/7 1898, Ad. Fredr. 28/11 1902; Ström rymde samma datum. Regementets lista över obefintliga, inte en utsaga om fysisk vistelse. |
+| 1903, Adolf Fredrik, B I a/56, s. 222, bild 206 | https://sok.riksarkivet.se/bildvisning/00028017_00206 | 16 mars 1903 Johan Emil Westman, f.d. artillerist, född 6/9 1876, ogift. Föregående utskrivningsort Kungl. Svea artilleri 28/11 1902. Adressen ser ut som Norra Bantorget 1 (osäker läsning). |
+| 1903, Adolf Fredrik, B II a/47, s. 102 | https://sok.riksarkivet.se/bildvisning/00028183_00100 | 30 oktober 1903 flytt till Johannes, rote 6, tidigare inskriven 16 mars 1903. |
+| 1903, Jakob och Johannes, B I b/32, s. 429 | https://sok.riksarkivet.se/bildvisning/00025598_00422 | 4 november 1903, Johan Emil, f.d. artillerist, född 6/9 1876, ogift, Roslagsgatan 16, från Adolf Fredrik. |
+| 1904–1906, Jakob och Johannes B II b/15, s. 247 | https://sok.riksarkivet.se/bildvisning/00025622_00246 | 30 januari 1905 Johan Emil Westman, arbetare, ogift, flytt till Adolf Fredrik, rote 21. |
+| 1905, Adolf Fredrik | https://sok.riksarkivet.se/bildvisning/00028022_00226 | Johan in 2 februari 1905; anteckning om vigsel i Kristiania 1906, datumet kan vara 3/1 1906 men måste verifieras i norskt original. |
+| 1903, Södra BB | https://sok.riksarkivet.se/bildvisning/00015596_00105 | Karl Evald född 20 april 1903; far inte angiven. |
+| 1907, Solna församlingsbok | https://sok.riksarkivet.se/bildvisning/00044728_00018 | Familjen, uppgifter om Adolf Fredrik/Kristiania. |
+| 1907, Solna inflyttningsbok | https://sok.riksarkivet.se/bildvisning/00044943_00109 | 29 november 1907. |
+
+## Övriga källor som Roger visat som bilder i chatten (länkar/signum saknas)
+- Johan Emils bouppteckning förrättad 1943-04-19, d. 1943-02-03, Hagavägen 58 Hagalund. Änkan Inga Maria Berntine, född Baartsen, döttrarna Marianne Andersson och Margareta Vestman, sonen Karl Evald Vestman. Alla tre anges som dödsbodelägare. Detta visar de registrerade familjerelationerna, inte DNA.
+- Ett intyg daterat Stockholm 1939-05-15, bilaga till äldre Karl Evald Janssons bouppteckning. Nordin och Nordgren säger att de sedan många år känt Jansson och Hedvig Andersson; rör hennes två belånade premieobligationer. J.E. Westman och A. Larsson bevittnar **undertecknarnas namnteckningar**, inte nödvändigtvis innehållet. Det är en dokumenterad social/administrativ beröringspunkt men bevisar inte själv att Johan personligen kände Jansson under Norgeåren. Utgå inte från att den äldre Jansson saknade arvingar förrän första sidan i bouppteckningen hämtats.
+- Barnavårdsakt, sida 5 ”FADERN”. Handtexten förefaller: ”Uppgiven b-fader Erik Jansson, Kungsholmsgatan 19. Där bor emellertid ingen person vid det namnet. Eftersökt i Stockholm. Faderskapet har ej kunnat fastställas.” Kontrollera transkriptionen mot original, särskilt gatuadress. De andra fälten är tomma. Varken identitet eller faderskap är styrkt.
+- Karl Evalds värnpliktskort, klass 1923, inskrivningsnr 498 46/1923, Solna, Hagavägen 58 Hagalund, infanteriet, född 20 april 1903 Maria Stockholm; frikallad i fred genom Kungl. Maj:t 18 mars 1932, beslut förefaller 392 A/32. Längd 176 cm i reviderad notering (tidigare annan längd). Utträdde ur värnpliktsåldern 1950-12-31. Bilagor noterade 1943–1946.
+- Värnpliktskortets straffregister: lösdriveri och första, andra, tredje resan stöld. Straffperioder som lästs preliminärt: tvångsarbete 1923-11-09–1924-11-09; 5 månader 1925-02-06–1925-07-?; 10 månader 1925-10-27–1926-08-27; 2 år från 1926-12-03 (datum avviker från senare fånghandling); tvångsarbete från 1928-12-06 till 1930-03-25. Kontrollera alla handskrivna datum och eventuella överföringar i original.
+- Långholmens frigivningsbeskrivning: Karl Evald Westman, född 1903-04-20 Maria Stockholm, senast kyrkoskriven Solna; plåtslageriarbetare; tredje resan stöld m.m.; Stockholms rådhusrätt (R.R.) 25/11 1926; straff 2 år 2 dagar med start 28/11 1926; förpassad till Svartsjö för tvångsarbete. Handling daterad 30 november 1928. Stamrulla nr 12290 (osäker avläsning), porträttrulla nr 4549 (osäker; verifiera), nr 8715. Foto finns i användarens bild.
+- Polisunderrättelser: Karl Evald Westman omnämns i frigivningsnotiser med hänvisningar 254 D 6–28, 299 D 6–34 och 300 D 6–38; sannolika frigivningstillfällen 1928, 1934 och 1938 kring dessa referenser, men exakta datum måste tas från hela notiserna. Notis 1941: plåtslagare, Solna, tvångsarbete Svartsjö 15/9 1940–15/5 1941 (249 D 2–40). Notis 1946: arbete, Solna, stöld 19/7 1944–26/9 1946, utskriven på prov från fångvårdsanstalten Hall och förpassad till Stockholm (190 C–44). Skilj på strafftid, frigivningstid, förpassningsort och faktisk bostad.
+- Johan Emils militäranteckning om rymning användarens bild; den kompletta kyrkobokssidan hittades senare (länk ovan).
+- Clara Galvaniseringsfabrik, Hagalund, är ett tidigare diskuterat spår; kontrollera exakt fastighet och familjens eventuella anknytning. Inte etablerat i detta handoff att hela familjen bodde på fabriken.
+
+## Prioriterad arbetskö
+1. **Karl Evalds relevanta konceptionsperiod:** få fram den okända anans födelseplats och datum från Roger samt hela barnavårdsakten; kontrollera att Karl inte var intagen under perioden. Hitta fångrullor, inskrivnings-/frigivningsregister, domstolshandlingar, tvångsarbetsanstalternas personakter, polisunderrättelser (även tidigare/later reference chains), mantalslängder och Solnas församlingsböcker. Var fanns han enligt varje oberoende källa? Få fram hans dödsdatum, civilstånd, eventuella biologiska barn dokumenterade i källor.
+2. **Johan Emil 1898–1902:** spåra Ström, också rymling från 6:e batteriet samma dag. Sök i svenska och norska folkbokföringsregister, militärens generalmönsterrullor/stamrullor, efterlysningsnotiser, krigsrätt (om det finns), tidningsarkiv och regementsarkiv. Kontrollera om Johan hämtades tillbaka, frigavs eller endast fick flyttbetyg. Ingen slutsats om samarbete mellan två rymlingar utan bevis.
+3. **Norska kyrkoböcker:** hämta Mariannes och Margaretas ursprungliga födelse-/dopnotiser 1899/1901 och den ursprungliga vigseln i Kristiania 1906. Digitalarkivet, fritext-/personsökning samt skannade ministerialböcker/klokkerböcker. Notera faderns födelsedata, stånd, yrke, adress, uppgiftslämnare, anmärkningar om erkännande eller legitimering. Sök även i svensk-norska flyttningsregister, Kristianias kommunala folkräkningar 1899–1906, norsk statsfolkräkning 1900 och adressböcker. Sök båda män under variationer av Westman/Vestman, Jansson/Janson/Johansson, Karl/Carl, Evald/Ewald samt Bertine/Berntine/Baartsen/Baardsen/Bårdsen. 
+4. **Jansson i Stockholm:** full bouppteckning 1939, kyrkoböcker och rotemansarkiv, mantalslängder och eventuell patient-/intagningsjournal om den är tillgänglig. Hitta hans födelsedatum och jämför exakt identifikationsuppgift med norska notiser. Förlita dig inte på samma namn eller folkbokföring som bevis för fysisk närvaro. Granska potentiella gemensamma arbetsplatser/adresser och vittnena i intyget 1939.
+5. **DNA:** rita alternativa släktträd, härled relationer exakt och jämför delade cM mot vedertagna intervall. Använd gemensamma DNA-matcher och dokumenterad släktkoppling; komplettera om Roger har matcher till Johan Emil Westmans egna släktgrenar eller Jansson-grenar. Inga slutsatser från fotografiska likheter.
+6. **Adresspusslet:** Kungsholmsgatan 19 (inte Kungsgatan 19 enligt preliminär handläsning), i rätt år för barnavårdsakten; adresskalendrar, fastighetsregister, mantalsuppgifter, yrkesregister, fabriksarkiv. Även Hagavägen 58, Roslagsgatan 16 och Norra Bantorget 1 (sistnämnda adress behöver verifieras i original). Sök Clara Galvaniseringsfabrik, kopplingar till plåtslagare och arbetsgivare.
+7. Om digitala original inte finns tillgängliga: identifiera exakt arkiv/serie/volym/datum och formulera beställningsunderlag. Vänta med faktiska beställningar eller externa kontakter tills Roger godkänt dem.
+
+## Arbetsregler / föreslagen Codex-struktur
+- Börja med denna fil och skapa PERSONER.md, TIDSLINJE.md, KÄLLOR.md och FORSKNINGSLOGG.md eller motsvarande strukturerade JSON/CSV + läsbara rapporter. 
+- Checkpointa ofta, t.ex. efter varje ny primärkälla. Ange käll-länk, exakta uppgifter, egen tolkning separat, alternativ läsning och vad fyndet ändrar. Spara tillåtet källmaterial lokalt när möjligt; använd officiella register, respektera åtkomstbegränsningar och sekretess. Riksarkivets inloggning och eventuella CAPTCHA-sessioner kan behöva göras på nytt i Codex – inga autentiseringsuppgifter ingår här.
+- Lägg till negativa sökresultat och datumintervall för att slippa upprepa sökningar. Håll isär fakta från Rogers minnesuppgifter och hypoteser.
+- Presentera resultat på svenska, med nya fynd först och direkta originalkällor. Fortsätt till nästa spår autonomt när det är möjligt; stanna för saknade nödvändiga uppgifter eller ett verkligt hinder.
+
+## Föreslaget uppdrag i Codex
+Använd den här filen som startkontext. Driv genealogisk utredning framåt över alla relevanta arkiv. Prioritera att verifiera Karl Evald Westmans vistelse vid den okända anans konception, därefter att lösa Johan Emil Westmans försvinnande 1898–1902 samt Jansson/Westman-identitetsfrågan. Underhåll en fullständigt reproducerbar, källkritisk forskningslogg och samla nya primärkällor. Fortsätt tills tillgängliga relevanta spår är uttömda eller nästa steg kräver min hjälp. Utgå aldrig från att hypotesen är sann.
+
+## Begränsning
+Detta är en sammanställning från den tillgängliga chattkontexten, inte en fullständig export av alla tidigare meddelanden och bilder. Bifoga vid behov originalbilderna från chatten och eventuell GEDCOM/DNA-matchlista. Exakta datum och relationsled som saknas måste kontrolleras med Roger. 

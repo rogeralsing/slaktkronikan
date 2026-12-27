@@ -1,0 +1,29 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://api.nb.no/catalog/v1/items/941fc5497e7e520d2a4734518b662aff/contentfragments?q=%22Svin%C3%B8%20Perry%20Elias%20%C3%85lesund%20Margit%20Helga%20Molnes%20Vigra%22~6"
+    }
+  },
+  "contentFragments": [
+    {
+      "_links": {
+        "thumbnail_custom": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_norsklysingsblad_null_null_19461122_64_271_1-1_002_null/full/{width},{height}/0/native.jpg",
+          "templated": true
+        },
+        "thumbnail_large": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_norsklysingsblad_null_null_19461122_64_271_1-1_002_null/full/0,200/0/native.jpg"
+        },
+        "thumbnail_medium": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_norsklysingsblad_null_null_19461122_64_271_1-1_002_null/full/0,128/0/native.jpg"
+        },
+        "thumbnail_small": {
+          "href": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digavis_norsklysingsblad_null_null_19461122_64_271_1-1_002_null/full/0,64/0/native.jpg"
+        }
+      },
+      "pageNumber": "2",
+      "pageid": "URN:NBN:no-nb_digavis_norsklysingsblad_null_null_19461122_64_271_1-1_002_null",
+      "text": "... <em>Svinø, Perry Elias,</em> ..."
+    }
+  ]
+}

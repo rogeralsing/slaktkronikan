@@ -1,0 +1,25 @@
+# Vilket Leines kan höra till Holm-grenen?
+
+Privat källkontroll till [sökningen på Leines](LEINES-DNA.md). Digitalarkivets sökbara avskrifter och folkräkningar har jämförts med de historiska namnparen i antavlan.
+
+**Holm-grenen går till Valle i Bodin och Øvre Bredvig i Skjerstad.** Inget av de kontrollerade föräldraparen bär namnet Leines eller bor där i de här källorna. Antavlan visade Leines bland efternamnen utan att peka ut vem som bar det. Därför går det ännu inte att avgöra om namnet hör till Holm-grenen, till [Edevis familj i Leiranger](ANE-MARIE-SYSKON.md#edevi-från-hareid-blev-hedvig-leines-i-nordland) eller till en annan familj.
+
+## Två orter med samma namn
+
+- **Steigen och Leiranger.** [År 1801 finns Leinæs i Steigen](https://www.digitalarkivet.no/en/census/person/pf01058478001700). [År 1920 finns Hedvik Margrete Kristensen Leines på Leines i Leiranger](https://www.digitalarkivet.no/en/census/person/pf01074270000301) med Martin Dreier Kristensen Leines. Hennes födelsedatum är 10 januari 1858 och födelseorten Ulfstein på Sunnmøre.
+- **Alstahaug och Leirfjord.** [År 1865 finns Leinæs yttre i Ulvangen i Alstahaug](https://www.digitalarkivet.no/en/census/person/pf01038359002511). I [Leirfjords folkräkning 1920](https://www.digitalarkivet.no/en/census/person/pf01074249000842) heter hela krets 003 Leines. Där använder bland andra Marselius Larsen Trøvoll och hans barn namnet Leines.
+
+[En sökning på efternamnet Leine* i Skjerstad 1790–1930](https://www.digitalarkivet.no/en/search/persons/advanced?firstname=%2A&lastname=Leine%2A&event_year_from=1790&event_year_to=1930&m%5B%5D=1842) gav två poster. Båda kommer från regional dödsstatistik 1929. I fältet för distrikt står [Leirfjord för Marelius Larsen Leines](https://www.digitalarkivet.no/en/view/433/pc00000004576938) och [Leiranger för Louise Leines](https://www.digitalarkivet.no/en/view/433/pc00000004645756). Ingen av dem belägger ett tredje Leines i Skjerstad. Ett namn i en kyrkbok för Bodø kan också avse en annan ort. Vid [ett dop 1884](https://www.digitalarkivet.no/en/view/255/pd00000030712611) står modern med hemorten *Leinds -Stegen* i avskriften.
+
+## Namnparen som identifierar Holm-familjen
+
+| Led | Belägg och avvikelser |
+|---|---|
+| Andreas Holm och Hulda Tennøy | Vid [dopet 17 oktober 1897](https://www.digitalarkivet.no/en/view/255/pd00000043423779) är Andreas son till Johan Peter Alexander Holm på Valle och Elen Birgith Kristiansen. [Vigseln 29 juni 1919](https://www.digitalarkivet.no/en/view/327/pv00000002348877) har Hulda Tennø och fadern till brudgummen som Peder Alex. Holm. [Parallellposten](https://www.digitalarkivet.no/en/view/327/pv00000008399434) har hela fadersnamnet och bruden som Hulda Fanno. [Folkräkningen 1920](https://www.digitalarkivet.no/en/census/person/pf01074097002677) har Andreas Johansen Holm och Hulda Tomasdatter Holm. [Hulda O. Tenø i Bjørnsund 1910](https://www.digitalarkivet.no/en/census/person/pf01036782000400) har samma födelsedatum, 14 februari 1897. |
+| Johan Peter Alexander Holm och Elen Birgitte | [Vigsel 17 juni 1886](https://www.digitalarkivet.no/en/view/327/pv00000006461910) anger Valle och Skjerstad. [Parallellposten](https://www.digitalarkivet.no/en/view/327/pv00000007106989) anger brudens far som Kristian Kristofersen. [År 1900](https://www.digitalarkivet.no/en/census/person/pf01037525002357) finns tre generationer Holm i hushållet. |
+| Johans föräldrar | [Dop 4 november 1860](https://www.digitalarkivet.no/en/view/255/pd00000033031798) har Holm Jacobsen och Sara Andersdatter på Valle. [Folkräkningen 1865](https://www.digitalarkivet.no/en/census/person/pf01038371001576) har Andreas och Sara Holm där. [Vigseln 23 september 1858](https://www.digitalarkivet.no/en/view/327/pv00000009751193) anger Andreas Holm Jacobsen från **Ildstad**, bosatt på Valle, och Sara Johanna Andersdatter från Hunstad. Fäderna heter Jacob Jacobsen och Anders Anderssen. Trädets stavning Elstad avviker. |
+| Elens föräldrar | [Dop 21 juni 1863](https://www.digitalarkivet.no/en/view/255/pd00000012320323) och [Øvre Bredvig 1865](https://www.digitalarkivet.no/en/census/person/pf01038370000275) förbinder henne med Christian Christophersen och Lisa Pernille Hansdatter. [Vid vigseln 8 oktober 1855](https://www.digitalarkivet.no/en/view/327/pv00000002470947) kom Christian Ødegaard Christophersen från Lund och bodde på **Næss**. Lisa kom från Brevig. Deras fäder heter Christopher Johannesen och Hans Christiansen. Jeremias Jensen Stemland var förlovningsvittne. |
+
+Två troliga dop i föregående generation är [Lisa Pernilla på Øvre Brevig 1827](https://www.digitalarkivet.no/en/view/255/pd00000042394730) med modern Elen Jeremiasdatter och [Christian Ødegaard på Lund 1830](https://www.digitalarkivet.no/en/view/255/pd00000042395291) med modern Bereth Larsdatter. För Christian skiljer ett år från vigseluppgiften. Varken ordet *Næss* eller vittnets gårdsnamn *Stemland* ger skäl att föra in Leines i denna kedja.
+
+För att pröva Jakobinas sida behövs en namngiven ana som kan följas till ett barn till Edevi och Martin. Enbart gårdsnamnet skulle fortfarande kunna komma från en annan familj på samma ort.

@@ -1,0 +1,105 @@
+{
+  "id": "https://lbiiif.riksarkivet.se/arkis!00012492/manifest",
+  "label": {
+    "sv": [
+      "Hedvig Eleonora kyrkoarkiv, Död- och begravningsböcker, SE/SSA/0006/F I/22 (1915-1919)"
+    ],
+    "en": [
+      "Hedvig Eleonora kyrkoarkiv, Död- och begravningsböcker, SE/SSA/0006/F I/22 (1915-1919)"
+    ]
+  },
+  "alfabetiska_register": [
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00036/canvas",
+      "bild": "Bild 36 / Sida A-E"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00037/canvas",
+      "bild": "Bild 37 / Sida F-I"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00038/canvas",
+      "bild": "Bild 38 / Sida J-L"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00039/canvas",
+      "bild": "Bild 39 / Sida L-O"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00040/canvas",
+      "bild": "Bild 40 / Sida P-T"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00041/canvas",
+      "bild": "Bild 41 / Sida V-Ö"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00071/canvas",
+      "bild": "Bild 71 / Sida A-D"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00072/canvas",
+      "bild": "Bild 72 / Sida E-J"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00073/canvas",
+      "bild": "Bild 73 / Sida K-M"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00074/canvas",
+      "bild": "Bild 74 / Sida N-V"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00108/canvas",
+      "bild": "Bild 108 / Sida A-E"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00109/canvas",
+      "bild": "Bild 109 / Sida F-K"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00110/canvas",
+      "bild": "Bild 110 / Sida K-P"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00111/canvas",
+      "bild": "Bild 111 / Sida R-V"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00152/canvas",
+      "bild": "Bild 152 / Sida A-E"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00153/canvas",
+      "bild": "Bild 153 / Sida F-K"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00154/canvas",
+      "bild": "Bild 154 / Sida L-R"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00155/canvas",
+      "bild": "Bild 155 / Sida S-Ö"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00188/canvas",
+      "bild": "Bild 188 / Sida A-E"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00189/canvas",
+      "bild": "Bild 189 / Sida F-I"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00190/canvas",
+      "bild": "Bild 190 / Sida J-L"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00191/canvas",
+      "bild": "Bild 191 / Sida M-R"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!00012492_00192/canvas",
+      "bild": "Bild 192 / Sida S-Ö"
+    }
+  ]
+}

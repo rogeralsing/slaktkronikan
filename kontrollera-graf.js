@@ -1,0 +1,43 @@
+// Kontrollera grafen efter packning.
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const read = file=>fs.readFileSync(path.join(__dirname,file),'utf8');
+const code = read('kronika/graf-data.js');
+const {nodes,links,records} = JSON.parse(vm.runInNewContext(code+'\nJSON.stringify(grafData)'));
+const ids = new Set(nodes.map(n=>n.id));
+const view = key=>nodes.find(n=>n.view===key).id;
+const excluded = new Set(['roger-johansson','kenneth-johansson','susanne-snobl','anne-viola-maria-thorn','annica-forsberg']);
+const files = nodes.flatMap(n=>[n.source,...(n.aliases || []).map(a=>a.source)])
+  .filter(file=>file.startsWith('personer/'));
+const register = [...read('PERSONER.md').matchAll(/^\| \[.+?\]\(personer\/(.+?)\.md\)/gm)]
+  .map(m=>m[1]).filter(id=>!excluded.has(id));
+assert.deepEqual(files.sort(),register.map(id=>'personer/'+id+'.md').sort());
+assert.equal(records,files.length);
+assert.equal(ids.size,nodes.length);
+for (const n of nodes) {
+  assert(Number.isFinite(n.x) && Number.isFinite(n.y),n.id);
+  assert(!excluded.has(n.id), n.id);
+}
+for (const e of links) assert(e.a!==e.b && ids.has(e.a) && ids.has(e.b), JSON.stringify(e));
+const children = id=>links.filter(e=>e.a===id && e.type.endsWith('förälder')).map(e=>e.b);
+const daughters = ['doris','maud','anitaKarlsson'].map(view);
+assert.deepEqual(children(view('maj')).sort(),daughters.sort());
+for (const id of daughters) assert.deepEqual(children(id),[]);
+const parents = id=>links.filter(e=>e.b===id && e.type==='förälder');
+assert.deepEqual(parents(view('betty')).map(e=>e.a).sort(),[view('ane'),view('andreas')].sort());
+assert.equal(parents(view('maj')).find(e=>e.a===view('karl')).status,'öppen');
+assert.notEqual(view('anneNelly'),view('annePaulsen'));
+assert(!links.some(e=>e.type==='dna' && [e.a,e.b].includes(view('bengtMyrstad'))));
+for (const [,name] of read('ANGRANSKNING.md').matchAll(/^### (.+)$/gm)) {
+  assert(nodes.some(n=>n.name===name && (n.review || n.source).startsWith('ANGRANSKNING.md#')),name);
+}
+for (const line of read('KUSINLED.tsv').trim().split(/\r?\n/).slice(1)) {
+  const [a,type,b,status] = line.split('\t');
+  assert(links.some(e=>e.a===a && e.b===b && e.type===type && e.status===status),line);
+}
+const graph=read('Släktgraf.html');
+assert(graph.includes(code) && read('Släktkrönikan.html').includes(code),'Packa om båda filerna.');
+assert(!/\b(?:GEDCOM|Rogers?|Torgny|Lindgren|Kenneth Johansson|Susanne Snobl|Anne Viola Maria Thörn|Annica Forsberg)\b/i.test(graph));
+console.log(nodes.length+' personer och profiler, '+records+' akter. Familjegränsen, anorna, kusinleden och båda filerna stämmer.');

@@ -1,6 +1,7 @@
 // Personnycklarna delas med albumet och årskrönikan. Endast uttryckliga
 // föräldraskap används i anträdet. En plats i en familj är en annan uppgift.
 const lives = {...livSverige, ...livNorge, ...livJansson};
+const printName = id=>lives[id]?.name || notices[id]?.[0] || people[id][0];
 const bookGroups = [
   ['Huvudpersoner', ['maj','astrid','karl','berntine','johan','aldre']],
   ['Familjen i Hammar', ['amanda','ferdinand']],

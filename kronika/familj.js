@@ -1,7 +1,6 @@
 // En sida per liv. Hashlänkar fungerar även när filen öppnas utan webbserver.
 const book = $('#book'), leaf = $('#leaf');
 const ornament = key => flourish.replaceAll('vine','vine-'+key);
-const printName = id=>lives[id]?.name || notices[id]?.[0] || people[id][0];
 const initials = id=> {
   const parts=printName(id).split(' ');
   return parts[0][0]+parts.at(-1)[0];
@@ -35,7 +34,7 @@ panels.citation = key=>{
     '<h3>Källor</h3>'+sourceList(codes.split(/\s+/));
 };
 panels.paternity = () => heading('Maj-Britt · 1922','Spåret till Baardsen') +
-  `<p>DNA-träffar knyter Maj-Britts familj till Bernhard Baardsens släktgren. Bernhard var bror till Berntine, Karl Evalds mor.</p>
+  `<p>Två av Maj-Britts tre döttrar delar 135 respektive 175 cM DNA med ett barnbarn till Bernhard Baardsen. Bernhard var bror till Berntine, Karl Evalds mor.</p>
   <p>Träffarna talar för ett nära släktskap med familjen Baardsen. Vi ser Karl Evald Westman som Maj-Britts förmodade far. Flera grenar kan förklara mängden delat DNA och vi har ännu ingen handling som visar att han och Astrid träffades.</p>
   <a class="source" href="#dna">Följ DNA-spåren och jämför möjliga fäder ${svg('right')}</a>
   ${bioLink('karl')}${bioLink('bernhard')}
@@ -53,14 +52,18 @@ panels.fatherKarl = () => heading('Karl Evald · 1903','Westman eller Jansson?')
 
 function mast(view) {
   const currentPage = view==='person'?'biografier':view;
+  const paths=[['start','Start'],['slakttrad','Släktträd'],['biografier','Biografier'],['dna','DNA-spåren']];
+  if (typeof attlingarPage==='function') paths.splice(2,0,['attlingar','Ättlingar']);
+  const hasGraph=typeof grafPage==='function';
+  if (hasGraph) paths.splice(3,0,['graf','Släktgraf']);
   $('#paths').innerHTML = view==='start' ?
-    `<button data-go="aboutBook">${svg('book')}<span>Om krönikan</span></button>` :
-    [['start','Start'],['slakttrad','Släktträd'],['biografier','Biografier'],['dna','DNA-spåren']].map(([path,label])=>
+    `${hasGraph?'<a href="#graf">'+svg('people')+'Släktgraf</a>':''}<button data-go="aboutBook">${svg('book')}<span>Om krönikan</span></button>` :
+    paths.map(([path,label])=>
       `<a href="#${path}" ${currentPage===path?'aria-current="page"':''}>${label}</a>`).join('');
 }
 function cover() {
   const plate = (link,art,title,line) => `<a class="plate" href="#${link}">
-    ${art ? `<img alt="" fetchpriority="high" src="${water(art)}">` : dnaVignette()}
+    ${art ? `<img alt="" fetchpriority="high" src="${water(art)}">` : dnaVignette(link)}
     <h2>${title}</h2><p>${line}</p><span class="enter">${svg('right')}</span>
   </a>`;
   return `<div class="cover">
@@ -72,6 +75,7 @@ function cover() {
     </div>
     <div class="plates">
       ${plate('slakttrad','slakttrad','Släktträd','Följ Maj-Britts anor bakåt i tiden.')}
+      ${typeof attlingarPage==='function' ? plate('attlingar',null,'Ättlingar','Följ familjen Baardsen framåt i tiden.') : ''}
       ${plate('biografier','dagbok','Biografier','Lär känna en person i taget.')}
       ${plate('dna',null,'DNA-spåren','Hur hittade vi familjen Baardsen?')}
     </div>
@@ -150,7 +154,8 @@ function biography(id) {
         <a class="quiet" href="#biografier">${svg('left')}Alla biografier</a>
         <div class="kicker">${years}</div><h1>${name}</h1>
         <div class="where">${svg('pin')}${place}</div><p>${intro}</p>
-        <div class="bio-actions"><button class="read-life" data-story>Livsberättelsen ${svg('down')}</button>${albumLink(id)}</div>
+        <div class="bio-actions"><button class="read-life" data-story>Livsberättelsen ${svg('down')}</button>${albumLink(id)}
+          ${typeof attlingarPage==='function' ? `<a class="quiet" href="#attlingar/${id}">Ättlingar ${svg('right')}</a>` : ''}</div>
         ${['karl','maj','astrid','berntine','bernhard','bernt','regine','knut','peder'].includes(id)?dnaLink():''}
       </div>
       <div class="circle" role="group" aria-label="Familj och relationer för ${name}" data-family="${id}">${familyRing(id)}</div>
@@ -255,7 +260,10 @@ book.addEventListener('click',e=>{
   try { history.replaceState({page:location.hash,top:scrollY,turn},''); }
   catch { /* En del filvisare tillåter inte historikändringar. */ }
 });
+let closeGraph;
 function navigate() {
+  closeGraph?.();
+  closeGraph=null;
   familySize.disconnect();
   if (dialog.open) dialog.close();
   const hash=location.hash.slice(1);
@@ -271,11 +279,16 @@ function navigate() {
   }
   const [route,key]=hash.split('/');
   const view=route==='person' && Object.hasOwn(lives,key) ? 'person' :
+    route==='graf' && typeof grafPage==='function' ? route :
+    route==='attlingar' && typeof attlingarPage==='function' ? route :
     ['slakttrad','biografier','dna'].includes(route)?route:'start';
   const saved=history.state?.page===location.hash ? history.state : null;
   mast(view);
   leaf.innerHTML = view==='person'?biography(key):
-    view==='biografier'?directory():view==='slakttrad'?ancestry(key):view==='dna'?dnaPage():cover();
+    view==='biografier'?directory():view==='slakttrad'?ancestry(key):view==='dna'?dnaPage():
+    view==='graf'?grafPage():view==='attlingar'?attlingarPage(key):cover();
+  if (view==='graf') closeGraph=setupGraf(leaf,key);
+  if (view==='attlingar') setupAttlingar(leaf);
   if (view==='dna') setupDna(leaf);
   if (view==='biografier') {
     $('#find').value=searchText;

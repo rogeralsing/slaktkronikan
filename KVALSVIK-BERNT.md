@@ -1,0 +1,18 @@
+# Finns en släktväg från Kvalsvik till Bernt?
+
+**Jag hittar ingen nära gemensam ana i de kontrollerade leden.** [Andreas Karl Severin var Regines bror](KVALSVIK-FAMILJ.md). Om en av hans söner var Maj-Britts far finns en släktväg till Jørgen och Nille. För att samma hypotes också ska förklara träffarna på Bernts sida behövs ytterligare en förbindelse. Den går ännu inte att visa genom Andreas hustru Anna Karoline Petrine.
+
+## Två fäder som hette Ole Knudsen
+
+[Ole på Runde](personer/ole-lars-cornelius-knudsen-runde.md) · [Ole på Ekornesvåg](personer/ole-knudsen-ekornesvaag.md) · [Båda norska sidorna](BADA-SIDOR.md)
+
+- [Anna Karoline föddes på Nedre Kvalsvik den 20 april 1862](https://www.digitalarkivet.no/en/view/255/pd00000021429235). [Föräldrarnas vigsel 1848](https://www.digitalarkivet.no/en/view/327/pv00000009773187) ger **Ole Lars Cornelius Knudsen** från Runde och Anne Martha Gjertsdatter. [Dopet 1823](https://www.digitalarkivet.no/en/view/255/pd00000040690652) och [konfirmationen 1837](https://www.digitalarkivet.no/en/view/279/pk00000003104302) ger 8 juli 1823 och föräldrarna Knud Olsen och Anne Rasmusdatter. Ole var alltså åtta år när Bernts mor föddes.
+- [Berthe Marie föddes på Ekornesvåg den 27 januari 1832](https://www.digitalarkivet.no/en/view/255/pd00000002657975) som dotter till **Ole Knudsen** och Berthe Knudsdatter. [Fadern dog 1838](https://www.digitalarkivet.no/en/view/267/pg00000000812155), uppgiven som 60 år. [Skiftet 1839](https://media.digitalarkivet.no/view/24608/299) och [fortsättningen](https://media.digitalarkivet.no/view/24608/300) upptar änkan och två döttrar. [Två flyttböcker och Bernts dop](KALDHOL-EKORNES.md) knyter Berthe till Vigra.
+
+Även i nästa led återkommer namnen. [Annas farföräldrars vigsel 1819](https://www.digitalarkivet.no/en/view/327/pv00000009318594) för Knud Olsen till Liedal i Ørsta. [Dödboken 1852](https://www.digitalarkivet.no/en/view/267/pg00000006608340) anger Lidal och Runde. Den sannolika [familjen på Liedal 1801](https://www.digitalarkivet.no/en/census/person/pf01058414002323) har **Knud Olsen, 4 år**, som son till Ole Knudsen och Olene Siursdatter. Samma år finns på [Walgiermoe i Ørskog](https://www.digitalarkivet.no/en/census/person/pf01058418000334) **Ole Knudsen, 21 år**, son till Knud Olsen och Magrete Rasmusdatter. Den senare är en kandidat till [brudgummen 1823](https://www.digitalarkivet.no/en/view/327/pv00000000250897) och därmed till Bernts morfar. Flytten till Ekornesvåg återstår att belägga.
+
+## Det verkliga sambandet går via Regines morbror
+
+[Annas mor Anne Marta](https://www.digitalarkivet.no/en/view/255/pd00000040343042) var dotter till [Gjert Clausen och Marthe Andersdatter](https://www.digitalarkivet.no/en/view/327/pv00000001468162). Hennes syster Gjertrud Marie gifte sig med Nils Lorents Arnesen Molnes, bror till Regines mor Nille. [Deras son Kornelius](GJERTRUD-KVALSVIK.md) var därför kusin med **både Andreas och Anna**. Han var släkt med Andreas genom sin far och med Anna genom sin mor. Det gör inte makarna själva till blodssläktingar och ger ingen väg till Bernt.
+
+[Bårds dop 1832](https://goto.digitalarkivet.no/kb20070904670712) anger Knud **Jacobsen** Skorgen och Synnøve Børgesdatter. Inget av Annas undersökta föräldrapar återkommer där eller bland [Anders Rekdals sex närmaste anor](ANDERS-REKDAL.md). Anders var gift med [Bernts halvsyster Ane Sevrine](personer/bard-knutsen-skorgen.md). En eventuell koppling bara till honom skulle kunna förklara träffar via deras barn men lämna träffarna via Laura och Ingelev oförklarade. Äldre gemensamma anor och andra släktvägar är fortfarande möjliga.

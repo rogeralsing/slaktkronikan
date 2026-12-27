@@ -1,0 +1,106 @@
+modell,antagen_far,traff,min_segment_cM,grans_1,grans_2,medel_1,medel_2,teori_utan_golv_1,teori_utan_golv_2,antal,laga,andel_laga,synliga,laga_synliga,andel_laga_bland_synliga
+Karl,Karl Evald,Barbara,0,155.0,,105.286,,104.572,,10000,8679,0.8679,9924,8603,0.8668884
+Karl,Karl Evald,Kristin,0,72.55,,26.131,,26.143,,10000,9630,0.963,6125,5755,0.9395918
+Karl,Karl Evald,Lill,0,48.95,,13.181,,13.071,,10000,9733,0.9733,3531,3264,0.924384
+Karl,Karl Evald,Kjell Arne,0,82.5,,26.139,,26.143,,10000,9831,0.9831,6280,6111,0.9730892
+Karl,Karl Evald,Line,0,38.1,,26.16,,26.143,,10000,7582,0.7582,6303,3901,0.6189116
+Karl,Karl Evald,Turid,0,55.75,,26.391,,26.143,,10000,9090,0.909,6424,5514,0.8583437
+Karl,Karl Evald,Audun,0,108.4,,26.485,,26.143,,10000,9940,0.994,7489,7429,0.9919882
+Karl,Karl Evald,Winnie,0,19.5,,26.201,,26.143,,10000,4444,0.4444,6442,1231,0.1910897
+Karl,Karl Evald,Kjell Arne + Line,0,82.5,38.1,26.139,26.16,26.143,26.143,10000,7474,0.7474,4173,2434,0.5832734
+Karl,Karl Evald,Barbara,6,155.0,,97.253,,104.572,,10000,9006,0.9006,9837,8843,0.8989529
+Karl,Karl Evald,Kristin,6,72.55,,23.741,,26.143,,10000,9690,0.969,5638,5328,0.945016
+Karl,Karl Evald,Lill,6,48.95,,11.664,,13.071,,10000,9773,0.9773,3201,2974,0.9290847
+Karl,Karl Evald,Kjell Arne,6,82.5,,23.346,,26.143,,10000,9860,0.986,5695,5555,0.975417
+Karl,Karl Evald,Line,6,38.1,,23.379,,26.143,,10000,7968,0.7968,5724,3710,0.6481481
+Karl,Karl Evald,Turid,6,55.75,,23.366,,26.143,,10000,9269,0.9269,5753,5022,0.8729359
+Karl,Karl Evald,Audun,6,108.4,,23.658,,26.143,,10000,9951,0.9951,6996,6947,0.992996
+Karl,Karl Evald,Winnie,6,19.5,,23.162,,26.143,,10000,5077,0.5077,5766,1234,0.2140132
+Karl,Karl Evald,Kjell Arne + Line,6,82.5,38.1,23.346,23.379,26.143,26.143,10000,7873,0.7873,3491,2135,0.6115726
+Karl,Karl Evald,Barbara,8,155.0,,92.044,,104.572,,10000,9164,0.9164,9812,8976,0.9147982
+Karl,Karl Evald,Kristin,8,72.55,,22.218,,26.143,,10000,9739,0.9739,5556,5295,0.9530238
+Karl,Karl Evald,Lill,8,48.95,,10.74,,13.071,,10000,9796,0.9796,3159,2955,0.9354226
+Karl,Karl Evald,Kjell Arne,8,82.5,,21.664,,26.143,,10000,9883,0.9883,5628,5511,0.9792111
+Karl,Karl Evald,Line,8,38.1,,21.715,,26.143,,10000,8165,0.8165,5633,3811,0.6765489
+Karl,Karl Evald,Turid,8,55.75,,21.54,,26.143,,10000,9362,0.9362,5639,5001,0.8868594
+Karl,Karl Evald,Audun,8,108.4,,21.887,,26.143,,10000,9956,0.9956,6906,6862,0.9936287
+Karl,Karl Evald,Winnie,8,19.5,,21.318,,26.143,,10000,5506,0.5506,5682,1466,0.2580077
+Karl,Karl Evald,Kjell Arne + Line,8,82.5,38.1,21.664,21.715,26.143,26.143,10000,8089,0.8089,3395,2183,0.6430044
+Bror,Annan bror till Berntine än Bernhard,Barbara,0,155.0,,209.016,,209.144,,10000,2062,0.2062,10000,2062,0.2062
+Bror,Annan bror till Berntine än Bernhard,Kristin,0,72.55,,52.072,,52.286,,10000,7657,0.7657,8703,6361,0.7308974
+Bror,Annan bror till Berntine än Bernhard,Lill,0,48.95,,26.533,,26.143,,10000,8572,0.8572,6270,4848,0.7732057
+Bror,Annan bror till Berntine än Bernhard,Kjell Arne,0,82.5,,52.038,,52.286,,10000,8410,0.841,8792,7202,0.8191538
+Bror,Annan bror till Berntine än Bernhard,Line,0,38.1,,52.335,,52.286,,10000,3728,0.3728,8762,2535,0.2893175
+Bror,Annan bror till Berntine än Bernhard,Turid,0,55.75,,52.347,,52.286,,10000,5997,0.5997,8987,4988,0.5550239
+Bror,Annan bror till Berntine än Bernhard,Audun,0,108.4,,52.016,,52.286,,10000,9277,0.9277,9227,8504,0.921643
+Bror,Annan bror till Berntine än Bernhard,Winnie,0,19.5,,51.995,,52.286,,10000,1355,0.1355,8833,483,0.0546813
+Bror,Annan bror till Berntine än Bernhard,Kjell Arne + Line,0,82.5,38.1,52.038,52.335,52.286,52.286,10000,3277,0.3277,7758,1867,0.2406548
+Bror,Annan bror till Berntine än Bernhard,Barbara,6,155.0,,197.123,,209.144,,10000,2702,0.2702,9998,2700,0.270054
+Bror,Annan bror till Berntine än Bernhard,Kristin,6,72.55,,48.449,,52.286,,10000,7946,0.7946,8291,6238,0.7523821
+Bror,Annan bror till Berntine än Bernhard,Lill,6,48.95,,24.141,,26.143,,10000,8780,0.878,5764,4551,0.7895559
+Bror,Annan bror till Berntine än Bernhard,Kjell Arne,6,82.5,,47.603,,52.286,,10000,8693,0.8693,8326,7019,0.8430219
+Bror,Annan bror till Berntine än Bernhard,Line,6,38.1,,47.917,,52.286,,10000,4321,0.4321,8290,2663,0.3212304
+Bror,Annan bror till Berntine än Bernhard,Turid,6,55.75,,47.487,,52.286,,10000,6615,0.6615,8489,5112,0.6021911
+Bror,Annan bror till Berntine än Bernhard,Audun,6,108.4,,47.622,,52.286,,10000,9407,0.9407,8919,8326,0.9335127
+Bror,Annan bror till Berntine än Bernhard,Winnie,6,19.5,,47.231,,52.286,,10000,1802,0.1802,8366,556,0.0664595
+Bror,Annan bror till Berntine än Bernhard,Kjell Arne + Line,6,82.5,38.1,47.603,47.917,52.286,52.286,10000,3892,0.3892,6970,1882,0.2700143
+Bror,Annan bror till Berntine än Bernhard,Barbara,8,155.0,,189.297,,209.144,,10000,3117,0.3117,9998,3115,0.3115623
+Bror,Annan bror till Berntine än Bernhard,Kristin,8,72.55,,46.145,,52.286,,10000,8127,0.8127,8226,6354,0.7724289
+Bror,Annan bror till Berntine än Bernhard,Lill,8,48.95,,22.625,,26.143,,10000,8897,0.8897,5690,4593,0.8072056
+Bror,Annan bror till Berntine än Bernhard,Kjell Arne,8,82.5,,44.834,,52.286,,10000,8845,0.8845,8234,7079,0.859728
+Bror,Annan bror till Berntine än Bernhard,Line,8,38.1,,45.155,,52.286,,10000,4712,0.4712,8201,2948,0.3594684
+Bror,Annan bror till Berntine än Bernhard,Turid,8,55.75,,44.546,,52.286,,10000,6950,0.695,8393,5347,0.6370785
+Bror,Annan bror till Berntine än Bernhard,Audun,8,108.4,,44.848,,52.286,,10000,9478,0.9478,8852,8330,0.9410303
+Bror,Annan bror till Berntine än Bernhard,Winnie,8,19.5,,44.291,,52.286,,10000,2120,0.212,8267,730,0.0883029
+Bror,Annan bror till Berntine än Bernhard,Kjell Arne + Line,8,82.5,38.1,44.834,45.155,52.286,52.286,10000,4293,0.4293,6828,2101,0.3077036
+Giske,Johan Peder,Kjell Arne,0,82.5,,209.589,,209.144,,10000,162,0.0162,10000,162,0.0162
+Giske,Johan Peder,Line,0,38.1,,210.448,,209.144,,10000,3,0.0003,9999,3,0.0003
+Giske,Johan Peder,Kjell Arne + Line,0,82.5,38.1,209.589,210.448,209.144,209.144,10000,1,0.0001,9999,1,0.0001
+Giske,Johan Peder,Kjell Arne,6,82.5,,198.72,,209.144,,10000,272,0.0272,9999,271,0.0271027
+Giske,Johan Peder,Line,6,38.1,,199.506,,209.144,,10000,11,0.0011,9996,9,0.0009004
+Giske,Johan Peder,Kjell Arne + Line,6,82.5,38.1,198.72,199.506,209.144,209.144,10000,1,0.0001,9995,0,0.0
+Giske,Johan Peder,Kjell Arne,8,82.5,,191.586,,209.144,,10000,373,0.0373,9997,370,0.0370111
+Giske,Johan Peder,Line,8,38.1,,192.431,,209.144,,10000,17,0.0017,9994,13,0.0013008
+Giske,Johan Peder,Kjell Arne + Line,8,82.5,38.1,191.586,192.431,209.144,209.144,10000,1,0.0001,9991,0,0.0
+Giske,Helbror till Ole Joakim,Audun,0,108.4,,208.85,,209.144,,10000,803,0.0803,10000,803,0.0803
+Giske,Helbror till Ole Joakim,Audun,6,108.4,,197.924,,209.144,,10000,1094,0.1094,10000,1094,0.1094
+Giske,Helbror till Ole Joakim,Audun,8,108.4,,190.787,,209.144,,10000,1341,0.1341,10000,1341,0.1341
+Giske,Helbror till Carl Martin,Winnie,0,19.5,,209.589,,209.144,,10000,0,0.0,10000,0,0.0
+Giske,Helbror till Carl Martin,Winnie,6,19.5,,198.72,,209.144,,10000,0,0.0,9999,0,0.0
+Giske,Helbror till Carl Martin,Winnie,8,19.5,,191.586,,209.144,,10000,1,0.0001,9997,0,0.0
+Farfar,Karl Herman,Kjell Arne,0,82.5,,418.07,,418.287,,10000,0,0.0,10000,0,0.0
+Farfar,Karl Herman,Line,0,38.1,,207.662,,209.144,,10000,4,0.0004,10000,4,0.0004
+Farfar,Karl Herman,Kjell Arne + Line,0,82.5,38.1,418.07,207.662,418.287,209.144,10000,0,0.0,10000,0,0.0
+Farfar,Karl Herman,Kjell Arne,6,82.5,,407.453,,418.287,,10000,1,0.0001,10000,1,0.0001
+Farfar,Karl Herman,Line,6,38.1,,196.673,,209.144,,10000,10,0.001,9995,8,0.0008004
+Farfar,Karl Herman,Kjell Arne + Line,6,82.5,38.1,407.453,196.673,418.287,209.144,10000,0,0.0,9995,0,0.0
+Farfar,Karl Herman,Kjell Arne,8,82.5,,400.385,,418.287,,10000,1,0.0001,10000,1,0.0001
+Farfar,Karl Herman,Line,8,38.1,,189.549,,209.144,,10000,17,0.0017,9994,15,0.0015009
+Farfar,Karl Herman,Kjell Arne + Line,8,82.5,38.1,400.385,189.549,418.287,209.144,10000,0,0.0,9994,0,0.0
+Farfar,Hans Gustav,Kjell Arne,0,82.5,,207.662,,209.144,,10000,138,0.0138,10000,138,0.0138
+Farfar,Hans Gustav,Line,0,38.1,,418.07,,418.287,,10000,0,0.0,10000,0,0.0
+Farfar,Hans Gustav,Kjell Arne + Line,0,82.5,38.1,207.662,418.07,209.144,418.287,10000,0,0.0,10000,0,0.0
+Farfar,Hans Gustav,Kjell Arne,6,82.5,,196.673,,209.144,,10000,254,0.0254,9995,249,0.0249125
+Farfar,Hans Gustav,Line,6,38.1,,407.453,,418.287,,10000,0,0.0,10000,0,0.0
+Farfar,Hans Gustav,Kjell Arne + Line,6,82.5,38.1,196.673,407.453,209.144,418.287,10000,0,0.0,9995,0,0.0
+Farfar,Hans Gustav,Kjell Arne,8,82.5,,189.549,,209.144,,10000,341,0.0341,9994,335,0.0335201
+Farfar,Hans Gustav,Line,8,38.1,,400.385,,418.287,,10000,0,0.0,10000,0,0.0
+Farfar,Hans Gustav,Kjell Arne + Line,8,82.5,38.1,189.549,400.385,209.144,418.287,10000,0,0.0,9994,0,0.0
+Farfar,Ole Joakim,Audun,0,108.4,,417.725,,418.287,,10000,9,0.0009,10000,9,0.0009
+Farfar,Ole Joakim,Audun,6,108.4,,407.15,,418.287,,10000,15,0.0015,10000,15,0.0015
+Farfar,Ole Joakim,Audun,8,108.4,,400.134,,418.287,,10000,18,0.0018,10000,18,0.0018
+Farfar,Carl Martin,Winnie,0,19.5,,418.07,,418.287,,10000,0,0.0,10000,0,0.0
+Farfar,Carl Martin,Winnie,6,19.5,,407.453,,418.287,,10000,0,0.0,10000,0,0.0
+Farfar,Carl Martin,Winnie,8,19.5,,400.385,,418.287,,10000,0,0.0,10000,0,0.0
+Morfar,Severin Johan,Turid,0,55.75,,418.551,,418.287,,10000,0,0.0,10000,0,0.0
+Morfar,Severin Johan,Turid,6,55.75,,406.878,,418.287,,10000,0,0.0,10000,0,0.0
+Morfar,Severin Johan,Turid,8,55.75,,398.597,,418.287,,10000,0,0.0,10000,0,0.0
+Petter,Helbror till Severin Johan,Turid,0,55.75,,209.845,,209.144,,10000,5,0.0005,10000,5,0.0005
+Petter,Helbror till Severin Johan,Turid,6,55.75,,197.972,,209.144,,10000,26,0.0026,9999,26,0.0026003
+Petter,Helbror till Severin Johan,Turid,8,55.75,,190.099,,209.144,,10000,47,0.0047,9999,47,0.0047005
+Rekdal,Anders eller Hans Rekdal,Lill,0,48.95,,209.851,,209.144,,10000,1,0.0001,10000,1,0.0001
+Rekdal,Anders eller Hans Rekdal,Barbara,0,155.0,,26.292,,26.143,,10000,9999,0.9999,6073,6072,0.9998353
+Rekdal,Anders eller Hans Rekdal,Lill,6,48.95,,196.745,,209.144,,10000,5,0.0005,10000,5,0.0005
+Rekdal,Anders eller Hans Rekdal,Barbara,6,155.0,,24.069,,26.143,,10000,10000,1.0,5637,5637,1.0
+Rekdal,Anders eller Hans Rekdal,Lill,8,48.95,,188.052,,209.144,,10000,13,0.0013,9998,12,0.0012002
+Rekdal,Anders eller Hans Rekdal,Barbara,8,155.0,,22.734,,26.143,,10000,10000,1.0,5581,5581,1.0

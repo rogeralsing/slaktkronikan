@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://api.nb.no/catalog/v1/items/719c425e9dfa0230dd7444e3a97f21a5/contentfragments?q=%22Forlovede%20frk%20Karin%20Carlsen%20%C3%85lesund%20og%20stud%20real%22",
+    "page": "5",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19570828_34_197_1-1_005_null",
+    "excerpt": "... <em>Forlovede: frk. Karin Carlsen, Ålesund og stud. real.</em> ..."
+  },
+  {
+    "url": "https://api.nb.no/catalog/v1/items/719c425e9dfa0230dd7444e3a97f21a5/contentfragments?q=%22Karin%20Carlsen%20Moss%22~12",
+    "page": "5",
+    "pageid": "URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19570828_34_197_1-1_005_null",
+    "excerpt": "... <em>Karin Carlsen,</em> ..."
+  }
+]

@@ -2,6 +2,14 @@
 
 [Uppdaterad släktkrönika](Släktkrönikan.html?las=fem#1900) · [Carl Evald Jansson](personer/karl-evald-jansson-aldre.md) · [Anna Sofia Jacobsdotter](personer/anna-sofia-jacobsdotter.md) · [Olof Jansson](personer/olof-jansson.md) · [Källregister](KÄLLOR.md) · [Bildarkiv](mormor-forskning/research/arkiv/jansson-familjen/README.md)
 
+## Carl Evalds anor
+
+[Antavla med källkritik](CARL-EVALD-ANOR.md) · [Öppna trädet i Släktkrönikan](Släktkrönikan.html#slakttrad/aldre)
+
+**Farföräldrarna Jan Nilsson och Maria Ersdotter** fick sonen Olof i Tosseberg den 21 juli 1838. Husförhöret i Sunne och inflyttningsboken i Adolf Fredrik följer samma man till Stockholm hösten 1870. [Sunne C/9 s. 550 nr 134](https://sok.riksarkivet.se/bildvisning/C0039016_00285) · [Sunne A I/58 s. 1324](https://sok.riksarkivet.se/bildvisning/C0038984_00121) · [Adolf Fredrik B I a/9 s. 126 nr 986](https://sok.riksarkivet.se/bildvisning/00027970_00130).
+
+**Morföräldrarna Jacob Erson och Stina Larsdotter** gifte sig vid Lisefors den 26 december 1842. Deras barn Anna Sofia, Lars Gustaf och Kristina hade samma födelsedagar som de tre i Stockholm 1915. [Fröskog C/5 s. 242 nr 9](https://sok.riksarkivet.se/bildvisning/C0045660_00132) · [Fröskog A I/13 s. 178](https://sok.riksarkivet.se/bildvisning/C0045647_00184) · [Fröskog C/5 s. 134 nr 11](https://sok.riksarkivet.se/bildvisning/C0045660_00079) · [Fröskog C/5 s. 146 nr 35](https://sok.riksarkivet.se/bildvisning/C0045660_00084) · [Fröskog C/6 s. 49](https://sok.riksarkivet.se/bildvisning/C0045661_00033) · [Stockholm 1915, Linnégatan 50](https://sok.riksarkivet.se/bildvisning/A0059547_00262).
+
 ## Två städer i december 1900
 
 Den 3 december var **Evald Janson** antecknad som närvarande hos Berntine och Marianne i Kristiania. Han körde varor för en livsmedelshandel. I [personlistan](mormor-forskning/research/arkiv/digitalarkivet-ft20090904650128.jpg) står Stockholm och 1876. Där finns inget Carl eller Karl. [NF]
@@ -49,9 +57,9 @@ De fem sista notiserna hänvisar alla till sidan 51. Johans notis är daterad ti
 
 ## Tre kvinnor i samma hus
 
-**Redan 1890 finns Stina hos familjen.** [I det bredare utsnittet](kronika/portratt/stina1890.jpg) syns även raden under John Alfred. Där står änkan Stina Larsdotter, född 1818. År och ort stämmer med Stina i Christinedal. [Mantalslängden för 1891](kronika/portratt/stina1891.jpg) har familjen och änkan i post 11507. Ingen av raderna anger uttryckligen hur hon var släkt med pojkarna. [R104, R111, R120]
+**Redan 1890 finns Stina hos familjen.** [I det bredare utsnittet](kronika/portratt/stina1890.jpg) syns även raden under John Alfred. Där anges 1818 för änkan Stina Larsdotter, precis som i Christinedal. [Födelseboken och flytten från Tösse](mormor-forskning/research/arkiv/jansson-stina/README.md) visar att hon föddes 1816. [Mantalslängden för 1891](kronika/portratt/stina1891.jpg) har familjen och änkan i post 11507. Ingen av raderna anger uttryckligen hur hon var släkt med pojkarna. [R104, R111, R120]
 
-I [1898 års längd](kronika/portratt/grannar1898.jpg) står Stina Larsdotter och strykerskan Kristina Jakobsson mellan Anna Sofia och sonen Karl. I [folkräkningen 1900](kronika/portratt/neptunus1900.jpg) återfinns de tre kvinnorna på Storgatan 29. Stina är född 1818, Kristina 1856 och Anna Sofia 1843. [R108, R109, R113]
+I [1898 års längd](kronika/portratt/grannar1898.jpg) står Stina Larsdotter och strykerskan Kristina Jakobsson mellan Anna Sofia och sonen Karl. I [folkräkningen 1900](kronika/portratt/neptunus1900.jpg) återfinns de tre kvinnorna på Storgatan 29. Längden anger 1818 för Stina, 1856 för Kristina och 1843 för Anna Sofia. [R108, R109, R113]
 
 År 1903 står de [tillsammans under post 12894](kronika/portratt/tjadern1903.jpg). Kristina har en strykinrättning i huset. I 1904 års längd får man bläddra mellan två sidor för att se [Kristina](mormor-forskning/research/arkiv/jansson-familjen/R116-kristina.jpg) och [Stina och Anna Sofia](mormor-forskning/research/arkiv/jansson-familjen/R116-stina-anna.jpg). Tyskbagargatan 7 och Sibyllegatan 40 är [två adresser i samma hörnhus](kronika/portratt/fasadtjadern.jpg). [R115, R116, A43]
 

@@ -5,9 +5,19 @@
 **Roll i utredningen:** Far till Carl Evald Jansson. Timmerman och snickare i Stockholm.  
 **Status:** Privat forskningsakt. Uppgifter från originalhandlingar.
 
+## Källkontroll
+
+Olof föddes i Tosseberg i Sunne och döptes den 24 juli 1838. Jan Nilsson och Maria Ersdotter står som föräldrar. Sonen Olof återfinns hos modern och brodern Nils när han får attest till Adolf Fredrik den 30 september 1870. Där skrivs han in den 5 oktober med samma födelsedatum och attestdag. Två dagar senare undertecknas lysningshandlingen.
+
+[Sunne C/9 s. 550 nr 134](https://sok.riksarkivet.se/bildvisning/C0039016_00285) · [Sunne A I/37 s. 294](https://sok.riksarkivet.se/bildvisning/C0038963_00311) · [Sunne A I/58 s. 1324](https://sok.riksarkivet.se/bildvisning/C0038984_00121) · [Adolf Fredrik B I a/9 s. 126 nr 986](https://sok.riksarkivet.se/bildvisning/00027970_00130) · [Adolf Fredrik E I/4 s. 378 nr 94](https://sok.riksarkivet.se/bildvisning/00028340_00192)
+
+Far [Jan Nilsson](jan-nilsson-tosseberg.md) · Mor [Maria Ersdotter](maria-ersdotter-ingebyfjon.md)
+
+[Carl Evald Janssons antavla](../CARL-EVALD-ANOR.md) · [Kyrkböcker och sidbilder](../mormor-forskning/research/arkiv/jansson-sunne/README.md)
+
 ## Liv och familj
 
-I inflyttningslängden 1885 står Sunne. [Folkräkningen 1890](../kronika/portratt/jansson1890.jpg) anger uttryckligen **Sunne i Värmlands län**. Olof Jansson, född 1838, står med Anna Sofia från Fröskog och sönerna Carl Evald och John Alfred i Rapphönan 1 och 2. De omgivande namnen stämmer med 1891 års mantalslängd. Olofs födelsenotis och föräldrar återstår att belägga. [R17, R104, R111]
+I inflyttningslängden 1885 står Sunne. [Folkräkningen 1890](../kronika/portratt/jansson1890.jpg) anger uttryckligen **Sunne i Värmlands län**. Olof Jansson, född 1838, står med Anna Sofia från Fröskog och sönerna Carl Evald och John Alfred i Rapphönan 1 och 2. De omgivande namnen stämmer med 1891 års mantalslängd. [R17, R104, R111]
 
 [Undersökningen av Sunne, familjen i Stockholm och bouppteckningsregistret](../mormor-forskning/research/arkiv/jansson-olof/README.md) · [Familjens bilder](../JANSSON-FAMILJEN.md)
 

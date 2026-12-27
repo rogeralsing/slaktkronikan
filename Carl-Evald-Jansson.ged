@@ -1,0 +1,1580 @@
+0 HEAD
+1 SOUR Mormor
+2 NAME Släktkrönikan
+1 SUBM @U1@
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG Swedish
+0 @U1@ SUBM
+1 NAME Släktkrönikan
+0 @I1@ INDI
+1 NAME Carl Evald /Jansson/
+2 GIVN Carl Evald
+2 SURN Jansson
+1 SEX M
+1 BIRT
+2 DATE 3 OCT 1876
+2 PLAC Adolf Fredrik, Stockholm, Sverige
+2 SOUR @S1@
+1 DEAT
+2 DATE 21 FEB 1939
+1 FAMC @F1@
+1 NOTE Född på Saltmätaregatan 12 D i Adolf Fredrik, döpt 10 oktober 1876. Födelsenotisen namnger Olof Jansson och Anna Sofia
+2 CONC  Jacobsdotter. Inflyttningen 1885 ger föräldrarnas födelsedagar och folkräkningen 1890 preciserar socknarna. Senare skrivs Carl
+2 CONC  även Karl.
+1 SOUR @S1@
+1 SOUR @S2@
+1 SOUR @S3@
+0 @I2@ INDI
+1 NAME Olof /Jansson/
+2 GIVN Olof
+2 SURN Jansson
+1 SEX M
+1 BIRT
+2 DATE 21 JUL 1838
+2 PLAC Tosseberg, Sunne, Värmland, Sverige
+2 SOUR @S4@
+1 DEAT
+2 DATE 31 JAN 1894
+1 FAMC @F2@
+1 FAMS @F1@
+1 NOTE Olof föddes i Tosseberg i Sunne och döptes den 24 juli 1838. Jan Nilsson och Maria Ersdotter står som föräldrar. Sonen Olof
+2 CONC  återfinns hos modern och brodern Nils när han får attest till Adolf Fredrik den 30 september 1870. Där skrivs han in den 5 oktober
+2 CONC  med samma födelsedatum och attestdag. Två dagar senare undertecknas lysningshandlingen.
+1 SOUR @S4@
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S7@
+1 SOUR @S8@
+0 @I3@ INDI
+1 NAME Anna Sofia /Jacobsdotter/
+2 GIVN Anna Sofia
+2 SURN Jacobsdotter
+1 SEX F
+1 BIRT
+2 DATE 26 MAR 1843
+2 PLAC Lisefors, Fröskog, Dalsland, Sverige
+2 SOUR @S9@
+1 FAMC @F3@
+1 FAMS @F1@
+1 NOTE Anna Sofia föddes vid Lisefors såg i Fröskog och döptes den 27 mars 1843. Jakob Erson och Stina Larsdotter står i både
+2 CONC  födelseboken och husförhöret. I Christinedal finns alla åtta barnen och hänvisningen till flytten den 10 juni 1864. Tre av barnens
+2 CONC  födelsedagar återkommer tillsammans på Linnégatan 50 i Stockholm 1915.
+1 SOUR @S9@
+1 SOUR @S10@
+1 SOUR @S11@
+1 SOUR @S12@
+1 SOUR @S13@
+1 SOUR @S14@
+1 SOUR @S15@
+0 @I4@ INDI
+1 NAME Jan /Nilsson/
+2 GIVN Jan
+2 SURN Nilsson
+1 SEX M
+1 BIRT
+2 DATE 19 NOV 1787
+2 PLAC Tosseberg, Sunne, Värmland, Sverige
+2 SOUR @S16@
+1 DEAT
+2 DATE 18 NOV 1852
+1 FAMC @F4@
+1 FAMS @F2@
+1 NOTE Johan i födelseboken, Jan i husförhöret. Född i Tosseberg och döpt 23 november. På raden ovanför står en annan pojke född samma
+2 CONC  dag. Jan är son till Nils Persson och Maria Persdotter. Han vigdes med Maja Ersdotter den 26 december 1820. Dödsdagen är läst i
+2 CONC  husförhöret och behöver jämföras med dödboken.
+1 SOUR @S16@
+1 SOUR @S17@
+1 SOUR @S18@
+1 SOUR @S19@
+1 SOUR @S4@
+1 SOUR @S20@
+0 @I5@ INDI
+1 NAME Maria /Ersdotter/
+2 GIVN Maria
+2 SURN Ersdotter
+1 SEX F
+1 BIRT
+2 DATE 10 OCT 1796
+2 PLAC Ingebyfjön, Sunne, Värmland, Sverige
+2 SOUR @S21@
+2 NOTE Enligt husförhör.
+1 FAMC @F5@
+1 FAMS @F2@
+1 NOTE Maja står som dotter till Erik Persson och Kersti Persdotter i Ingebyfjön. Som Maria flyttar hon från s. 219 till 218 och därifrån
+2 CONC  till Jan på s. 267. Vigseln 1820 anger Maja. Olofs födelsebok anger Maria. Ingen motsvarande dopnotis har identifierats för 10
+2 CONC  oktober 1796. En Maria från 1795 har andra föräldranamn.
+1 SOUR @S22@
+1 SOUR @S21@
+1 SOUR @S23@
+1 SOUR @S24@
+1 SOUR @S18@
+1 SOUR @S4@
+1 SOUR @S6@
+1 SOUR @S25@
+1 SOUR @S26@
+0 @I6@ INDI
+1 NAME Jacob /Erson/
+2 GIVN Jacob
+2 SURN Erson
+1 SEX M
+1 BIRT
+2 DATE 21 MAR 1811
+2 PLAC Mellerud, Holm, Dalsland, Sverige
+2 SOUR @S27@
+1 DEAT
+2 DATE 20 FEB 1878
+1 FAMC @F6@
+1 FAMS @F3@
+1 NOTE Jacob föddes i Mellerud i Holm och döptes den 24 mars. Han står som son till Erik Jacobsson och Britta Stina Hasselroth i Backen.
+2 CONC  Födelsedatumet växlar från 21 mars till 24 mars, 24 november och i Fröskog 25 mars. Sambandet har starkt stöd av flyttnotiser med
+2 CONC  korshänvisningar. Som Jakob Eriksson dog han i Christinedal den 20 februari 1878 och begravdes den 2 mars.
+1 SOUR @S27@
+1 SOUR @S28@
+1 SOUR @S29@
+1 SOUR @S30@
+1 SOUR @S31@
+1 SOUR @S32@
+1 SOUR @S33@
+1 SOUR @S34@
+1 SOUR @S35@
+1 SOUR @S10@
+1 SOUR @S36@
+1 SOUR @S9@
+1 SOUR @S37@
+1 SOUR @S38@
+0 @I7@ INDI
+1 NAME Stina /Larsdotter/
+2 GIVN Stina
+2 SURN Larsdotter
+1 SEX F
+1 BIRT
+2 DATE 10 MAR 1816
+2 PLAC Nästorp, Edsleskog, Dalsland, Sverige
+2 SOUR @S39@
+1 FAMC @F7@
+1 FAMS @F3@
+1 NOTE Stina föddes i Nästorp i Edsleskog, även skrivet Hesselskog. Hon döptes den 11 mars 1816. Lars Börjesson och Ingrid Abrahamsdotter
+2 CONC  är föräldrarna. Året 1816 står kvar i Tösse. Efter återkomsten 1837 står hon hos samma föräldrar med 10 mars 1818. Det senare
+2 CONC  årtalet följer henne till Lisefors 1841.
+1 SOUR @S39@
+1 SOUR @S40@
+1 SOUR @S41@
+1 SOUR @S42@
+1 SOUR @S43@
+1 SOUR @S44@
+1 SOUR @S45@
+1 SOUR @S46@
+1 SOUR @S10@
+1 SOUR @S36@
+1 SOUR @S9@
+1 SOUR @S37@
+0 @I8@ INDI
+1 NAME Nils /Persson/
+2 GIVN Nils
+2 SURN Persson
+1 SEX M
+1 BIRT
+2 DATE 12 SEP 1762
+2 PLAC Solberg, Lysvik, Värmland, Sverige
+2 SOUR @S47@
+1 FAMC @F8@
+1 FAMS @F4@
+1 NOTE Född och döpt i Solberg i Lysvik samma dag. Vigseln i Lysvik den 26 december 1786 anger hans hemby och bruden Maria Persdotter
+2 CONC  från Tosseberg. I Tosseberg skrivs han som måg från Lysvik. Jans födelsebok namnger den första hustrun Maria. I senare längder
+2 CONC  står Ingeborg Bengtsdotter som hustru.
+1 SOUR @S47@
+1 SOUR @S48@
+1 SOUR @S49@
+1 SOUR @S50@
+1 SOUR @S51@
+1 SOUR @S16@
+1 SOUR @S17@
+1 SOUR @S19@
+0 @I9@ INDI
+1 NAME Maria /Persdotter/
+2 GIVN Maria
+2 SURN Persdotter
+1 SEX F
+1 BIRT
+2 DATE ABT 1766
+2 SOUR @S52@
+1 FAMC @F9@
+1 FAMS @F4@
+1 NOTE Dotter i Per Nilssons hushåll i Tosseberg. Efter vigseln med Nils Persson 1786 står hon kvar där med maken som måg och sonen
+2 CONC  Johan. Per och Margareta Svensdotter vigdes 1765. Margareta är sannolik mor, men Marias egen födelsenotis har ännu inte
+2 CONC  identifierats.
+1 SOUR @S53@
+1 SOUR @S54@
+1 SOUR @S52@
+1 SOUR @S55@
+1 SOUR @S50@
+1 SOUR @S51@
+1 SOUR @S16@
+1 SOUR @S17@
+0 @I10@ INDI
+1 NAME Erik /Persson/
+2 GIVN Erik
+2 SURN Persson
+1 SEX M
+1 BIRT
+2 DATE 15 FEB 1764
+2 PLAC Ingebyfjön, Sunne, Värmland, Sverige
+2 SOUR @S56@
+1 FAMC @F10@
+1 FAMS @F5@
+1 NOTE Född i Ingebyfjön i Sunne och döpt 19 februari. Födelseboken anger Pehr Olofsson och Ingerd Nilsdotter. Tre generationer finns i
+2 CONC  samma hushåll. Erik vigdes med Kersti Persdotter från Tosseberg den 26 december 1784. Dottern Maja kallas även Maria.
+1 SOUR @S56@
+1 SOUR @S57@
+1 SOUR @S58@
+1 SOUR @S59@
+1 SOUR @S60@
+1 SOUR @S22@
+1 SOUR @S21@
+0 @I11@ INDI
+1 NAME Kersti /Persdotter/
+2 GIVN Kersti
+2 SURN Persdotter
+1 SEX F
+1 BIRT
+2 DATE ABT 1764
+2 SOUR @S61@
+1 FAMC @F11@
+1 FAMS @F5@
+1 NOTE Två jämnåriga Kersti Persdotter bodde i Tosseberg. Dottern till Per Svensson och Maria Persdotter har en hänvisning till
+2 CONC  Ingebyfjön där Erik Perssons hustru kommer från Tosseberg. Namnen på s. 214 följs till s. 208 i Skinnerud och Sven Olsson.
+2 CONC  Födelseåret kommer från husförhören.
+1 SOUR @S62@
+1 SOUR @S63@
+1 SOUR @S61@
+1 SOUR @S58@
+1 SOUR @S59@
+1 SOUR @S21@
+1 SOUR @S64@
+1 SOUR @S65@
+0 @I12@ INDI
+1 NAME Erik /Jacobsson/
+2 GIVN Erik
+2 SURN Jacobsson
+1 SEX M
+1 BIRT
+2 DATE ABT 1780
+1 FAMS @F6@
+1 NOTE Från Ryr vid vigseln med Britta Stina Hasselroth den 15 oktober 1807. Föräldraparet namnges vid Jacobs födelse i Mellerud 1811. I
+2 CONC  Norra Backen i Skållerud står sonen Jacob med födelseorten Holm. Faderns egen födelseort är osäker.
+1 SOUR @S66@
+1 SOUR @S27@
+1 SOUR @S67@
+1 SOUR @S28@
+0 @I13@ INDI
+1 NAME Britta Stina /Hasselroth/
+2 GIVN Britta Stina
+2 SURN Hasselroth
+1 SEX F
+1 BIRT
+2 DATE 27 DEC 1782
+2 PLAC Norra Backen, Skållerud, Dalsland, Sverige
+2 SOUR @S68@
+1 DEAT
+2 DATE 20 AUG 1825
+1 FAMC @F13@
+1 FAMS @F6@
+1 NOTE Född i Norra Backen i Skållerud, döpt den 28 december. Sågmästaren Jacob Hasselroth och Cajsa Edner är föräldrarna. Hon kallas
+2 CONC  även Stina. Åldern vid sonens födelse 1811 är för låg. Dödbokens 42 år passar födelsedatumet bättre.
+1 SOUR @S68@
+1 SOUR @S69@
+1 SOUR @S66@
+1 SOUR @S27@
+1 SOUR @S67@
+1 SOUR @S70@
+0 @I14@ INDI
+1 NAME Lars /Börjesson/
+2 GIVN Lars
+2 SURN Börjesson
+1 SEX M
+1 BIRT
+2 DATE 21 MAY 1780
+2 PLAC Dalen, Edsleskog, Dalsland, Sverige
+2 SOUR @S71@
+2 NOTE Enligt husförhör.
+1 FAMC @F14@
+1 FAMS @F7@
+1 NOTE Son till Börje Olofsson och Maret Svensdotter i Dalen i Edsleskog. Dalen och Killingen har 21 maj 1780. I senare längder står 25
+2 CONC  januari. Lars och Ingrid i Killingen vigdes den 25 mars 1811. De fick dottern Stina i Nästorp.
+1 SOUR @S72@
+1 SOUR @S71@
+1 SOUR @S73@
+1 SOUR @S74@
+1 SOUR @S75@
+1 SOUR @S39@
+1 SOUR @S40@
+0 @I15@ INDI
+1 NAME Ingrid /Abrahamsdotter/
+2 GIVN Ingrid
+2 SURN Abrahamsdotter
+1 SEX F
+1 BIRT
+2 DATE 10 FEB 1787
+2 PLAC Galthögen, Laxarby, Dalsland, Sverige
+2 SOUR @S76@
+1 FAMC @F15@
+1 FAMS @F7@
+1 NOTE Född i Galthögen i Laxarby och döpt den 11 februari. Flytten 1804 går från Gärane till Killerud i Edsleskog, sedan till Killingen.
+2 CONC  Galthögen och den 10 februari stämmer där. Modern Annika står som svärmor i Nästorp. Senare längders 10 december avviker från
+2 CONC  födelseboken.
+1 SOUR @S76@
+1 SOUR @S77@
+1 SOUR @S78@
+1 SOUR @S79@
+1 SOUR @S80@
+1 SOUR @S81@
+1 SOUR @S74@
+1 SOUR @S75@
+1 SOUR @S39@
+1 SOUR @S82@
+0 @I16@ INDI
+1 NAME Per /Jansson/
+2 GIVN Per
+2 SURN Jansson
+1 SEX M
+1 BIRT
+2 DATE 1 APR 1729
+2 PLAC Löfåsen, Lysvik, Värmland, Sverige
+2 SOUR @S83@
+1 FAMC @F16@
+1 FAMS @F8@
+1 NOTE Pär föddes i Löfåsen och döptes den 4 april. Jämför moderns namn i syskonens notiser 1732 och 1737. Vigseln med Marit Månsdotter i
+2 CONC  december 1753 anger Västra Löfåsen. I Solberg står han som måg. Dag, månad och år i husförhöret stämmer med dopboken.
+1 SOUR @S83@
+1 SOUR @S84@
+1 SOUR @S85@
+1 SOUR @S86@
+1 SOUR @S87@
+1 SOUR @S49@
+1 SOUR @S47@
+0 @I17@ INDI
+1 NAME Marit /Månsdotter/
+2 GIVN Marit
+2 SURN Månsdotter
+1 SEX F
+1 BIRT
+2 DATE 30 MAR 1735
+2 PLAC Solberg, Lysvik, Värmland, Sverige
+2 SOUR @S88@
+1 FAMC @F17@
+1 FAMS @F8@
+1 NOTE Född i Solberg och döpt 4 april 1735. Husförhöret har en rättelse till 1735. Samma par fick även en Marit 1729. Rättelsen, gården
+2 CONC  och relationen till Måns talar för den yngre. Hon vigdes med Per Jansson i december 1753 och blev mor till Nils. Dödboken har en
+2 CONC  lucka mellan 1730 och 1739.
+1 SOUR @S88@
+1 SOUR @S83@
+1 SOUR @S85@
+1 SOUR @S89@
+1 SOUR @S86@
+1 SOUR @S87@
+1 SOUR @S47@
+1 SOUR @S90@
+0 @I18@ INDI
+1 NAME Per /Nilsson/
+2 GIVN Per
+2 SURN Nilsson
+1 SEX M
+1 BIRT
+2 DATE ABT 1744
+2 SOUR @S91@
+1 FAMC @F18@
+1 FAMS @F9@
+1 NOTE Pär står som son hos Nils Ersson och Kerstin. Han är född omkring 1744 enligt tre längder. Tvillingarna Nils och Kerstin 1756
+2 CONC  knyter hushållet till Lysviks dopbok och bekräftar moderns fulla namn. Efter vigseln med Margareta Svensdotter den 3 november 1765
+2 CONC  står Per kvar med dottern Maria. Senare står Nils Persson som måg.
+1 SOUR @S91@
+1 SOUR @S92@
+1 SOUR @S93@
+1 SOUR @S94@
+1 SOUR @S53@
+1 SOUR @S54@
+1 SOUR @S52@
+1 SOUR @S55@
+1 SOUR @S51@
+0 @I20@ INDI
+1 NAME Per /Olofsson/
+2 GIVN Per
+2 SURN Olofsson
+1 SEX M
+1 BIRT
+2 DATE 25 APR 1735
+2 PLAC Ingebyfjön, Sunne, Värmland, Sverige
+2 SOUR @S95@
+1 FAMC @F20@
+1 FAMS @F10@
+1 NOTE Pär i Ingebyfjön, döpt 27 april. Födelsenotisen anger Olof Eriksson och Ingeborg Eriksdotter. Några längder ger 1737, men 25 april
+2 CONC  1735 står i de senare längderna på s. 202. Samma gård och familj stärker identiteten.
+1 SOUR @S95@
+1 SOUR @S57@
+1 SOUR @S56@
+1 SOUR @S59@
+1 SOUR @S60@
+1 SOUR @S22@
+0 @I21@ INDI
+1 NAME Ingerd /Nilsdotter/
+2 GIVN Ingerd
+2 SURN Nilsdotter
+1 SEX F
+1 BIRT
+2 DATE ABT 1737
+1 DEAT
+2 DATE 1793
+1 FAMS @F10@
+1 NOTE Eriks mor i Ingebyfjön 1764. Husförhören pekar mot Spelnäs och födelseår 1737. Där finns en piga Ingerd 1737 hos Nils Jönsson och
+2 CONC  Kerstin Elofsdotter. Den strukna raden i nästa längd har årtalet 1734, som stämmer med parets dotter i dopboken. En Nils Jönsson
+2 CONC  var fadder 1764. Identiteten är sannolik.
+1 SOUR @S56@
+1 SOUR @S57@
+1 SOUR @S59@
+1 SOUR @S60@
+1 SOUR @S96@
+1 SOUR @S97@
+1 SOUR @S98@
+1 SOUR @S99@
+1 SOUR @S100@
+0 @I22@ INDI
+1 NAME Per /Svensson/
+2 GIVN Per
+2 SURN Svensson
+1 SEX M
+1 BIRT
+2 DATE ABT 1738
+2 SOUR @S101@
+1 FAMC @F22@
+1 FAMS @F11@
+1 NOTE Sonen Per med födelseår 1738 står hos Sven och Ingeborg i Tosseberg. Den 5 november 1758 vigdes han med Maria Persdotter i samma
+2 CONC  by. Hos änkan Ingeborg Jonsdotter står paret sedan med bland andra dottern Kersti, som flyttade till Ingebyfjön.
+1 SOUR @S101@
+1 SOUR @S102@
+1 SOUR @S103@
+1 SOUR @S104@
+1 SOUR @S105@
+1 SOUR @S62@
+1 SOUR @S63@
+1 SOUR @S61@
+1 SOUR @S106@
+1 SOUR @S58@
+1 SOUR @S59@
+0 @I23@ INDI
+1 NAME Maria /Persdotter/
+2 GIVN Maria
+2 SURN Persdotter
+1 SEX F
+1 BIRT
+2 DATE ABT 1740
+2 SOUR @S105@
+1 FAMS @F11@
+1 NOTE Från Tosseberg vid vigseln med Per Svensson den 5 november 1758. Maken och dottern Kersti finns i hushållet hos änkan Ingeborg. En
+2 CONC  Maria född i byn den 16 december 1740 har fadern Per Eriksson. Moderns efternamn är svårläst. En obruten kedja till bruden 1758
+2 CONC  saknas. Det tidiga husförhöret på s. 170 ser ut att ge Eriksdotter. Vigseln och flera senare husförhör ger Persdotter.
+1 SOUR @S104@
+1 SOUR @S103@
+1 SOUR @S105@
+1 SOUR @S62@
+1 SOUR @S63@
+1 SOUR @S61@
+1 SOUR @S106@
+1 SOUR @S59@
+1 SOUR @S107@
+0 @I26@ INDI
+1 NAME Jacob /Hasselroth/
+2 GIVN Jacob
+2 SURN Hasselroth
+1 SEX M
+1 BIRT
+2 DATE 10 JUL 1748
+2 PLAC Backen, Skållerud, Dalsland, Sverige
+2 SOUR @S108@
+1 DEAT
+2 DATE 16 JUN 1811
+1 FAMC @F26@
+1 FAMS @F13@
+1 NOTE Döpt den 12 juli i Backen i Skållerud. Notisen är svag. Faderns förnamn framgår vid Svens dop året innan. Gården och husförhörets
+2 CONC  årtal stöder identifieringen. Sågmästare vid dotterns dop. Vigdes med Cajsa Edner den 24 juni 1779. I dödboken står 63 år, trots
+2 CONC  att han dog strax före födelsedagen.
+1 SOUR @S108@
+1 SOUR @S109@
+1 SOUR @S110@
+1 SOUR @S111@
+1 SOUR @S68@
+1 SOUR @S112@
+0 @I27@ INDI
+1 NAME Cajsa /Edner/
+2 GIVN Cajsa
+2 SURN Edner
+1 SEX F
+1 FAMS @F13@
+1 NOTE Kom från Edsviken vid vigseln med Jacob Hasselroth den 24 juni 1779. Dottern Britta Stinas födelsebok och husförhören placerar
+2 CONC  familjen i Norra Backen. Cajsa har olika födelseår i längderna.
+1 SOUR @S110@
+1 SOUR @S111@
+1 SOUR @S69@
+1 SOUR @S68@
+0 @I28@ INDI
+1 NAME Börje /Olofsson/
+2 GIVN Börje
+2 SURN Olofsson
+1 SEX M
+1 BIRT
+2 DATE ABT 1731
+1 DEAT
+2 DATE 19 JAN 1806
+1 FAMS @F14@
+1 NOTE Även skriven Börje Olsson. Fadern i Dalen med sonen Lars i flera husförhör. Tösse står som ursprung. Han dog som änkling, 75 år
+2 CONC  gammal, och begravdes den 9 februari 1806.
+1 SOUR @S72@
+1 SOUR @S71@
+1 SOUR @S73@
+1 SOUR @S113@
+0 @I29@ INDI
+1 NAME Maret /Svensdotter/
+2 GIVN Maret
+2 SURN Svensdotter
+1 SEX F
+1 BIRT
+2 DATE ABT 1742
+1 DEAT
+2 DATE 26 AUG 1805
+1 FAMS @F14@
+1 NOTE Lars mor i Dalen, även kallad Marget. Hon dog vid 63 års ålder och begravdes den 1 september. Dödbokens datum väger tyngre än den
+2 CONC  svårlästa anteckningen i husförhöret.
+1 SOUR @S72@
+1 SOUR @S71@
+1 SOUR @S113@
+0 @I30@ INDI
+1 NAME Abraham //
+2 GIVN Abraham
+1 SEX M
+1 BIRT
+2 DATE ABT 1761
+1 FAMS @F15@
+1 NOTE Galthögen, Laxarby. Fadern Abraham står i Ingrids födelsebok. Efternamnet liknar Tomeson, med oklar första bokstav. I husförhöret
+2 CONC  står Person. Gård, hustruns namn och dotterns födelseår förenar posterna. Faderns efternamn är fortfarande öppet.
+1 SOUR @S76@
+1 SOUR @S77@
+1 SOUR @S80@
+1 SOUR @S82@
+0 @I31@ INDI
+1 NAME Annika /Gunnarsdotter/
+2 GIVN Annika
+2 SURN Gunnarsdotter
+1 SEX F
+1 BIRT
+2 DATE ABT 1764
+1 FAMS @F15@
+1 NOTE Moderns förnamn är rättat till Annika i Ingrids födelsebok. Hon står i Galthögen hos Abraham och dottern Ingeri. Senare återfinns
+2 CONC  hon som svärmor i Lars Börjessons och Ingrids hushåll i Nästorp.
+1 SOUR @S76@
+1 SOUR @S77@
+1 SOUR @S80@
+1 SOUR @S40@
+1 SOUR @S82@
+0 @I32@ INDI
+1 NAME Johan /Olofsson/
+2 GIVN Johan
+2 SURN Olofsson
+1 SEX M
+1 DEAT
+2 DATE 3 NOV 1769
+2 SOUR @S114@
+1 FAMS @F16@
+1 NOTE Fadern i Löfåsen vid Pärs födelse 1729. Föräldraparet står även vid barnens dop 1712, 1715, 1732 och 1737. Vigseln den 12 november
+2 CONC  1711 avser sannolikt samma par. Ransby och Ransbytorp återkommer bland faddrarnas hemorter. Husförhöret anger 1666, men åldern 111
+2 CONC  år vid döden ger ett annat år. Båda är osäkra. Dödsdagen stämmer i två böcker.
+1 SOUR @S83@
+1 SOUR @S84@
+1 SOUR @S85@
+1 SOUR @S115@
+1 SOUR @S116@
+1 SOUR @S117@
+1 SOUR @S118@
+1 SOUR @S119@
+1 SOUR @S114@
+0 @I33@ INDI
+1 NAME Karin /Persdotter/
+2 GIVN Karin
+2 SURN Persdotter
+1 SEX F
+1 BIRT
+2 DATE ABT 1686
+2 SOUR @S118@
+1 FAMS @F16@
+1 NOTE Karin eller Kari. Hennes patronymikon är svårläst 1729. Ingegerds, Margetas och Lars födelsenotiser med samma far och gård ger
+2 CONC  läsningen Persdotter. Vid den troliga vigseln 1711 kom hon från Ransbytorp. Husförhöret anger 1686. Sonen Olofs födelsedag den 8
+2 CONC  augusti 1712 stämmer med dopboken. Två Karin Persdotter från Ransbytorp gifte sig på samma sida 1711.
+1 SOUR @S83@
+1 SOUR @S84@
+1 SOUR @S85@
+1 SOUR @S116@
+1 SOUR @S117@
+1 SOUR @S118@
+1 SOUR @S115@
+0 @I34@ INDI
+1 NAME Måns /Jönsson/
+2 GIVN Måns
+2 SURN Jönsson
+1 SEX M
+1 BIRT
+2 DATE ABT 1701
+2 SOUR @S49@
+1 DEAT
+2 DATE 29 JUN 1785
+2 SOUR @S120@
+1 FAMS @F17@
+1 NOTE Vigseln med Lisken den 30 december 1725 anger Solberg. Senare husförhör ger 1701 i stället för 1704. Måns avled den 29 juni 1785,
+2 CONC  uppgiven ålder 84 år, begravd den 3 juli. Dopet i slutet av 1701 anger Jöns i Solberg. Simons dop och ett referat från vårtinget
+2 CONC  1739 talar för att de var bröder.
+1 SOUR @S121@
+1 SOUR @S88@
+1 SOUR @S87@
+1 SOUR @S48@
+1 SOUR @S49@
+1 SOUR @S120@
+1 SOUR @S122@
+1 SOUR @S123@
+1 SOUR @S124@
+0 @I35@ INDI
+1 NAME Lisken /Ernstsdotter/
+2 GIVN Lisken
+2 SURN Ernstsdotter
+1 SEX F
+1 BIRT
+2 DATE ABT 1706
+2 SOUR @S125@
+1 CHR
+2 DATE 6 JAN 1706
+2 PLAC Öjenäs, Lysvik, Värmland, Sverige
+2 SOUR @S125@
+1 FAMC @F35@
+1 FAMS @F17@
+1 NOTE Lisken i Öjenäs vigdes med Måns i Solberg den 30 december 1725. Den 6 januari 1706 döptes en Lisken med fadern Ernst i samma by.
+2 CONC  Vigselorten och faddern Erik Ernstsson 1735 väger tyngre än husförhörets 1708. Ernst Nilsson kan identifieras 1703 och 1709.
+2 CONC  Modern Marit namnges vid Eriks födelse men saknas i Liskens egen dopnotis.
+1 SOUR @S121@
+1 SOUR @S125@
+1 SOUR @S126@
+1 SOUR @S127@
+1 SOUR @S128@
+1 SOUR @S88@
+1 SOUR @S85@
+1 SOUR @S89@
+1 SOUR @S87@
+1 SOUR @S129@
+0 @I36@ INDI
+1 NAME Nils /Eriksson/
+2 GIVN Nils
+2 SURN Eriksson
+1 SEX M
+1 BIRT
+2 DATE ABT 1719
+2 SOUR @S91@
+1 DEAT
+2 DATE 27 DEC 1774
+2 SOUR @S130@
+1 FAMS @F18@
+1 NOTE Drängen Nils Ersson från Högforsen gifte sig den 15 mars 1742 med änkan Kerstin Andersdotter i Tosseberg. Sonen Pär står i
+2 CONC  hushållet före och efter sitt gifte. Nils dog som änkling den 27 december 1774 och begravdes den 1 januari 1775. Längdernas 1719
+2 CONC  avviker från dödbokens 53 år och 6 månader. Föräldrar i Högforsen är ännu inte styrkta.
+1 SOUR @S131@
+1 SOUR @S132@
+1 SOUR @S91@
+1 SOUR @S92@
+1 SOUR @S93@
+1 SOUR @S94@
+1 SOUR @S54@
+1 SOUR @S52@
+1 SOUR @S130@
+0 @I37@ INDI
+1 NAME Kerstin /Andersdotter/
+2 GIVN Kerstin
+2 SURN Andersdotter
+1 SEX F
+1 BIRT
+2 DATE ABT 1720
+2 SOUR @S91@
+1 DEAT
+2 DATE 20 JUL 1770
+2 SOUR @S133@
+1 FAMS @F18@
+1 NOTE Hustru till Nils Ersson och mor till Pär. Dödboken upptar gifta Christin Andersdotter i Tosseberg den 20 juli 1770, begravd den 22
+2 CONC  juli, 54 år gammal. Husförhöret har 1720 och dödsåret 1770. Den 26 december 1736 vigdes en Kerstin Andersdotter från Gullsby med
+2 CONC  Per Eriksson i Tosseberg. Hon är troligen änkan vid vigseln 1742. Barnet fött i Gullsby 1717 passar både namn och by. Sambandet är
+2 CONC  indirekt.
+1 SOUR @S131@
+1 SOUR @S93@
+1 SOUR @S94@
+1 SOUR @S54@
+1 SOUR @S133@
+1 SOUR @S134@
+1 SOUR @S135@
+1 SOUR @S136@
+0 @I40@ INDI
+1 NAME Olof /Eriksson/
+2 GIVN Olof
+2 SURN Eriksson
+1 SEX M
+1 BIRT
+2 DATE ABT 1709
+2 SOUR @S137@
+1 DEAT
+2 DATE 4 JUN 1775
+2 SOUR @S57@
+1 FAMC @F40@
+1 FAMS @F20@
+1 NOTE Olof står som son hos Erik Nilsson i Ingebyfjön. Fadern följer med till familjen med hustrun Ingeborg och barnen. Vigseln den 28
+2 CONC  december 1732 och Pärs födelsenotis ger namnet Eriksson. I byn fanns även Olof Elofsson med hustru Ingeborg. Det parets son Per
+2 CONC  var född omkring 1748. Dödsdagen för Olof Ersson kommer från husförhöret.
+1 SOUR @S138@
+1 SOUR @S139@
+1 SOUR @S140@
+1 SOUR @S141@
+1 SOUR @S95@
+1 SOUR @S137@
+1 SOUR @S57@
+0 @I41@ INDI
+1 NAME Ingeborg /Eriksdotter/
+2 GIVN Ingeborg
+2 SURN Eriksdotter
+1 SEX F
+1 BIRT
+2 DATE ABT 1708
+2 SOUR @S57@
+1 FAMS @F20@
+1 NOTE Vigseln den 28 december 1732 anger Röberg. Ingeborg Eriksdotter står med Olof Eriksson vid Pärs födelse 1735 i Ingebyfjön.
+2 CONC  Husförhören varierar mellan 1707 och 1708. Brudens hemvist räcker inte för att avgöra födelseorten.
+1 SOUR @S141@
+1 SOUR @S95@
+1 SOUR @S137@
+1 SOUR @S57@
+0 @I44@ INDI
+1 NAME Sven /Svensson/
+2 GIVN Sven
+2 SURN Svensson
+1 SEX M
+1 BIRT
+2 DATE ABT 1707
+2 SOUR @S101@
+1 FAMS @F22@
+1 NOTE Sven Svensson och hustru Ingeborg står tillsammans med sonen Pär, född omkring 1738. De båda tidiga uppslagen anger samma barn.
+2 CONC  Nästa längd för in sonens hustru. Ingeborg står sedan som änka med paret och deras barn. Födelseåret är hämtat ur husförhören.
+1 SOUR @S101@
+1 SOUR @S102@
+1 SOUR @S103@
+1 SOUR @S105@
+1 SOUR @S62@
+0 @I45@ INDI
+1 NAME Ingeborg /Jonsdotter/
+2 GIVN Ingeborg
+2 SURN Jonsdotter
+1 SEX F
+1 BIRT
+2 DATE ABT 1707
+2 SOUR @S105@
+1 FAMS @F22@
+1 NOTE Hustru Ingeborg hos Sven med sonen Per 1738. Som änka står Ingeborg Jonsdotter med samma födelseår hos sonen Per Svensson och hans
+2 CONC  hustru Maria Persdotter. Barnbarnet Kersti har födelseår 1764.
+1 SOUR @S101@
+1 SOUR @S102@
+1 SOUR @S103@
+1 SOUR @S105@
+1 SOUR @S62@
+0 @I52@ INDI
+1 NAME Jonas /Hasselroth/
+2 GIVN Jonas
+2 SURN Hasselroth
+1 SEX M
+1 BIRT
+2 DATE 1707
+2 SOUR @S142@
+1 DEAT
+2 DATE 20 MAY 1775
+2 SOUR @S142@
+2 NOTE Enligt herdaminne.
+1 FAMC @F52@
+1 FAMS @F26@
+1 NOTE Studenten Jonas räknas vid arvskiftet till Lars Hasselroths och Maria Eks gemensamma barn. Han står med modern och bröderna i
+2 CONC  Backen och senare som komminister med hustru Jongberg. Anrep uppger födelse den 4 augusti 1707. Hammarin anger dödsdagen den 20
+2 CONC  maj 1775. Begravningen den 25 maj finns i kyrkboken. Örs prästförteckning kallar honom Jonas Laurentii Hasselrot. Båda föräldrarna
+2 CONC  namnges. Äktenskapet med Jongberg anges där till 1743.
+1 SOUR @S143@
+1 SOUR @S144@
+1 SOUR @S145@
+1 SOUR @S146@
+1 SOUR @S108@
+1 SOUR @S109@
+1 SOUR @S147@
+1 SOUR @S142@
+1 SOUR @S148@
+1 SOUR @S149@
+1 SOUR @S150@
+0 @I53@ INDI
+1 NAME Engel /Jongberg/
+2 GIVN Engel
+2 SURN Jongberg
+1 SEX F
+1 FAMS @F26@
+1 NOTE Engel i sönernas dopnotiser, Ingjerd i herdaminnet. I Upperud finns Ingierd i Jongbergs hushåll. Senare står hustru Jongberg med
+2 CONC  komminister Hasselroth. Uppgiften om en bruksbokhållardotter passar hushållet, men bokhållarens förnamn kan inte avgöras här. I
+2 CONC  Örs prästförteckning står ett rättat förnamn som ser ut att bli Ingegerd, med uppgiften bruksbokhållardotter och årtalet 1743.
+1 SOUR @S108@
+1 SOUR @S109@
+1 SOUR @S151@
+1 SOUR @S146@
+1 SOUR @S152@
+1 SOUR @S142@
+1 SOUR @S148@
+1 SOUR @S149@
+0 @I70@ INDI
+1 NAME Ernst /Nilsson/
+2 GIVN Ernst
+2 SURN Nilsson
+1 SEX M
+1 FAMS @F35@
+1 NOTE Namnet Ernst Nilsson anges i Öjenäs vid Nils dop 1703 och vid Eriks födelse 1709. Mellan dem döps Ernsts dotter Lisken. Hennes
+2 CONC  vigsel bekräftar Öjenäs och Erik Ernstsson därifrån var fadder åt hennes dotter Marit. Enligt ett referat var Ernst död vid
+2 CONC  vårtinget 1741.
+1 SOUR @S125@
+1 SOUR @S121@
+1 SOUR @S126@
+1 SOUR @S127@
+1 SOUR @S128@
+1 SOUR @S88@
+1 SOUR @S153@
+0 @I80@ INDI
+1 NAME Erik /Nilsson/
+2 GIVN Erik
+2 SURN Nilsson
+1 SEX M
+1 BIRT
+2 DATE 1681
+2 SOUR @S154@
+1 DEAT
+2 DATE 18 MAR 1751
+2 SOUR @S155@
+1 FAMS @F40@
+1 NOTE Erik Nilsson i Ingebyfjön står i barnlängden den 22 maj 1681. Exakt födelsedag är okänd. Han vigdes 1705 och kan följas med sonen
+2 CONC  Olof och sedan med sonsonen Per. Året 1681 står också i husförhöret. Erik dog den 18 mars 1751, 70 år gammal, och begravdes den 24
+2 CONC  mars.
+1 SOUR @S154@
+1 SOUR @S156@
+1 SOUR @S138@
+1 SOUR @S139@
+1 SOUR @S140@
+1 SOUR @S137@
+1 SOUR @S155@
+0 @I104@ INDI
+1 NAME Lars /Hasselroth/
+2 GIVN Lars
+2 SURN Hasselroth
+1 SEX M
+1 BIRT
+2 DATE 1672
+2 SOUR @S157@
+2 NOTE Enligt anrep.
+1 DEAT
+2 DATE 18 DEC 1736
+2 SOUR @S143@
+1 FAMS @F52@
+1 NOTE Häradsskrivare på Dal. Dödsdagen och sonen Jonas framgår av arvskiftet i Backen. Där stavas namnet Hesselroth. Anrep ger födelseår
+2 CONC  1672, föräldrar och vigsel på Hällan i Ör den 14 oktober 1704. Dessa äldre uppgifter kommer från litteraturen. Örs senare
+2 CONC  prästförteckning kallar honom Lars Torstensson Hasselrot både hos sonen Jonas och vid uppgiften om Maria Eks första äktenskap.
+1 SOUR @S143@
+1 SOUR @S144@
+1 SOUR @S145@
+1 SOUR @S157@
+1 SOUR @S158@
+1 SOUR @S159@
+1 SOUR @S160@
+1 SOUR @S149@
+1 SOUR @S161@
+0 @I105@ INDI
+1 NAME Maria /Ek/
+2 GIVN Maria
+2 SURN Ek
+1 SEX F
+1 BIRT
+2 DATE 1679
+2 SOUR @S157@
+2 NOTE Enligt anrep.
+1 DEAT
+2 DATE 29 JUN 1755
+2 SOUR @S157@
+2 NOTE Enligt anrep.
+1 FAMS @F52@
+1 NOTE Maria Eek vigdes 1699 i Ör med Lars Dahllund. Arvskiftet 1737 skiljer deras son Andreas från barnen i hennes andra gifte med Lars
+2 CONC  Hasselroth, däribland Jonas. Livsdata och fadern kommer från Anrep. Sara Gyllenspetz förs inte in som mor. Två verk daterar hennes
+2 CONC  vigsel med Ek till 1687, åtta år efter Marias uppgivna födelse. I prästförteckningen kallas hon Maria Larsdotter Ek. Där framgår
+2 CONC  också omgiftet med Lars Torstensson.
+1 SOUR @S143@
+1 SOUR @S144@
+1 SOUR @S162@
+1 SOUR @S145@
+1 SOUR @S157@
+1 SOUR @S163@
+1 SOUR @S164@
+1 SOUR @S149@
+1 SOUR @S161@
+0 @F1@ FAM
+1 HUSB @I2@
+1 WIFE @I3@
+1 MARR
+2 DATE OCT 1870
+2 SOUR @S8@
+2 NOTE Både 23 och 24 oktober förekommer i handlingarna.
+2 SOUR @S1@
+1 CHIL @I1@
+1 SOUR @S1@
+0 @F2@ FAM
+1 HUSB @I4@
+1 WIFE @I5@
+1 MARR
+2 DATE 26 DEC 1820
+2 SOUR @S18@
+1 CHIL @I2@
+1 SOUR @S4@
+0 @F3@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 MARR
+2 DATE 26 DEC 1842
+2 SOUR @S36@
+1 CHIL @I3@
+1 SOUR @S9@
+0 @F4@ FAM
+1 HUSB @I8@
+1 WIFE @I9@
+1 MARR
+2 DATE 26 DEC 1786
+2 SOUR @S50@
+1 CHIL @I4@
+1 SOUR @S16@
+0 @F5@ FAM
+1 HUSB @I10@
+1 WIFE @I11@
+1 MARR
+2 DATE 26 DEC 1784
+2 SOUR @S58@
+1 CHIL @I5@
+1 SOUR @S21@
+0 @F6@ FAM
+1 HUSB @I12@
+1 WIFE @I13@
+1 MARR
+2 DATE 15 OCT 1807
+2 SOUR @S66@
+1 CHIL @I6@
+1 SOUR @S27@
+0 @F7@ FAM
+1 HUSB @I14@
+1 WIFE @I15@
+1 MARR
+2 DATE 25 MAR 1811
+2 SOUR @S74@
+1 CHIL @I7@
+1 SOUR @S39@
+0 @F8@ FAM
+1 HUSB @I16@
+1 WIFE @I17@
+1 MARR
+2 DATE DEC 1753
+2 SOUR @S86@
+1 CHIL @I8@
+1 SOUR @S47@
+0 @F9@ FAM
+1 HUSB @I18@
+1 CHIL @I9@
+1 SOUR @S52@
+0 @F10@ FAM
+1 HUSB @I20@
+1 WIFE @I21@
+1 CHIL @I10@
+1 SOUR @S56@
+0 @F11@ FAM
+1 HUSB @I22@
+1 WIFE @I23@
+1 CHIL @I11@
+1 SOUR @S61@
+0 @F13@ FAM
+1 HUSB @I26@
+1 WIFE @I27@
+1 MARR
+2 DATE 24 JUN 1779
+2 SOUR @S110@
+1 CHIL @I13@
+1 SOUR @S68@
+0 @F14@ FAM
+1 HUSB @I28@
+1 WIFE @I29@
+1 CHIL @I14@
+1 SOUR @S71@
+0 @F15@ FAM
+1 HUSB @I30@
+1 WIFE @I31@
+1 CHIL @I15@
+1 SOUR @S76@
+0 @F16@ FAM
+1 HUSB @I32@
+1 WIFE @I33@
+1 CHIL @I16@
+1 SOUR @S83@
+0 @F17@ FAM
+1 HUSB @I34@
+1 WIFE @I35@
+1 MARR
+2 DATE 30 DEC 1725
+2 SOUR @S121@
+1 CHIL @I17@
+1 SOUR @S88@
+0 @F18@ FAM
+1 HUSB @I36@
+1 WIFE @I37@
+1 MARR
+2 DATE 15 MAR 1742
+2 SOUR @S131@
+1 CHIL @I18@
+1 SOUR @S93@
+1 SOUR @S94@
+1 SOUR @S54@
+0 @F20@ FAM
+1 HUSB @I40@
+1 WIFE @I41@
+1 MARR
+2 DATE 28 DEC 1732
+2 SOUR @S141@
+1 CHIL @I20@
+1 SOUR @S95@
+0 @F22@ FAM
+1 HUSB @I44@
+1 WIFE @I45@
+1 MARR
+2 DATE 5 NOV 1758
+2 SOUR @S104@
+1 CHIL @I22@
+1 SOUR @S101@
+1 SOUR @S105@
+1 SOUR @S62@
+0 @F26@ FAM
+1 HUSB @I52@
+1 WIFE @I53@
+1 CHIL @I26@
+1 SOUR @S108@
+0 @F35@ FAM
+1 HUSB @I70@
+1 CHIL @I35@
+1 SOUR @S125@
+1 SOUR @S121@
+1 SOUR @S127@
+0 @F40@ FAM
+1 HUSB @I80@
+1 CHIL @I40@
+1 SOUR @S138@
+1 SOUR @S140@
+1 SOUR @S137@
+0 @F52@ FAM
+1 HUSB @I104@
+1 WIFE @I105@
+1 CHIL @I52@
+1 SOUR @S143@
+1 SOUR @S144@
+1 SOUR @S145@
+0 @S1@ SOUR
+1 TITL Riksarkivet, Adolf Fredrik C I a/9 s. 57 nr 436
+1 NOTE https://sok.riksarkivet.se/bildvisning/00028277_00490
+0 @S2@ SOUR
+1 TITL Riksarkivet, Hedvig Eleonora B I a/29 s. 122 nr 2328
+1 NOTE https://sok.riksarkivet.se/bildvisning/00012056_00124
+0 @S3@ SOUR
+1 TITL Riksarkivet, Stockholm 1890, rote 11 s. 133
+1 NOTE https://sok.riksarkivet.se/bildvisning/A0056800_00714
+0 @S4@ SOUR
+1 TITL Riksarkivet, Sunne C/9 s. 550 nr 134
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039016_00285
+0 @S5@ SOUR
+1 TITL Riksarkivet, Sunne A I/37 s. 294
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038963_00311
+0 @S6@ SOUR
+1 TITL Riksarkivet, Sunne A I/58 s. 1324
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038984_00121
+0 @S7@ SOUR
+1 TITL Riksarkivet, Adolf Fredrik B I a/9 s. 126 nr 986
+1 NOTE https://sok.riksarkivet.se/bildvisning/00027970_00130
+0 @S8@ SOUR
+1 TITL Riksarkivet, Adolf Fredrik E I/4 s. 378 nr 94
+1 NOTE https://sok.riksarkivet.se/bildvisning/00028340_00192
+0 @S9@ SOUR
+1 TITL Riksarkivet, Fröskog C/5 s. 134 nr 11
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045660_00079
+0 @S10@ SOUR
+1 TITL Riksarkivet, Fröskog A I/9 s. 101
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045643_00116
+0 @S11@ SOUR
+1 TITL Riksarkivet, Fröskog A I/13 s. 178
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045647_00184
+0 @S12@ SOUR
+1 TITL Riksarkivet, Fröskog B/3, utflyttade 1864 nr 9
+1 NOTE https://sok.riksarkivet.se/bildvisning/A0022031_00015
+0 @S13@ SOUR
+1 TITL Riksarkivet, Fröskog C/5 s. 146 nr 35
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045660_00084
+0 @S14@ SOUR
+1 TITL Riksarkivet, Fröskog C/6 s. 49
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045661_00033
+0 @S15@ SOUR
+1 TITL Riksarkivet, Stockholm 1915, Linnégatan 50
+1 NOTE https://sok.riksarkivet.se/bildvisning/A0059547_00262
+0 @S16@ SOUR
+1 TITL Riksarkivet, Sunne C/7 s. 352 nr 128
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039014_00192
+0 @S17@ SOUR
+1 TITL Riksarkivet, Sunne A I/19 s. 219
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038945_00233
+0 @S18@ SOUR
+1 TITL Riksarkivet, Sunne C/9 s. 4 nr 42
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039016_00012
+0 @S19@ SOUR
+1 TITL Riksarkivet, Sunne A I/31 s. 318
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038957_00324
+0 @S20@ SOUR
+1 TITL Riksarkivet, Sunne A I/44 s. 51
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038970_00061
+0 @S21@ SOUR
+1 TITL Riksarkivet, Sunne A I/29 s. 219
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038955_00253
+0 @S22@ SOUR
+1 TITL Riksarkivet, Sunne A I/21 s. 202
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038947_00221
+0 @S23@ SOUR
+1 TITL Riksarkivet, Sunne A I/29 s. 218
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038955_00252
+0 @S24@ SOUR
+1 TITL Riksarkivet, Sunne A I/29 s. 267
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038955_00303
+0 @S25@ SOUR
+1 TITL Riksarkivet, Sunne C/8 s. 178–179
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039015_00101
+0 @S26@ SOUR
+1 TITL Riksarkivet, Sunne C/8 s. 160 nr 168
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039015_00092
+0 @S27@ SOUR
+1 TITL Riksarkivet, Holm C/5 s. 117
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0044434_00072
+0 @S28@ SOUR
+1 TITL Riksarkivet, Skållerud A I/6 s. 13
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045941_00024
+0 @S29@ SOUR
+1 TITL Riksarkivet, Holm A I/10 s. 6
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0044416_00019
+0 @S30@ SOUR
+1 TITL Riksarkivet, Holm A I/10 s. 36
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0044416_00051
+0 @S31@ SOUR
+1 TITL Riksarkivet, Grinstad A I/16 s. 140
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043778_00151
+0 @S32@ SOUR
+1 TITL Riksarkivet, Bolstad A I/11 s. 187
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043075_00207
+0 @S33@ SOUR
+1 TITL Riksarkivet, Skållerud A I/8 s. 19
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045943_00030
+0 @S34@ SOUR
+1 TITL Riksarkivet, Skållerud B/1 bild 57 nr 14
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045955_00057
+0 @S35@ SOUR
+1 TITL Riksarkivet, Fröskog B/2, inflyttade 1841 nr 12
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045656_00022
+0 @S36@ SOUR
+1 TITL Riksarkivet, Fröskog C/5 s. 242 nr 9
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045660_00132
+0 @S37@ SOUR
+1 TITL Riksarkivet, Fröskog A I/16 s. 51
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045650_00056
+0 @S38@ SOUR
+1 TITL Riksarkivet, Fröskog F/2 bild 41 nr 7
+1 NOTE https://sok.riksarkivet.se/bildvisning/A0019626_00041
+0 @S39@ SOUR
+1 TITL Riksarkivet, Edsleskog C/1 bild 57
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043512_00057
+0 @S40@ SOUR
+1 TITL Riksarkivet, Edsleskog A I/8 s. 80
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043494_00093
+0 @S41@ SOUR
+1 TITL Riksarkivet, Tösse med Tydje A I/11 s. 96
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0046104_00106
+0 @S42@ SOUR
+1 TITL Riksarkivet, Edsleskog B/1 bild 71 nr 29
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043510_00071
+0 @S43@ SOUR
+1 TITL Riksarkivet, Edsleskog A I/12 s. 112
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043498_00125
+0 @S44@ SOUR
+1 TITL Riksarkivet, Edsleskog A I/13 s. 113
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043499_00136
+0 @S45@ SOUR
+1 TITL Riksarkivet, Edsleskog B/2 bild 13 nr 22
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043511_00013
+0 @S46@ SOUR
+1 TITL Riksarkivet, Fröskog B/2, inflyttade 1841 nr 29
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045656_00023
+0 @S47@ SOUR
+1 TITL Riksarkivet, Lysvik C/2 s. 171
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038153_00095
+0 @S48@ SOUR
+1 TITL Riksarkivet, Lysvik A I/2a s. 6
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038129_00017
+0 @S49@ SOUR
+1 TITL Riksarkivet, Lysvik A I/3 s. 11
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038131_00021
+0 @S50@ SOUR
+1 TITL Riksarkivet, Lysvik C/3 s. 192
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038154_00103
+0 @S51@ SOUR
+1 TITL Riksarkivet, Sunne A I/18 s. 213
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038944_00228
+0 @S52@ SOUR
+1 TITL Riksarkivet, Sunne A I/13 s. 175
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038939_00194
+0 @S53@ SOUR
+1 TITL Riksarkivet, Sunne C/6 s. 37 nr 18
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039013_00029
+0 @S54@ SOUR
+1 TITL Riksarkivet, Sunne A I/11 s. 193
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038937_00207
+0 @S55@ SOUR
+1 TITL Riksarkivet, Sunne A I/15 s. 206
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038941_00221
+0 @S56@ SOUR
+1 TITL Riksarkivet, Sunne C/6 s. 210 nr 38
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039013_00118
+0 @S57@ SOUR
+1 TITL Riksarkivet, Sunne A I/13 s. 162
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038939_00181
+0 @S58@ SOUR
+1 TITL Riksarkivet, Sunne C/7 s. 55 nr 34
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039014_00039
+0 @S59@ SOUR
+1 TITL Riksarkivet, Sunne A I/18 s. 193
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038944_00208
+0 @S60@ SOUR
+1 TITL Riksarkivet, Sunne A I/19 s. 202
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038945_00216
+0 @S61@ SOUR
+1 TITL Riksarkivet, Sunne A I/18 s. 216
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038944_00231
+0 @S62@ SOUR
+1 TITL Riksarkivet, Sunne A I/13 s. 177
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038939_00196
+0 @S63@ SOUR
+1 TITL Riksarkivet, Sunne A I/15 s. 209
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038941_00224
+0 @S64@ SOUR
+1 TITL Riksarkivet, Sunne A I/18 s. 214
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038944_00229
+0 @S65@ SOUR
+1 TITL Riksarkivet, Sunne A I/18 s. 208
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038944_00223
+0 @S66@ SOUR
+1 TITL Riksarkivet, Skållerud C/3 s. 214
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045958_00105
+0 @S67@ SOUR
+1 TITL Riksarkivet, Skållerud A I/5 s. 13
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045940_00024
+0 @S68@ SOUR
+1 TITL Riksarkivet, Skållerud C/3 s. 23 nr 19
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045958_00022
+0 @S69@ SOUR
+1 TITL Riksarkivet, Skållerud A I/3 s. 46
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045938_00057
+0 @S70@ SOUR
+1 TITL Riksarkivet, Skållerud C/3 s. 310
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045958_00142
+0 @S71@ SOUR
+1 TITL Riksarkivet, Edsleskog A I/4 s. 59
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043490_00065
+0 @S72@ SOUR
+1 TITL Riksarkivet, Edsleskog A I/2 bild 98
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043488_00098
+0 @S73@ SOUR
+1 TITL Riksarkivet, Edsleskog A I/6 s. 62
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043492_00073
+0 @S74@ SOUR
+1 TITL Riksarkivet, Edsleskog E/1 bild 19
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043513_00019
+0 @S75@ SOUR
+1 TITL Riksarkivet, Edsleskog A I/7 s. 82
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043493_00095
+0 @S76@ SOUR
+1 TITL Riksarkivet, Laxarby C/4 s. 8
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0044602_00013
+0 @S77@ SOUR
+1 TITL Riksarkivet, Laxarby A I/9 bild 69
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0044576_00069
+0 @S78@ SOUR
+1 TITL Riksarkivet, Laxarby B/1 bild 16
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0044597_00016
+0 @S79@ SOUR
+1 TITL Riksarkivet, Edsleskog B/1 bild 14
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043510_00014
+0 @S80@ SOUR
+1 TITL Riksarkivet, Edsleskog A I/5 s. 92
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043491_00105
+0 @S81@ SOUR
+1 TITL Riksarkivet, Edsleskog A I/5 s. 90
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043491_00103
+0 @S82@ SOUR
+1 TITL Riksarkivet, Edsleskog A I/9 s. 80
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043495_00091
+0 @S83@ SOUR
+1 TITL Riksarkivet, Lysvik C/2 s. 7
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038153_00013
+0 @S84@ SOUR
+1 TITL Riksarkivet, Lysvik C/2 s. 21
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038153_00020
+0 @S85@ SOUR
+1 TITL Riksarkivet, Lysvik C/2 s. 42–43
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038153_00031
+0 @S86@ SOUR
+1 TITL Riksarkivet, Lysvik C/2 s. 227
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038153_00123
+0 @S87@ SOUR
+1 TITL Riksarkivet, Lysvik A I/1 s. 5
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038128_00041
+0 @S88@ SOUR
+1 TITL Riksarkivet, Lysvik C/2 s. 33
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038153_00026
+0 @S89@ SOUR
+1 TITL Riksarkivet, Lysvik C/2 bild 48
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038153_00048
+0 @S90@ SOUR
+1 TITL Riksarkivet, Lysvik C/2 s. 246–247
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038153_00133
+0 @S91@ SOUR
+1 TITL Riksarkivet, Sunne A I/7 s. 159
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038933_00174
+0 @S92@ SOUR
+1 TITL Riksarkivet, Sunne A I/8 s. 225
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038934_00242
+0 @S93@ SOUR
+1 TITL Riksarkivet, Sunne A I/9 s. 168
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038935_00188
+0 @S94@ SOUR
+1 TITL Riksarkivet, Lysvik C/2 s. 121
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038153_00071
+0 @S95@ SOUR
+1 TITL Riksarkivet, Sunne C/3 s. 411 nr 33
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039010_00168
+0 @S96@ SOUR
+1 TITL Riksarkivet, Sunne C/3 s. 387 nr 3
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039010_00156
+0 @S97@ SOUR
+1 TITL Riksarkivet, Sunne A I/7 s. 177
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038933_00193
+0 @S98@ SOUR
+1 TITL Riksarkivet, Sunne A I/8 s. 248
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038934_00265
+0 @S99@ SOUR
+1 TITL Riksarkivet, Sunne A I/9 s. 197
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038935_00217
+0 @S100@ SOUR
+1 TITL Riksarkivet, Sunne A I/9 s. 185
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038935_00206
+0 @S101@ SOUR
+1 TITL Riksarkivet, Sunne A I/7 s. 161
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038933_00176
+0 @S102@ SOUR
+1 TITL Riksarkivet, Sunne A I/8 s. 227
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038934_00244
+0 @S103@ SOUR
+1 TITL Riksarkivet, Sunne A I/9 s. 170
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038935_00190
+0 @S104@ SOUR
+1 TITL Riksarkivet, Sunne C/5 s. 40 nr 27
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039012_00029
+0 @S105@ SOUR
+1 TITL Riksarkivet, Sunne A I/11 s. 195
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038937_00209
+0 @S106@ SOUR
+1 TITL Riksarkivet, Sunne A I/19 s. 222
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038945_00236
+0 @S107@ SOUR
+1 TITL Riksarkivet, Sunne C/4 s. 167 nr 97
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039011_00103
+0 @S108@ SOUR
+1 TITL Riksarkivet, Skållerud C/1 s. 58
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045956_00044
+0 @S109@ SOUR
+1 TITL Riksarkivet, Skållerud C/1 s. 56
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045956_00043
+0 @S110@ SOUR
+1 TITL Riksarkivet, Skållerud C/3 s. 202
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045958_00099
+0 @S111@ SOUR
+1 TITL Riksarkivet, Skållerud A I/2 s. 38
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045937_00051
+0 @S112@ SOUR
+1 TITL Riksarkivet, Skållerud C/3 s. 292
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045958_00135
+0 @S113@ SOUR
+1 TITL Riksarkivet, Edsleskog F/1 bild 16
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0043514_00016
+0 @S114@ SOUR
+1 TITL Riksarkivet, Lysvik C/3 bild 131
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038154_00131
+0 @S115@ SOUR
+1 TITL Riksarkivet, Lysvik C/1 s. 204
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038152_00116
+0 @S116@ SOUR
+1 TITL Riksarkivet, Lysvik C/1 s. 226
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038152_00127
+0 @S117@ SOUR
+1 TITL Riksarkivet, Lysvik C/1 s. 260
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038152_00144
+0 @S118@ SOUR
+1 TITL Riksarkivet, Lysvik A I/1 s. 1
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038128_00037
+0 @S119@ SOUR
+1 TITL Riksarkivet, Lysvik A I/2a s. 1
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038129_00012
+0 @S120@ SOUR
+1 TITL Riksarkivet, Lysvik C/3 bild 149
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038154_00149
+0 @S121@ SOUR
+1 TITL Riksarkivet, Lysvik C/2 s. 207
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038153_00113
+0 @S122@ SOUR
+1 TITL Riksarkivet, Lysvik C/1 s. 148
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038152_00087
+0 @S123@ SOUR
+1 TITL Riksarkivet, Lysvik C/1 s. 172
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038152_00099
+0 @S124@ SOUR
+1 TITL Referat av Fryksdals vårting 1739 § 85
+1 NOTE https://www.guggez.se/pdd007ea6.html
+0 @S125@ SOUR
+1 TITL Riksarkivet, Lysvik C/1 s. 160
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038152_00093
+0 @S126@ SOUR
+1 TITL Riksarkivet, Lysvik C/1 s. 251
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038152_00139
+0 @S127@ SOUR
+1 TITL Riksarkivet, Lysvik C/1 s. 151
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038152_00088
+0 @S128@ SOUR
+1 TITL Riksarkivet, Lysvik C/1 s. 178
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038152_00102
+0 @S129@ SOUR
+1 TITL Riksarkivet, Lysvik C/3 bild 128
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038154_00128
+0 @S130@ SOUR
+1 TITL Riksarkivet, Sunne C/7 s. 465 nr 1
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039014_00248
+0 @S131@ SOUR
+1 TITL Riksarkivet, Sunne C/4 s. 31 nr 5
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039011_00026
+0 @S132@ SOUR
+1 TITL Riksarkivet, Sunne A I/5 s. 32
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038931_00039
+0 @S133@ SOUR
+1 TITL Riksarkivet, Sunne C/6 s. 536, juli 1770
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039013_00284
+0 @S134@ SOUR
+1 TITL Riksarkivet, Sunne C/3 s. 49 nr 16
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039010_00034
+0 @S135@ SOUR
+1 TITL Riksarkivet, Sunne C/4 s. 95 nr 24
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039011_00059
+0 @S136@ SOUR
+1 TITL Riksarkivet, Lysvik C/1 s. 41
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038152_00032
+0 @S137@ SOUR
+1 TITL Riksarkivet, Sunne A I/7 s. 171
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038933_00186
+0 @S138@ SOUR
+1 TITL Riksarkivet, Sunne A I/3 s. 29
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038929_00040
+0 @S139@ SOUR
+1 TITL Riksarkivet, Sunne A I/4 s. 29
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038930_00040
+0 @S140@ SOUR
+1 TITL Riksarkivet, Sunne A I/5 s. 36
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0038931_00043
+0 @S141@ SOUR
+1 TITL Riksarkivet, Sunne C/3 s. 32–33 nr 18 och 25
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039010_00026
+0 @S142@ SOUR
+1 TITL Hammarin, Carlstads Stifts Herdaminne III s. 81
+1 NOTE https://runeberg.org/carlstadsh/3/0081.html
+0 @S143@ SOUR
+1 TITL Riksarkivet, Nordals häradsrätt F II a/1 s. 25
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0101273_00021
+0 @S144@ SOUR
+1 TITL Riksarkivet, Nordals häradsrätt F II a/1 s. 36–37
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0101273_00027
+0 @S145@ SOUR
+1 TITL Riksarkivet, Skållerud A I/1 s. 8, Backen
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045936_00036
+0 @S146@ SOUR
+1 TITL Riksarkivet, Skållerud A I/1 bild 56
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045936_00056
+0 @S147@ SOUR
+1 TITL Riksarkivet, Skållerud C/2 s. 264
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045957_00139
+0 @S148@ SOUR
+1 TITL Anrep, Svenska Slägtboken I s. 178
+1 NOTE https://runeberg.org/svslagtbok/1-1/0190.html
+0 @S149@ SOUR
+1 TITL Riksarkivet, Ör C/1 s. 445 nr 20
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0047046_00206
+0 @S150@ SOUR
+1 TITL Riksarkivet, Ör C/1 s. 472 nr 14
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0047046_00218
+0 @S151@ SOUR
+1 TITL Riksarkivet, Skållerud A I/1 s. 1, Upperud
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045936_00032
+0 @S152@ SOUR
+1 TITL Riksarkivet, Skållerud A I/1 bild 57
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0045936_00057
+0 @S153@ SOUR
+1 TITL Referat av Fryksdals vårting 1741 § 68
+1 NOTE https://www.guggez.se/p6e526805.html
+0 @S154@ SOUR
+1 TITL Riksarkivet, Sunne C/1 s. 138 nr 32
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039008_00079
+0 @S155@ SOUR
+1 TITL Riksarkivet, Sunne C/5 s. 277 nr 29
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039012_00146
+0 @S156@ SOUR
+1 TITL Riksarkivet, Sunne C/1 s. 253 nr 12
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0039008_00137
+0 @S157@ SOUR
+1 TITL Anrep, Svenska Slägtboken I s. 177
+1 NOTE https://runeberg.org/svslagtbok/1-1/0189.html
+0 @S158@ SOUR
+1 TITL Anrep, Svenska Slägtboken I s. 171
+1 NOTE https://runeberg.org/svslagtbok/1-1/0183.html
+0 @S159@ SOUR
+1 TITL Anrep, Svenska Slägtboken I s. 172
+1 NOTE https://runeberg.org/svslagtbok/1-1/0184.html
+0 @S160@ SOUR
+1 TITL Ny svensk släktbok s. 24
+1 NOTE https://runeberg.org/nysvslbok/0030.html
+0 @S161@ SOUR
+1 TITL Riksarkivet, Ör C/1 s. 461 nr 2
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0047046_00213
+0 @S162@ SOUR
+1 TITL Riksarkivet, Ör C/1 s. 214
+1 NOTE https://sok.riksarkivet.se/bildvisning/C0047046_00115
+0 @S163@ SOUR
+1 TITL Värmlands regementes historia II, präster nr 24
+1 NOTE https://sv.wikisource.org/wiki/Sida%3AV%C3%A4rmlands_regementes_historia_II_Personalhistoria.pdf/293
+0 @S164@ SOUR
+1 TITL Elgenstierna III s. 341, Gyllenspetz
+1 NOTE https://runeberg.org/elgenst/3/0357.html
+0 TRLR

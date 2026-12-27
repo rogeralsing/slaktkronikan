@@ -35,13 +35,13 @@ Registret kompletterar [överlämningen](Westman-Codex-handoff.md). En person ha
 - [Gjert, Ole Joakim och Auduns DNA](KVALSVIK-DNA.md) · [Dopböckerna för Giske](ODD-GISKE.md) · [Knut Ingolf](KNUT-GISKE.md)
 - [Kromosomer och triangulerade segment](DNA-SEGMENT.md)
 - [Johan Emil Westmans antavla](WESTMAN-ANOR.md) · [Kyrkboksbilder](mormor-forskning/research/arkiv/westman-anor/README.md)
-- [Familjen Jansson i Fröskog och Stockholm](JANSSON-FAMILJEN.md)
+- [Carl Evald Janssons antavla](CARL-EVALD-ANOR.md) · [Familjen Jansson i Fröskog och Stockholm](JANSSON-FAMILJEN.md)
 - [Baardsens syskon och efterkommande](BAARDSEN-ATTLINGAR.md)
 - [Gemensam tidslinje](TIDSLINJE.md)
 - [Källregister](KÄLLOR.md)
 - [Forskningslogg](FORSKNINGSLOGG.md)
 
-**687 personakter** inklusive hänvisningar, oidentifierade uppslag och privata DNA-matchningar. Samma person kan förekomma under flera visningsnamn. [Källkontroll av släktavstånden](LEDKONTROLL.md).
+**751 personakter** inklusive hänvisningar, oidentifierade uppslag och privata DNA-matchningar. Samma person kan förekomma under flera visningsnamn. [Källkontroll av släktavstånden](LEDKONTROLL.md).
 
 ## Mormor och hennes närmaste
 
@@ -65,10 +65,10 @@ Registret kompletterar [överlämningen](Westman-Codex-handoff.md). En person ha
 | [Karl Evald Jansson (den äldre)](personer/karl-evald-jansson-aldre.md) | 1876-10-03 – 1939-02-21 | Separat identitet; möjlig biologisk far till Bertines barn. |
 | [Olof Jansson](personer/olof-jansson.md) | 1838-07-21 – 1894-01-31 | Far till Carl Evald Jansson. Timmerman och snickare i Stockholm. |
 | [Anna Sofia Jacobsdotter](personer/anna-sofia-jacobsdotter.md) | 1843-03-26 – okänt | Mor till Carl Evald Jansson. |
-| [Jacob Erson](personer/jacob-erson.md) | 1811 – okänt | Sågare i Fröskog. Far till Anna Sofia. |
-| [Stina Larsdotter](personer/stina-larsdotter.md) | 1818 – okänt | Mor till Anna Sofia och mormor till Carl Evald. |
-| [Kristina Jakobsson](personer/kristina-jakobsson.md) | 1856-11-19 – okänt | Strykerska. Sannolik syster till Anna Sofia. |
-| [Lars Gustaf Jakobsson](personer/lars-gustaf-jakobsson.md) | 1844-12-31 – möjligen 1915-02-10 | Arbetare. Sannolik bror till Anna Sofia. |
+| [Jacob Erson](personer/jacob-erson.md) | 1811-03-21 – 1878-02-20 | Sågare i Fröskog. Far till Anna Sofia. |
+| [Stina Larsdotter](personer/stina-larsdotter.md) | 1816-03-10 – okänt | Mor till Anna Sofia och mormor till Carl Evald. |
+| [Kristina Jakobsson](personer/kristina-jakobsson.md) | 1856-11-19 – okänt | Strykerska. Syster till Anna Sofia. |
+| [Lars Gustaf Jakobsson](personer/lars-gustaf-jakobsson.md) | 1844-12-31 – möjligen 1915-02-10 | Arbetare. Bror till Anna Sofia. |
 | [Olof Albert Jansson](personer/olof-albert-jansson.md) | 1871-07-05 – 1887-03-02 | Äldre bror till Carl Evald Jansson. |
 | [Carl Johan Jansson](personer/carl-johan-jansson.md) | 1873-07-26 – 1874-05-27 | Äldre bror till Carl Evald Jansson. |
 | [John Alfred Jansson](personer/john-alfred-jansson.md) | 1882-09-21 – 1893-03-25 | Yngre bror till Carl Evald Jansson. |
@@ -80,6 +80,77 @@ Registret kompletterar [överlämningen](Westman-Codex-handoff.md). En person ha
 | [Erik Jansson (uppgiven far; oidentifierad)](personer/erik-jansson-uppgiven.md) | Okänt | Namn i barnavårdsakten; inte en verifierad personidentitet. |
 | [Karl Gottfrid Teodor Ström](personer/karl-gottfrid-teodor-strom.md) | 1880-06-26 – okänt | Oberoende militärt spår till Johan Emils försvinnande. |
 | [Hedvig Andersson](personer/hedvig-andersson.md) | Okänt | Äldre Janssons tidigare hyresvärd eller hushållskontakt. |
+
+## Carl Evald Janssons äldre anor
+
+[Antavla med källkritik](CARL-EVALD-ANOR.md) · [Interaktivt träd](Släktkrönikan.html#slakttrad/aldre)
+
+| Person | Livsdata | Roll |
+|---|---|---|
+| [Jan Nilsson](personer/jan-nilsson-tosseberg.md) | 1787-11-19 – 1852-11-18 | Far till Olof Jansson. |
+| [Maria Ersdotter](personer/maria-ersdotter-ingebyfjon.md) | 1796-10-10 enligt husförhör – okänt | Mor till Olof Jansson. |
+| [Nils Persson](personer/nils-persson-solberg.md) | 1762-09-12 – okänt | Far till Jan Nilsson. |
+| [Maria Persdotter](personer/maria-persdotter-tosseberg-1766.md) | cirka 1766 – okänt | Mor till Jan Nilsson. |
+| [Erik Persson](personer/erik-persson-ingebyfjon.md) | 1764-02-15 – okänt | Far till Maria Ersdotter. |
+| [Kersti Persdotter](personer/kersti-persdotter-tosseberg.md) | cirka 1764 – okänt | Mor till Maria Ersdotter. |
+| [Erik Jacobsson](personer/erik-jacobsson-backen.md) | cirka 1780 – okänt | Far till Jacob Erson. |
+| [Britta Stina Hasselroth](personer/britta-stina-hasselroth.md) | 1782-12-27 – 1825-08-20 | Mor till Jacob Erson. |
+| [Lars Börjesson](personer/lars-borjesson-dalen.md) | 1780-05-21 enligt husförhör – okänt | Far till Stina Larsdotter. |
+| [Ingrid Abrahamsdotter](personer/ingrid-abrahamsdotter-galthogen.md) | 1787-02-10 – okänt | Mor till Stina Larsdotter. |
+| [Per Jansson](personer/per-jansson-solberg.md) | 1729-04-01 – okänt | Far till Nils Persson. |
+| [Marit Månsdotter](personer/marit-mansdotter-solberg.md) | 1735-03-30 – okänt | Mor till Nils Persson. |
+| [Per Nilsson](personer/per-nilsson-tosseberg.md) | cirka 1744 – okänt | Far till Maria Persdotter. |
+| [Margareta Svensdotter](personer/margareta-svensdotter-tosseberg.md) | cirka 1748 – okänt | Sannolik mor till Maria Persdotter. |
+| [Per Olofsson](personer/per-olofsson-ingebyfjon.md) | 1735-04-25 – okänt | Far till Erik Persson. |
+| [Ingerd Nilsdotter](personer/ingerd-nilsdotter-ingebyfjon.md) | cirka 1737 – 1793 | Mor till Erik Persson. |
+| [Per Svensson](personer/per-svensson-tosseberg.md) | cirka 1738 – okänt | Far till Kersti Persdotter. |
+| [Maria Persdotter](personer/maria-persdotter-tosseberg-1740.md) | cirka 1740 – okänt | Mor till Kersti Persdotter. |
+| [Jacob Hasselroth](personer/jacob-hasselroth-backen.md) | 1748-07-10 – 1811-06-16 | Far till Britta Stina Hasselroth. |
+| [Cajsa Edner](personer/cajsa-edner-backen.md) | okänt | Mor till Britta Stina Hasselroth. |
+| [Börje Olofsson](personer/borje-olofsson-dalen.md) | cirka 1731 – 1806-01-19 | Far till Lars Börjesson. |
+| [Maret Svensdotter](personer/maret-svensdotter-dalen.md) | cirka 1742 – 1805-08-26 | Mor till Lars Börjesson. |
+| [Abraham i Galthögen](personer/abraham-galthogen.md) | cirka 1761 – okänt | Far till Ingrid Abrahamsdotter. |
+| [Annika Gunnarsdotter](personer/annika-gunnarsdotter-galthogen.md) | cirka 1764 – okänt | Mor till Ingrid Abrahamsdotter. |
+| [Johan Olofsson](personer/johan-olofsson-lofasen.md) | okänt – 1769-11-03 | Far till Per Jansson. |
+| [Karin Persdotter](personer/karin-persdotter-lofasen.md) | cirka 1686 – okänt | Mor till Per Jansson. |
+| [Måns Jönsson](personer/mans-jonsson-solberg.md) | cirka 1701 – 1785-06-29 | Far till Marit Månsdotter. |
+| [Lisken Ernstsdotter](personer/lisken-ernstsdotter-solberg.md) | cirka 1706 – okänt | Mor till Marit Månsdotter. |
+| [Olof Eriksson](personer/olof-eriksson-ingebyfjon.md) | cirka 1709 – 1775-06-04 | Far till Per Olofsson. |
+| [Ingeborg Eriksdotter](personer/ingeborg-eriksdotter-ingebyfjon.md) | cirka 1708 – okänt | Mor till Per Olofsson. |
+| [Jonas Hasselroth](personer/jonas-hasselroth.md) | 1707 – 1775-05-20 enligt herdaminne | Far till Jacob Hasselroth. |
+| [Engel Jongberg](personer/engel-jongberg.md) | okänt | Mor till Jacob Hasselroth. |
+| [Ernst Nilsson](personer/ernst-nilsson-ojenas.md) | okänt | Far till Lisken Ernstsdotter. |
+| [Marit Eriksdotter](personer/marit-eriksdotter-ojenas.md) | okänt | Sannolik mor till Lisken Ernstsdotter. |
+| [Lars Hasselroth](personer/lars-hasselroth.md) | 1672 enligt Anrep – 1736-12-18 | Far till Jonas Hasselroth. |
+| [Nils Eriksson](personer/nils-eriksson-tosseberg.md) | cirka 1719 – 1774-12-27 | Far till Per Nilsson. |
+| [Kerstin Andersdotter](personer/kerstin-andersdotter-tosseberg.md) | cirka 1720 – 1770-07-20 | Mor till Per Nilsson. |
+| [Nils Jönsson](personer/nils-jonsson-spelnas.md) | cirka 1700 – okänt | Sannolik far till Ingerd Nilsdotter. |
+| [Kerstin Elofsdotter](personer/kerstin-elofsdotter-spelnas.md) | cirka 1707 – okänt | Sannolik mor till Ingerd Nilsdotter. |
+| [Sven Svensson](personer/sven-svensson-tosseberg.md) | cirka 1707 – okänt | Far till Per Svensson. |
+| [Ingeborg Jonsdotter](personer/ingeborg-jonsdotter-tosseberg.md) | cirka 1707 – okänt | Mor till Per Svensson. |
+| [Jöns Månsson](personer/jons-mansson-solberg.md) | cirka 1662 – 1722-11-29 | Sannolik far till Måns Jönsson. |
+| [Ingegerd Simonsdotter](personer/ingegerd-simonsdotter-solberg.md) | okänt | Sannolik mor till Måns Jönsson. |
+| [Anders Andersson](personer/anders-andersson-gullsby.md) | okänt | Sannolik far till Kerstin Andersdotter. |
+| [Kerstin Olofsdotter](personer/kerstin-olofsdotter-gullsby.md) | okänt | Sannolik mor till Kerstin Andersdotter. |
+| [Erik Nilsson](personer/erik-nilsson-ingebyfjon.md) | 1681 – 1751-03-18 | Far till Olof Eriksson. |
+| [Ingerd Håkansdotter](personer/ingerd-hakansdotter-ingebyfjon.md) | cirka 1670 – 1740-06-11 | Sannolik mor till Olof Eriksson. |
+| [Jöns Nilsson](personer/jons-nilsson-spelnas.md) | cirka 1674 – 1742-05-16 | Far till Nils Jönsson. |
+| [Ingeborg Bondesdotter](personer/ingeborg-bondesdotter-spelnas.md) | cirka 1676 – 1758-03-20 | Mor till Nils Jönsson. |
+| [Maria Ek](personer/maria-ek-backen.md) | 1679 enligt Anrep – 1755-06-29 enligt Anrep | Mor till Jonas Hasselroth. |
+| [Bokhållare Jongberg](personer/bokhallare-jongberg-upperud.md) | okänt | Sannolik far till Engel Jongberg. |
+| [Nils Jönsson](personer/nils-jonsson-spelnas-aldre.md) | okänt | Far till Jöns Nilsson. |
+| [Britta](personer/britta-spelnas.md) | okänt | Sannolik mor till Jöns Nilsson. |
+| [Torsten Jonsson](personer/torsten-jonsson-backen.md) | 1632 – 1696 | Uppgiven far till Lars Hasselroth. |
+| [Catharina Hesselgren](personer/catharina-hesselgren.md) | okänt | Uppgiven mor till Lars Hasselroth. |
+| [Laurentius Jesperi Ek](personer/laurentius-jesperi-ek.md) | 1637 – 1713-05-08 | Uppgiven far till Maria Ek. |
+| [Jon Halvardsson](personer/jon-halvardsson-nordal.md) | okänt | Uppgiven far till Torsten Jonsson. |
+| [Ingegerd Bryngelsdotter](personer/ingegerd-bryngelsdotter-nordal.md) | okänt | Uppgiven mor till Torsten Jonsson. |
+| [Brynolfus Andreæ Mattskål](personer/brynolfus-andreae-mattskal.md) | 1592 – 1674 | Uppgiven far till Catharina Hesselgren. |
+| [Margareta Larsdotter Hjerpe](personer/margareta-larsdotter-hjerpe.md) | okänt | Uppgiven mor till Catharina Hesselgren. |
+| [Jesperus Ek](personer/jesperus-ek-millesvik.md) | okänt – 1665-01-01 | Uppgiven far till Laurentius Jesperi Ek. |
+| [Carin](personer/carin-millesvik.md) | okänt | Uppgiven mor till Laurentius Jesperi Ek. |
+| [Laurentius Andreæ](personer/laurentius-andreae-hjerpas.md) | okänt | Uppgiven far till Margareta Larsdotter Hjerpe. |
+| [Thorstanus Halfvardi](personer/thorstanus-halfvardi-millesvik.md) | okänt – 1627-03-24 | Uppgiven far till Jesperus Ek. |
 
 ## Johan Emil Westmans anor och närstående
 

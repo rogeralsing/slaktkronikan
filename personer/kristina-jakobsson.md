@@ -2,10 +2,12 @@
 
 **Person-ID:** `kristina-jakobsson`  
 **Livsdata:** 1856-11-19 – okänt  
-**Roll i utredningen:** Strykerska. Sannolik syster till Anna Sofia.  
-**Status:** Privat forskningsakt. Släktskapet till Anna Sofia är en sammanvägd bedömning.
+**Roll i utredningen:** Strykerska. Syster till Anna Sofia.  
+**Status:** Privat forskningsakt. Samma föräldrar anges i de tre födelsenotiserna.
 
-Christina, född i Fröskog 1856, finns hos [Jacob](jacob-erson.md) och [Stina](stina-larsdotter.md) år 1870. Den 13 juni 1873 skrevs hemmadottern Christina Jakobsdotter ut från Christinedal till Stockholm. I Stockholms längder är stavningen ofta Kristina Jakobsson. Födelsedatumet hämtas ur 1911 års register och 1915 års mantalslängd. [R120, R122, R118, R119]
+Födelsedatumet stämmer med Linnégatan 50 år 1915. [Fröskog C/6 s. 49](https://sok.riksarkivet.se/bildvisning/C0045661_00033) · [Fröskog C/5 s. 134 nr 11](https://sok.riksarkivet.se/bildvisning/C0045660_00079) · [Fröskog A I/13 s. 178](https://sok.riksarkivet.se/bildvisning/C0045647_00184) · [Stockholm 1915, Linnégatan 50](https://sok.riksarkivet.se/bildvisning/A0059547_00262).
+
+Christina, född i Fröskog 1856, finns hos [Jacob](jacob-erson.md) och [Stina](stina-larsdotter.md) år 1870. Den 13 juni 1873 skrevs hemmadottern Christina Jakobsdotter ut från Christinedal till Stockholm. I Stockholms längder är stavningen ofta Kristina Jakobsson. Födelsedatumet återkommer i 1911 års register och 1915 års mantalslängd. [R120, R122, R118, R119]
 
 I längden 1898 står hon som strykerska på Jungfrugatan 36 och vid folkräkningen 1900 på Storgatan 29. År 1903 och 1904 [har hon en strykinrättning](../kronika/portratt/tjadern1903.jpg) i hörnhuset Tyskbagargatan 7 och Sibyllegatan 40. [R108, R113, R115, R116, A43]
 

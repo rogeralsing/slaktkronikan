@@ -5,6 +5,16 @@
 **Roll i utredningen:** Separat identitet; möjlig biologisk far till Bertines barn.  
 **Status:** Privat forskningsakt. Källförteckningen anger granskade original och uppgifter från tidigare forskning.
 
+## Källkontroll
+
+Född på Saltmätaregatan 12 D i Adolf Fredrik, döpt 10 oktober 1876. Födelsenotisen namnger Olof Jansson och Anna Sofia Jacobsdotter. Inflyttningen 1885 ger föräldrarnas födelsedagar och folkräkningen 1890 preciserar socknarna. Senare skrivs Carl även Karl.
+
+[Adolf Fredrik C I a/9 s. 57 nr 436](https://sok.riksarkivet.se/bildvisning/00028277_00490) · [Hedvig Eleonora B I a/29 s. 122 nr 2328](https://sok.riksarkivet.se/bildvisning/00012056_00124) · [Stockholm 1890, rote 11 s. 133](https://sok.riksarkivet.se/bildvisning/A0056800_00714)
+
+Far [Olof Jansson](olof-jansson.md) · Mor [Anna Sofia Jacobsdotter](anna-sofia-jacobsdotter.md)
+
+[Carl Evald Janssons antavla](../CARL-EVALD-ANOR.md) · [Kyrkböcker och sidbilder](../mormor-forskning/research/arkiv/jansson-anor/README.md)
+
 ## Identitet och bostäder
 - **3 oktober 1876.** Carl Evald föddes i Adolf Fredriks församling och döptes den 10 oktober. Föräldrarna var arbetskarlen [Olof Jansson](olof-jansson.md) och [Anna Sofia Jacobsdotter](anna-sofia-jacobsdotter.md), gifta 1870. Familjen bodde på Saltmätaregatan 12 D. I senare handlingar står Karl Evald. [R16, R17, R19, R20]
 - **11 maj 1885.** Familjen flyttade från Adolf Fredrik till Hedvig Eleonora. Inflyttningslängden anger Esplanaden 45, 47. Karl var åtta år. Bröderna [Olof Albert](olof-albert-jansson.md), född 5 juli 1871, och [John Alfred](john-alfred-jansson.md), född 21 september 1882, står på samma post. Alla tre föddes i Adolf Fredrik. Fadern var född i Sunne 21 juli 1838. Modern var född 26 mars 1843. Födelseorten är markerad med frågetecken. [R17]

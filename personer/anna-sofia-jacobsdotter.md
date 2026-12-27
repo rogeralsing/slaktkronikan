@@ -5,6 +5,16 @@
 **Roll i utredningen:** Mor till Carl Evald Jansson.  
 **Status:** Privat forskningsakt. Uppgifter från originalhandlingar.
 
+## Källkontroll
+
+Anna Sofia föddes vid Lisefors såg i Fröskog och döptes den 27 mars 1843. Jakob Erson och Stina Larsdotter står i både födelseboken och husförhöret. I Christinedal finns alla åtta barnen och hänvisningen till flytten den 10 juni 1864. Tre av barnens födelsedagar återkommer tillsammans på Linnégatan 50 i Stockholm 1915.
+
+[Fröskog C/5 s. 134 nr 11](https://sok.riksarkivet.se/bildvisning/C0045660_00079) · [Fröskog A I/9 s. 101](https://sok.riksarkivet.se/bildvisning/C0045643_00116) · [Fröskog A I/13 s. 178](https://sok.riksarkivet.se/bildvisning/C0045647_00184) · [Fröskog B/3, utflyttade 1864 nr 9](https://sok.riksarkivet.se/bildvisning/A0022031_00015) · [Fröskog C/5 s. 146 nr 35](https://sok.riksarkivet.se/bildvisning/C0045660_00084) · [Fröskog C/6 s. 49](https://sok.riksarkivet.se/bildvisning/C0045661_00033) · [Stockholm 1915, Linnégatan 50](https://sok.riksarkivet.se/bildvisning/A0059547_00262)
+
+Far [Jacob Erson](jacob-erson.md) · Mor [Stina Larsdotter](stina-larsdotter.md)
+
+[Carl Evald Janssons antavla](../CARL-EVALD-ANOR.md) · [Kyrkböcker och sidbilder](../mormor-forskning/research/arkiv/jansson-anor/README.md)
+
 ## Liv och familj
 
 **Född i Lisefors i Fröskog den 26 mars 1843.** Dopet ägde rum den 27 mars. Födelsenotisen anger sågaren Jakob Erson och hustrun Stina Larsdotter som föräldrar. [R124] År 1890 står hon med make och söner, 1900 och 1910 med personer som kan följas tillbaka till Christinedal. [R111, R113, R117]
@@ -17,7 +27,7 @@
 
 **10 juni 1864.** [Utflyttningsboken, nr 9](../kronika/portratt/anna1864.jpg), anger pigan Anna Sofia Jacobsdotter, född 1843, från Christinedal till Stockholm. Hon var 21 år. Datumet gäller utflyttningsnotisen. Första arbetsplatsen och adressen i Stockholm är okända. I [Adolf Fredriks inflyttningsbok för juni](../mormor-forskning/research/arkiv/jansson-anna/README.md) finns ingen säker träff. [R121]
 
-Mellan 1873 och 1878 får fem sannolika syskon och modern Stina också flyttattester till Stockholm. Alla fem notiserna för de sex personerna hänvisar till samma sida i husförhörslängden. [Familjens flyttar, datum och bilder](../JANSSON-FAMILJEN.md#från-dalsland-till-stockholm). [R122]
+Mellan 1873 och 1878 får fem syskon och modern Stina också flyttattester till Stockholm. Alla fem notiserna för de sex personerna hänvisar till samma sida i husförhörslängden. [Familjens flyttar, datum och bilder](../JANSSON-FAMILJEN.md#från-dalsland-till-stockholm). [R122]
 
 
 Inflyttningslängden 1885 anger den 26 mars 1843 som födelsedag och ett frågetecken för födelseorten. Vid Olof Alberts födelse var hon 28 år och vid John Alfreds 39 år. [R17, R22, R23]
@@ -30,7 +40,7 @@ Den 8 maj 1885 skrevs [timmermannen och hans familj](../kronika/portratt/flytt18
 
 ## Jungfrugatan 36
 
-[Redan 1890 står Stina Larsdotter på raden efter pojkarna](../kronika/portratt/stina1890.jpg). I [1891 års mantalslängd](../kronika/portratt/stina1891.jpg) står hon under samma post som Olof och Anna Sofia. Stina är född 1818. Både ort och år stämmer med hustrun i Christinedal. [R104, R111, R120]
+[Redan 1890 står Stina Larsdotter på raden efter pojkarna](../kronika/portratt/stina1890.jpg). I [1891 års mantalslängd](../kronika/portratt/stina1891.jpg) står hon under samma post som Olof och Anna Sofia. Stina anges vara född 1818, som i Christinedal. [Födelseboken](stina-larsdotter.md) anger 1816. [R104, R111, R120]
 
 När Olof Albert dog av lungtuberkulos den 2 mars 1887 bodde familjen redan på Jungfrugatan 36. I konfirmationsboken från 1886 finns både föräldrarnas namn och en senare anteckning om dödsdagen. På [fotot omkring 1895](../kronika/portratt/jungfru1895.jpg) skymtar deras hus på vänster sida bortom redskapsboden. [R101, A38]
 
@@ -42,7 +52,7 @@ Den 31 januari 1894 dog Olof i lungtuberkulos. I Svenska Morgonbladet den 3 febr
 
 ## Från Jungfrugatan till Storgatan
 
-I [1898 års längd](../kronika/portratt/grannar1898.jpg) står änkan Stina Larsdotter, född 1818, och strykerskan Kristina Jakobsson, född 1856, mellan Anna Sofia och Karl. På samma sida finns namnformen Johansson inom parentes vid både Anna Sofia och Karl. [R108]
+I [1898 års längd](../kronika/portratt/grannar1898.jpg) står änkan Stina Larsdotter, med uppgivet födelseår 1818, och strykerskan Kristina Jakobsson, född 1856, mellan Anna Sofia och Karl. På samma sida finns namnformen Johansson inom parentes vid både Anna Sofia och Karl. [R108]
 
 I 1901 års längd hyr en annan kvinna lägenhet 42 på Jungfrugatan. En arbetaränka Anna Sofia Jansson, född 1843, står på Storgatan 29. Ovanför står Kristina Jakobsson och Stina Larsdotter. [Samma tre kvinnor står tillsammans även 1902](../kronika/portratt/storgatan29.jpg). [R108–R110]
 

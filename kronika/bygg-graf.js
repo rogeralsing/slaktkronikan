@@ -39,7 +39,7 @@ for (const line of register.split('\n')) {
   nodes.set(id,{id,name,years,role,group,source,other:title!==name ? title : ''});
   // En källkontroll i personakten har en bedömning följd av ett stycke med boklänkar.
   const check = text.match(/^## Källkontroll\n\n([^\n]+\n\n[^\n]+)/m);
-  if (check && check[1].includes('https://sok.riksarkivet.se/bildvisning/')) addEvidence(nodes.get(id),check[1]);
+  if (check) addEvidence(nodes.get(id),check[1]);
   for (const [,to] of text.matchAll(/\]\((?:\.\/|\.\.\/personer\/)?([\w-]+)\.md(?:#[^)]*)?\)/g)) {
     if (to!==id) references.push([id,to]);
   }
@@ -123,7 +123,7 @@ for (const [id,,,children,status] of reviewed) {
   }
 }
 function addEvidence(person,text) {
-  const images = [...text.matchAll(/\[([^\]]+)\]\((https:\/\/sok\.riksarkivet\.se\/bildvisning\/[^)]+)\)/g)];
+  const images = [...text.matchAll(/\[([^\]]+)\]\((https:\/\/(?:sok\.riksarkivet\.se\/bildvisning|runeberg\.org|sv\.wikisource\.org|www\.guggez\.se|www\.ostra-amtervik\.se)\/[^)]+)\)/g)];
   person.archive = [...new Map(images.map(([,label,url])=>[url,label]))];
   person.evidence = text.split(/\n+/).map(line=>plain(line.replace(/\[([^\]]+)\]\([^)]+\)/g,'')
     .replace(/\s*·\s*/g,' '))).filter(Boolean);

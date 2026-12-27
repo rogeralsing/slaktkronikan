@@ -47,6 +47,20 @@ for (const id of westman) {
   }
 }
 assert(westman.has(view('matsJonssonKullbol')) && westman.has(view('kerstinErsdotterBylet')));
+// Båda namnarna i Tosseberg måste knytas till rätt barn och källkort.
+assert(parentIds('jan-nilsson-tosseberg').includes('maria-persdotter-tosseberg-1766'));
+assert(parentIds('kersti-persdotter-tosseberg').includes('maria-persdotter-tosseberg-1740'));
+const carlsAnor = new Set([view('aldre')]);
+for (const id of carlsAnor) {
+  const person=nodes.find(node=>node.id===id);
+  assert(person.archive?.length && person.evidence?.length, id);
+  for (const link of parents(id)) carlsAnor.add(link.a);
+}
+assert(carlsAnor.has('engel-jongberg') && carlsAnor.has('per-jansson-solberg'));
+assert(carlsAnor.has('erik-nilsson-ingebyfjon') && carlsAnor.has('thorstanus-halfvardi-millesvik'));
+assert(parents('jonas-hasselroth').every(link=>link.status==='belagd'));
+assert(parents('maria-ek-backen').some(link=>link.a==='laurentius-jesperi-ek' && link.status==='uppgift'));
+assert(parents('ingerd-nilsdotter-ingebyfjon').every(link=>link.status==='sannolik'));
 assert.deepEqual(parentIds(view('astrid')), [view('amanda'),view('ferdinand')].sort());
 assert.deepEqual(parentIds('ana-maria-josefina-andersdotter'), ['ana-sara-andersdotter-i-sanntorp']);
 assert.deepEqual(parentIds('ana-sara-andersdotter-i-sanntorp'), ['ana-anders-andersson','ana-sara-persdotter']);

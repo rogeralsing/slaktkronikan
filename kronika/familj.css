@@ -441,7 +441,7 @@ html:not(.reading) {scroll-snap-type:none;scroll-padding-top:0}
 .compare-portraits {display:flex;justify-content:center;gap:26px;margin:0 auto 15px;font:500 19px/1.2 var(--serif)}
 .compare-portraits button {padding:8px 0;border-bottom:2px solid transparent}
 .compare-portraits [aria-pressed=true] {border-color:var(--russet);color:var(--russet)}
-@media(min-width:960px) {
+@media(min-width:1280px) {
   .tree-heading {position:relative}
   .tree-roots,.tree-heading > a {position:absolute;top:50%;transform:translateY(-50%)}
   .tree-roots {left:var(--margin);gap:16px;margin-right:0}

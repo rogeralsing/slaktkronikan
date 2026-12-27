@@ -1,0 +1,43 @@
+# Jacob Ersson i Fröskog och hans möderne i Backen
+
+**Bedömning.** Drängen Jacob Ersson som flyttade från Skållerud till Fröskog 1841 är med mycket starkt stöd sonen till Erik Jacobsson och Britta Stina Hasselroth i Mellerud. [Holm C/5, s. 117](https://sok.riksarkivet.se/bildvisning/C0044434_00072) anger att han föddes **21 mars 1811** och döptes **24 mars**. I den högra sidans marsnotis står Jacob, Mellerud, Erik Jacobsson och Britta Stina Hasselroth. Modern uppges vara 26 år. Jag har även läst [fortsättningen av 1811](https://sok.riksarkivet.se/bildvisning/C0044434_00073) och finner ingen andra Jacob som passar.
+
+Fröskogs datum **25 mars** avviker. Följande husförhör och flyttlängder visar varför jag ändå identifierar honom med barnet i Holm. Dagen 24 mars i Elofskärr motsvarar dopdagen. När drängen byter arbetsplats 1829 ändras datumet till 24 november. Det följer sedan med från socken till socken. Någon samtida födelsenotis som ger stöd för 25 mars har jag inte sett.
+
+## Från son i Norra Backen till dräng i Fröskog
+
+| År | Belägg | Uppgifter som binder ihop posterna |
+| --- | --- | --- |
+| 1819–1829 | Skållerud [A I/5 s. 13](https://sok.riksarkivet.se/bildvisning/C0045940_00024) och [A I/6 s. 13](https://sok.riksarkivet.se/bildvisning/C0045941_00024) | Erik Jacobsson och Stina Hasselroth med sonen Jacob, född 1811 i Holm, i samma familj som Stina, Jonas och Lisa Cajsa. Det andra uppslaget har rubriken Backen Nra och hänvisar Jacob till Holm 1827. |
+| 1827 | [Skållerud B/1 bild 47, nr 24](https://sok.riksarkivet.se/bildvisning/C0045955_00047) och [Holm B/1 bild 20, nr 24](https://sok.riksarkivet.se/bildvisning/C0044429_00020) | Utflyttningen från Norra Backen s. 13 anger Elofskärr i Holm. Inflyttningen dit anger sidan 7. |
+| 1827–1829 | Holm [A I/9 s. 7](https://sok.riksarkivet.se/bildvisning/C0044415_00016) och [A I/10 s. 6](https://sok.riksarkivet.se/bildvisning/C0044416_00019) | Drängen Jacob Ersson i Elofskärr, född 24/3 1811 i Holm, inflyttad från Skållerud. Flytt vidare till s. 36 år 1829. |
+| 1829–1830 | Holm [A I/10 s. 36](https://sok.riksarkivet.se/bildvisning/C0044416_00051) och [B/1 bild 72, högra sidan](https://sok.riksarkivet.se/bildvisning/C0044429_00072) | I Mellerud står Jacob Ersson från s. 6 år 1829, nu med 24/11 1811. Utflyttningen går till Skållerud 1830. |
+| 1830–1835 | Skållerud [B/1 bild 22, nr 20](https://sok.riksarkivet.se/bildvisning/C0045955_00022) och A I/7 [s. 107](https://sok.riksarkivet.se/bildvisning/C0045942_00118) samt [s. 75](https://sok.riksarkivet.se/bildvisning/C0045942_00087) | Inflyttning från Holm till s. 107, därefter flytt 1832 till s. 75. Båda sidorna ger 24/11 1811 i Holm. |
+| 1835–1836 | [Skållerud B/1 bild 54, nr 25](https://sok.riksarkivet.se/bildvisning/C0045955_00054), [Bolstad B/2 bild 85, vänster sida, nr 9](https://sok.riksarkivet.se/bildvisning/C0043088_00085) och [Grinstad A I/16 s. 140](https://sok.riksarkivet.se/bildvisning/C0043778_00151) | Utflyttad från s. 75. Grinstads del av Bolstads flyttbok anger drängen Jacob Ersson 24/11 1811 från Skållerud till Björkåsen. I Björkåsen finns samma datum och hänvisningen B 187 år 1836. |
+| 1836–1837 | Bolstad [A I/11 s. 187](https://sok.riksarkivet.se/bildvisning/C0043075_00207) och [B/2 s. 33, nr 18](https://sok.riksarkivet.se/bildvisning/C0043088_00025) | På Nedre Holmen står Jacob Ersson från Grinstad 1836, vidare till Skållerud 1837. Utflyttningslängden ger födelseåret 1811. |
+| 1837–1840 | Skållerud [B/1 bild 27, nr 14](https://sok.riksarkivet.se/bildvisning/C0045955_00027), A I/8 [s. 151](https://sok.riksarkivet.se/bildvisning/C0045943_00163), [s. 105](https://sok.riksarkivet.se/bildvisning/C0045943_00116) och [s. 19](https://sok.riksarkivet.se/bildvisning/C0045943_00030) | Åter från Bolstad 1837, sedan till s. 105 år 1839 och Backen s. 19 år 1840. I husförhöret står födelseåret 1811 och H. På s. 151 finns även en anmärkning om att man aldrig såg attesten från Bolstad. |
+| 1841 | [Skållerud B/1 bild 57, nr 14](https://sok.riksarkivet.se/bildvisning/C0045955_00057), [Fröskog B/2 bild 22](https://sok.riksarkivet.se/bildvisning/C0045656_00022) och [Fröskog A I/9 s. 101](https://sok.riksarkivet.se/bildvisning/C0045643_00116) | Utflyttning till Fröskog och motsvarande inflyttning där från Backen i Skållerud. I Fröskog anges 25/3 1811. |
+
+Flera flyttningar har sidnummer i båda riktningarna. Vid bytena mellan socknar stämmer drängens namn, år, avreseort och mottagande socken. I Skållerud saknas fortfarande en säker läsning av hans hushåll i den nya husförhörsboken A I/9 för själva avreseåret 1841. För den sista flytten är det de två församlingarnas flyttlängder som knyter ihop honom med Backen.
+
+## Föräldrarna
+
+**Erik Jacobsson** och **Britta Stina Hasselroth** vigdes den 15 oktober 1807 enligt [Skållerud C/3 s. 214](https://sok.riksarkivet.se/bildvisning/C0045958_00105). Brudgummen uppges komma från Ryr. I husförhören ovan står födelseår omkring 1780. Ortsförkortningen ser ut som Sk. I Skålleruds födelsebok [s. 14–15](https://sok.riksarkivet.se/bildvisning/C0045958_00018) och [s. 16–17](https://sok.riksarkivet.se/bildvisning/C0045958_00019) har jag inte kunnat identifiera honom för 1780. Varken födelseort eller föräldrar är fastställda. Faddern Jacob Andersson i Mellerud 1811 räcker inte för att identifiera Eriks far.
+
+**Britta Stina** föddes 27 december 1782 och döptes den 28 i Norra Backen enligt [Skållerud C/3 s. 23, nr 19](https://sok.riksarkivet.se/bildvisning/C0045958_00022). Föräldrarna anges som sågmästaren Jacob Hasselroth och Cajsa Edner. Deras dotter Britta Stina finns i Backen i [A I/3 s. 46](https://sok.riksarkivet.se/bildvisning/C0045938_00057) och [s. 161](https://sok.riksarkivet.se/bildvisning/C0045938_00173). Årtalen i husförhören varierar, bland annat 1783 och 1786. Hon dog i Norra Backen den **20 augusti 1825** enligt [C/3 s. 310](https://sok.riksarkivet.se/bildvisning/C0045958_00142). Dödbokens ålder 42 år stämmer precis med födelsen i december 1782. Namnen, hemmanet och dödsåldern väger sammantaget tyngre än den avvikande åldern vid sonens dop.
+
+## Britta Stinas föräldrar och farföräldrar
+
+**Jacob Hasselroth** och **Cajsa Edner** vigdes 24 juni 1779 enligt [Skållerud C/3 s. 202](https://sok.riksarkivet.se/bildvisning/C0045958_00099). Bruden anges komma från Edsviken. Makarna återfinns i [A I/2 s. 38](https://sok.riksarkivet.se/bildvisning/C0045937_00051) och i A I/3 ovan. För Cajsa ger husförhören olika födelseår. Någon säker födelsenotis eller föräldrakoppling för henne är ännu inte funnen.
+
+Jacob står med födelseåret 1748 i husförhören och avled i Backen den **16 juni 1811** enligt [Skållerud C/3 s. 292](https://sok.riksarkivet.se/bildvisning/C0045958_00135). Längden anger 63 år. I [Skållerud C/1, bild 44, vänster sida 58](https://sok.riksarkivet.se/bildvisning/C0045956_00044) står en svag notis mellan två tydligare rader. Barnet Jacob från Backen föddes **10 juli 1748**, döptes **12 juli** och har föräldrarna Hasselroth, med förkortad titel, och Engel Jongberg. Dödsåldern motsvarar det påbörjade 63:e levnadsåret. Namn, gård och husförhörens födelseår ger starkt stöd för identifieringen.
+
+I [samma volym, bild 43, överst på vänster sida 56](https://sok.riksarkivet.se/bildvisning/C0045956_00043) står året innan vid Svens dop i Backen föräldrarna fullt utskrivna som **komministern Jonas Hasselroth och Engel Jongberg**. Faderns förnamn bygger därmed på en jämförelse mellan två dopnotiser. Det är också Engel som nämns som fadder i Backen i [C/1 bild 39, nederst till vänster](https://sok.riksarkivet.se/bildvisning/C0045956_00039).
+
+### Jonas föräldrar
+
+Johan Hammarin, [*Carlstads Stifts Herdaminne*, del III, s. 81](https://runeberg.org/carlstadsh/3/0081.html), uppger att Jonas var son till **häradsskrivaren Lars Hasselroth**, föddes 1707, blev komminister i Ör 1741 och dog 20 maj 1775. Hammarin kallar hustrun *Ingjerd Jongberg*. Dopnotiserna i Skållerud ger formen *Engel*. Båda namnen avser med stor sannolikhet samma kvinna. I [arvskiftet i Backen](https://sok.riksarkivet.se/bildvisning/C0101273_00021) framgår att Jonas var son till Lars Hasselroth och Maria Ek. Se [senare kontroll av familjen och begravningen](../jansson-hasselroth/README.md).
+
+## Om källbilderna
+
+Länkarna går till Riksarkivets uppslag. De lokala JPEG-filerna är läsbilder av hela uppslagen och har samma bild-id som i länken. Fröskogs uppslag hör till den separata undersökningen av hushållet där. Kyrkoarkiven är Holm (SE/GLA/13648), Skållerud (SE/GLA/13481), Grinstad (SE/GLA/13159) och Bolstad (SE/GLA/13043). Sidnumren följer det handskrivna uppslaget även när Riksarkivets bildetikett avser motsatt sida.

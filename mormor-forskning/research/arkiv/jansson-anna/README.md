@@ -1,6 +1,6 @@
 # Anna Sofia Jacobsdotter från Fröskog till Stockholm
 
-Carl Evald Janssons mor [Anna Sofia](../../../../personer/anna-sofia-jacobsdotter.md) var född i Fröskog i Dalsland enligt [Stockholms folkräkning 1890](https://sok.riksarkivet.se/bildvisning/A0056800_00714) där hon står med Olof och sönerna. [Lokal bild](../jansson-olof/familj-1890.jpg). Vi kan med stor sannolikhet knyta henne till **Jacob Erson och Stina Larsdotter i Christinedal**. Födelsenotisen för den 26 mars 1843 återstår att läsa för en direkt bekräftelse.
+Carl Evald Janssons mor [Anna Sofia](../../../../personer/anna-sofia-jacobsdotter.md) var född i Fröskog i Dalsland enligt [Stockholms folkräkning 1890](https://sok.riksarkivet.se/bildvisning/A0056800_00714) där hon står med Olof och sönerna. [Lokal bild](../jansson-olof/familj-1890.jpg). [Födelsenotisen den 26 mars 1843](https://sok.riksarkivet.se/bildvisning/C0045660_00079) anger **Jakob Erson och Stina Larsdotter** i Lisefors. I [husförhöret i Christinedal](https://sok.riksarkivet.se/bildvisning/C0045647_00184) står Anna Sofia med föräldrar och syskon, födelsedag och flyttnummer. [Sparade uppslag](../jansson-anor/README.md).
 
 ## Föräldrar och syskon
 
@@ -36,6 +36,6 @@ Fröskogs utflyttningslängd SE/GLA/13135/B/3 anger Stockholm som mål för alla
 
 **Maj 1885.** Hedvig Eleonoras inflyttningslängd B I a/29 s. 122, nr 2328, anger den 26 mars 1843 men har ett frågetecken för födelseorten. [Riksarkivet](https://sok.riksarkivet.se/bildvisning/00012056_00124) · [lokal bild](inflyttning-1885.jpg).
 
-## Återstår att kontrollera
+## Kontroll av födelsedatum och återstående handlingar
 
-[Fröskog C/5, födda 1843](https://sok.riksarkivet.se/bildvisning/C0045660) och [Fröskog AI/13, sidan 178](https://sok.riksarkivet.se/bildvisning/C0045647) bör prövas för direkt koppling mellan föräldrar och födelsedag. För Stockholm är ett konkret spår [Adolf Fredriks kyrkoarkiv](https://oai-pmh.riksarkivet.se/OAI/?verb=GetRecord&identifier=SE%2FSSA%2F0001&metadataPrefix=oai_ra_ead), H V b/61, lysningshandlingar 1870, nr 94. Dessa tre originalhandlingar har jag inte kunnat läsa.
+Stinas födelseår 1818 i utdragen är en senare uppgift. [Edsleskog och Tösse](../jansson-stina/README.md) visar hur 1816 blev 1818. [Jacobs flyttar](../jansson-jacob/README.md) förklarar hur hans datum varierar mellan socknarna. För Stockholm är ett konkret spår [Adolf Fredriks kyrkoarkiv](https://oai-pmh.riksarkivet.se/OAI/?verb=GetRecord&identifier=SE%2FSSA%2F0001&metadataPrefix=oai_ra_ead), H V b/61, lysningshandlingar 1870, nr 94. Själva bilagorna återstår att läsa.

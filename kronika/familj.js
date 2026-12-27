@@ -155,7 +155,7 @@ function biography(id) {
         <div class="kicker">${years}</div><h1>${name}</h1>
         <div class="where">${svg('pin')}${place}</div><p>${intro}</p>
         <div class="bio-actions"><button class="read-life" data-story>Livsberättelsen ${svg('down')}</button>${albumLink(id)}
-          ${id==='johan' ? `<a class="quiet" href="#slakttrad/johan">Anor ${svg('right')}</a>` : ''}
+          ${['johan','aldre'].includes(id) ? `<a class="quiet" href="#slakttrad/${id}">Anor ${svg('right')}</a>` : ''}
           ${typeof attlingarPage==='function' ? `<a class="quiet" href="#attlingar/${id}">Ättlingar ${svg('right')}</a>` : ''}</div>
         ${['karl','maj','astrid','berntine','bernhard','bernt','regine','knut','peder'].includes(id)?dnaLink():''}
       </div>
@@ -175,7 +175,7 @@ panels.ana = id=>{
   const images = person.archive.map(([url,label])=>`<a class="source" href="${treeText(url)}"
     target="_blank" rel="noopener noreferrer"><span>${treeText(label)}</span>${svg('out')}</a>`).join('');
   return heading('Angranskning',treeText(person.name))+evidence+
-    (images ? '<h3>Riksarkivet</h3>'+images : '')+
+    (images ? '<h3>Källor</h3>'+images : '')+
     `<a class="source" href="${treeText(grafSourceUrl(person.review || person.source))}"
       target="_blank" rel="noopener noreferrer">Hela granskningen ${svg('out')}</a>`;
 };
@@ -217,6 +217,7 @@ function antavla(rootId, title) {
 // Den gamla länken #slakttrad/karl går till samma vy som #slakttrad.
 function ancestry(branch) {
   if (branch==='astrid') return antavla('astrid','Astrids anor');
+  if (branch==='aldre') return antavla('karl-evald-jansson-aldre','Carl Evald Janssons anor');
   if (branch==='johan') return antavla('johan-emil-westman','Johan Emil Westmans anor');
   const older=branch==='norge';
   const generations=older ? 5 : 4;
@@ -259,6 +260,7 @@ function ancestry(branch) {
       <div class="tree-roots">
         <a href="#slakttrad/astrid">${svg('right')}Astrids anor</a>
         <a href="#slakttrad/johan">${svg('right')}Johan Emils anor</a>
+        <a href="#slakttrad/aldre">${svg('right')}Carl Evalds anor</a>
       </div>
       <a href="#slakttrad${older?'':'/norge'}">${svg(older?'left':'right')}${older?'Visa färre generationer':'Visa fler generationer'}</a>
     </div>

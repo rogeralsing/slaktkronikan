@@ -378,6 +378,17 @@ Det går nu att jämföra två person-ID:n i [källkontrollen](kontrollera-kusin
 - [Polisalbumet och rättsfallen](personer/karl-severin-baardsen.md#polisfotot-och-de-äldre-rättsfallen). Karl har bildnummer 17394 i albumet från 1920–21. Polititidende bekräftar 15 mars som födelsedag och häktningen 16 april–8 maj 1922. Ingen av de funna perioderna täcker mars. [NB122]
 - [Valborg](personer/valborg-larsen.md) identifierad genom Karls dödsannons, lysning, första vigseln och födelsedatumet i dödsregistret. Äktenskapet är belagt. Vigseldagen och eventuella barn återstår att kontrollera. Alla femton bilder i Johansson-profilen genomgångna. Inga ändringar i MyHeritage. [NB124, MH28]
 
+
+## 27 december 2026 · Carl Evald Janssons anor
+
+[Antavla och källkritik](CARL-EVALD-ANOR.md) · [Hela trädet från Carl Evald](Släktkrönikan.html#slakttrad/aldre). 35 nya personakter. De 39 föräldralänkarna omfattar tre sannolika led och ett led med endast tryckt källa.
+
+- **Olof.** Jan Nilsson och Maria Ersdotter i Tosseberg. Utflyttningen och inskrivningen i Stockholm 1870 stämmer. [Sunne C/9 s. 550 nr 134](https://sok.riksarkivet.se/bildvisning/C0039016_00285) · [Sunne A I/58 s. 1324](https://sok.riksarkivet.se/bildvisning/C0038984_00121) · [Adolf Fredrik B I a/9 s. 126 nr 986](https://sok.riksarkivet.se/bildvisning/00027970_00130).
+- **Anna Sofia.** Hushållet på s. 178 och tre födelsenotiser bekräftar syskonen. [Fröskog A I/13 s. 178](https://sok.riksarkivet.se/bildvisning/C0045647_00184) · [Fröskog C/5 s. 134 nr 11](https://sok.riksarkivet.se/bildvisning/C0045660_00079) · [Fröskog C/5 s. 146 nr 35](https://sok.riksarkivet.se/bildvisning/C0045660_00084) · [Fröskog C/6 s. 49](https://sok.riksarkivet.se/bildvisning/C0045661_00033) · [Stockholm 1915, Linnégatan 50](https://sok.riksarkivet.se/bildvisning/A0059547_00262).
+- **Rättelse av årtal.** Stina Larsdotters födelseår är 1816. Årtalet 1818 i Stockholm återfinns redan vid återkomsten från Tösse 1837. [Edsleskog C/1 bild 57](https://sok.riksarkivet.se/bildvisning/C0043512_00057) · [Tösse med Tydje A I/11 s. 96](https://sok.riksarkivet.se/bildvisning/C0046104_00106) · [Edsleskog A I/12 s. 112](https://sok.riksarkivet.se/bildvisning/C0043498_00125).
+- **Jacob.** Födelseboken anger 21 mars 1811, dödboken 20 februari 1878. [Flyttkedjan med datumavvikelser](mormor-forskning/research/arkiv/jansson-jacob/README.md). [Holm C/5 s. 117](https://sok.riksarkivet.se/bildvisning/C0044434_00072) · [Fröskog F/2 bild 41 nr 7](https://sok.riksarkivet.se/bildvisning/A0019626_00041).
+- Nästa kontroll gäller samtida handlingar för Marias mor i Tosseberg, Liskens föräldrar i Öjenäs och Lars Hasselroth i [Hammarin](https://runeberg.org/carlstadsh/3/0081.html).
+
 ## 27 december 2026 · Johan Emil Westmans anor
 
 [Antavla och källkritik](WESTMAN-ANOR.md) · [101 sparade uppslag med kontrollsummor](mormor-forskning/research/arkiv/westman-anor/README.md) · [Krönikans antavla](index.html#slakttrad/johan)
@@ -386,3 +397,12 @@ Det går nu att jämföra två person-ID:n i [källkontrollen](kontrollera-kusin
 - Per Erngren föddes i Film den 22 mars 1808. I Films husförhör står Brita Bengtsdotter Wikström med båda namnen. Hennes syster Christina och föräldrarna Bengt och Stina är belagda. Träffarnas föreslagna väg från Christina återstår att kontrollera.
 - Greta Jansdotter kom från Alunda. Födelsenotisen ger Greta Andersdotter som mor. Flyttvägen, brodern vid lysningen och syskonens dop talar för Margta Jacobsdotter. Föräldraledet är markerat som sannolikt.
 - Sambandet mellan barnet Carl Petter i Pehrsbo och den vuxne i Lunda har starkt stöd men en lucka 1821–1826. Christina Larsdotter i Gälsätra och Stina Pehrsdotter i Pehrsbo har olika patronymikon. Grenen ovanför Stina hålls öppen.
+
+## 27 december 2026 · Carl Evald Jansson, äldre led i Värmland och Dalsland
+
+[Antavla](CARL-EVALD-ANOR.md) · [Källor](KÄLLOR.md#carl-evald-janssons-anor) · [GEDCOM](Carl-Evald-Jansson.ged). 29 nya personakter. Av 68 föräldralänkar har 46 samtida stöd, 11 är sannolika och 11 bygger på tryckta verk. Exporten växer från 35 till 43 anor med genomgående belagda led.
+
+- [Tosseberg](mormor-forskning/research/arkiv/jansson-tosseberg/README.md). Följde båda Per genom flera husförhör. Lysviks tvillingnotis 1756 bekräftar moderns namn i Nils Erssons hushåll.
+- [Ingebyfjön och Spelnäs](mormor-forskning/research/arkiv/jansson-ingebyfjon/README.md). Skilde två Olof och kontrollerade vigslar 1700, 1705, 1730 och 1732. Spelnäsgrenen lämnas utanför exporten på grund av Ingerds växlande födelseår och ställning som piga.
+- [Lysvik](mormor-forskning/research/arkiv/jansson-lysvik/README.md). Vigselorten 1725 förenar Lisken med Öjenäs. Ernst Nilsson har nu tillräckligt stöd. Marit är fortfarande sannolik som mor. Två Karin Persdotter i Ransbytorp samma år försvårar nästa led.
+- [Dalsland](mormor-forskning/research/arkiv/jansson-hasselroth/README.md). Arvskiftet från 1737 styrker Lars Hasselroth och Maria Ek som föräldrar till Jonas. Örs prästförteckning har namnformerna Lars Torstensson och Maria Larsdotter. De äldre prästleden har märkts som uppgifter i litteraturen. Årtalen för Maria och Saras vigslar behöver utredas.

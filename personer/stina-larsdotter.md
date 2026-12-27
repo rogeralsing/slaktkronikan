@@ -1,17 +1,29 @@
 # Stina Larsdotter
 
 **Person-ID:** `stina-larsdotter`  
-**Livsdata:** 1818 – okänt  
+**Livsdata:** 1816-03-10 – okänt  
 **Roll i utredningen:** Mor till Anna Sofia och mormor till Carl Evald.  
 **Status:** Privat forskningsakt. Anna Sofias födelsenotis i [Fröskog C/5, s. 134 nr 11](https://sok.riksarkivet.se/bildvisning/C0045660_00079) anger båda föräldrarna. [R124]
 
-[År 1870 i Fröskog](../mormor-forskning/research/arkiv/jansson-anna/froskog-1870-familj.jpg) står Stina, född 1818, som hustru till [Jacob Erson](jacob-erson.md). Hennes födelseort läses preliminärt som Hesselskog. Jämför samma ort på hennes rad i Stockholm år 1900. [R120, R113]
+## Källkontroll
+
+Stina föddes i Nästorp i Edsleskog, även skrivet Hesselskog. Hon döptes den 11 mars 1816. Lars Börjesson och Ingrid Abrahamsdotter är föräldrarna. Året 1816 står kvar i Tösse. Efter återkomsten 1837 står hon hos samma föräldrar med 10 mars 1818. Det senare årtalet följer henne till Lisefors 1841.
+
+[Edsleskog C/1 bild 57](https://sok.riksarkivet.se/bildvisning/C0043512_00057) · [Edsleskog A I/8 s. 80](https://sok.riksarkivet.se/bildvisning/C0043494_00093) · [Tösse med Tydje A I/11 s. 96](https://sok.riksarkivet.se/bildvisning/C0046104_00106) · [Edsleskog B/1 bild 71 nr 29](https://sok.riksarkivet.se/bildvisning/C0043510_00071) · [Edsleskog A I/12 s. 112](https://sok.riksarkivet.se/bildvisning/C0043498_00125) · [Edsleskog A I/13 s. 113](https://sok.riksarkivet.se/bildvisning/C0043499_00136) · [Edsleskog B/2 bild 13 nr 22](https://sok.riksarkivet.se/bildvisning/C0043511_00013) · [Fröskog B/2, inflyttade 1841 nr 29](https://sok.riksarkivet.se/bildvisning/C0045656_00023) · [Fröskog A I/9 s. 101](https://sok.riksarkivet.se/bildvisning/C0045643_00116) · [Fröskog C/5 s. 242 nr 9](https://sok.riksarkivet.se/bildvisning/C0045660_00132) · [Fröskog C/5 s. 134 nr 11](https://sok.riksarkivet.se/bildvisning/C0045660_00079) · [Fröskog A I/16 s. 51](https://sok.riksarkivet.se/bildvisning/C0045650_00056)
+
+Far [Lars Börjesson](lars-borjesson-dalen.md) · Mor [Ingrid Abrahamsdotter](ingrid-abrahamsdotter-galthogen.md)
+
+[Carl Evald Janssons antavla](../CARL-EVALD-ANOR.md) · [Kyrkböcker och sidbilder](../mormor-forskning/research/arkiv/jansson-stina/README.md)
+
+## Liv och familj
+
+[År 1870 i Fröskog](../mormor-forskning/research/arkiv/jansson-anna/froskog-1870-familj.jpg) står Stina, här med födelseår 1818, som hustru till [Jacob Erson](jacob-erson.md). Hesselskog är den äldre namnformen för Edsleskog. Jämför samma ort på hennes rad i Stockholm år 1900. [R120, R113]
 
 Den 5 juli 1878 skrevs änkan Stina Larsdotter och dottern Mathilda ut från Christinedal till Stockholm. Fem flyttnotiser för olika familjemedlemmar hänvisar till samma sida 51. [R122]
 
 I [folkräkningen 1890](../kronika/portratt/stina1890.jpg) står änkan Stina Larsdotter direkt efter John Alfred. Födelseåret 1818 och orten i Älvsborgs län stämmer med Stina i Christinedal. [I 1891 års längd](../kronika/portratt/stina1891.jpg) står hon under samma post, 11507, med ett eget nummer. [R111, R104]
 
-År 1898 står hon i [längden för Jungfrugatan](../kronika/portratt/grannar1898.jpg). År 1900 finns hon mellan [Kristina](kristina-jakobsson.md) och [Anna Sofia](anna-sofia-jacobsdotter.md) på Storgatan 29. I 1903 och 1904 års längder följer hon med dem till Tjädern 7. Hennes födelseår och ort samt barnens uppgifter talar starkt för samma familj. Släktskapet till Anna Sofia behöver bekräftas i födelseboken eller husförhörslängden. Dödsdagen är okänd. [R108–R110, R113, R115, R116]
+År 1898 står hon i [längden för Jungfrugatan](../kronika/portratt/grannar1898.jpg). År 1900 finns hon mellan [Kristina](kristina-jakobsson.md) och [Anna Sofia](anna-sofia-jacobsdotter.md) på Storgatan 29. I 1903 och 1904 års längder följer hon med dem till Tjädern 7. Hennes födelseår och ort samt barnens uppgifter talar starkt för samma familj. Dödsdagen är okänd. [R108–R110, R113, R115, R116]
 
 ## Källor
 

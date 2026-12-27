@@ -87,6 +87,23 @@ for (const [child,person] of members) {
 function parentsOf(child,expected) {
   assert.deepEqual(Object.fromEntries(members.get(child).parents),expected,child);
 }
+parentsOf('aldre',{olofJ:'Far',annaSofia:'Mor'});
+parentsOf('olofJ',{'jan-nilsson-tosseberg':'Far','maria-ersdotter-ingebyfjon':'Mor'});
+parentsOf('annaSofia',{jacob:'Far',stina:'Mor'});
+parentsOf('stina',{'lars-borjesson-dalen':'Far','ingrid-abrahamsdotter-galthogen':'Mor'});
+parentsOf('jacob',{'erik-jacobsson-backen':'Far','britta-stina-hasselroth':'Mor'});
+parentsOf('maria-persdotter-tosseberg-1766',{'per-nilsson-tosseberg':'Far','margareta-svensdotter-tosseberg':'Sannolik mor'});
+parentsOf('jonas-hasselroth',{'lars-hasselroth':'Far','maria-ek-backen':'Mor'});
+parentsOf('per-nilsson-tosseberg',{'nils-eriksson-tosseberg':'Far','kerstin-andersdotter-tosseberg':'Mor'});
+parentsOf('per-svensson-tosseberg',{'sven-svensson-tosseberg':'Far','ingeborg-jonsdotter-tosseberg':'Mor'});
+parentsOf('mans-jonsson-solberg',{'jons-mansson-solberg':'Sannolik far','ingegerd-simonsdotter-solberg':'Sannolik mor'});
+parentsOf('lisken-ernstsdotter-solberg',{'ernst-nilsson-ojenas':'Far','marit-eriksdotter-ojenas':'Sannolik mor'});
+parentsOf('olof-eriksson-ingebyfjon',{'erik-nilsson-ingebyfjon':'Far','ingerd-hakansdotter-ingebyfjon':'Sannolik mor'});
+parentsOf('nils-jonsson-spelnas',{'jons-nilsson-spelnas':'Far','ingeborg-bondesdotter-spelnas':'Mor'});
+parentsOf('jons-nilsson-spelnas',{'nils-jonsson-spelnas-aldre':'Far','britta-spelnas':'Sannolik mor'});
+parentsOf('lars-hasselroth',{'torsten-jonsson-backen':'Uppgiven far','catharina-hesselgren':'Uppgiven mor'});
+parentsOf('laurentius-jesperi-ek',{'jesperus-ek-millesvik':'Uppgiven far','carin-millesvik':'Uppgiven mor'});
+parentsOf('jesperus-ek-millesvik',{'thorstanus-halfvardi-millesvik':'Uppgiven far'});
 parentsOf('johan',{fredrik:'Far',engren:'Mor'});
 parentsOf('fredrik',{carlPetterWestman:'Far',catharinaLundberg:'Mor'});
 parentsOf('perErngren',{pehrOlssonErngren:'Far',britaWikstrom:'Mor'});

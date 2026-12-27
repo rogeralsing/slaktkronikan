@@ -2,8 +2,10 @@
 
 **Person-ID:** `lars-gustaf-jakobsson`  
 **Livsdata:** 1844-12-31 – möjligen 1915-02-10  
-**Roll i utredningen:** Arbetare. Sannolik bror till Anna Sofia.  
-**Status:** Privat forskningsakt. Släktskapet till Anna Sofia är en sammanvägd bedömning.
+**Roll i utredningen:** Arbetare. Bror till Anna Sofia.  
+**Status:** Privat forskningsakt. Samma föräldrar anges i de tre födelsenotiserna.
+
+Födelsedatumet stämmer med Linnégatan 50 år 1915. [Fröskog C/5 s. 146 nr 35](https://sok.riksarkivet.se/bildvisning/C0045660_00084) · [Fröskog C/5 s. 134 nr 11](https://sok.riksarkivet.se/bildvisning/C0045660_00079) · [Fröskog A I/13 s. 178](https://sok.riksarkivet.se/bildvisning/C0045647_00184) · [Stockholm 1915, Linnégatan 50](https://sok.riksarkivet.se/bildvisning/A0059547_00262).
 
 I Christinedal i Fröskog står Lars Gustaf, född 1844, hos [Jacob Erson](jacob-erson.md) och [Stina Larsdotter](stina-larsdotter.md). Den 9 november 1877 fick han flyttattest till Stockholm, med hänvisning till samma sida som systern Christina och modern. [R120, R122]
 

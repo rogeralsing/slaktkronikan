@@ -35,9 +35,9 @@ const notices = {
   kerstinAndersdotterFinnbol: ['Kerstin Andersdotter', 'Mor till Johannes, senare Jan Jansson i Löddby. Hon namnges vid hans dop och vigsel. Hennes födelseår i Stavby är svårläst i husförhöret.', 'R140'],
   jacobJacobssonBylet: ['Jacob Jacobsson', 'Torpare i Bylet. Han gifte sig med änkan Kerstin Ersdotter 1762. Familjen flyttade till Glupen i Stavby 1779. Rasbo 1736 är en uppgift i husförhöret.', 'R141 R140'],
   kerstinErsdotterBylet: ['Kerstin Ersdotter', 'Änka i Bylet vid vigseln den 28 oktober 1762. Hon kallas Cherstin i Tuna och Stina i Stavby. Maken och döttrarna Cajsa och Margta följer med till Glupen.', 'R141 R140'],
-  jacob: ['Jacob Erson', 'Sågare i Lisefors i Fröskog när dottern Anna Sofia föddes 1843. Familjen bodde senare vid Christinedal.', 'R124 R120'],
-  stina: ['Stina Larsdotter', 'Mor till Anna Sofia, född den 26 mars 1843 i Lisefors. Familjen bodde senare vid Christinedal i Dalsland.', 'R124 R120'],
-  kristina: ['Kristina Jakobsson', 'Strykerska, född 1856. Sannolikt syster till Anna Sofia.', 'R113 R119'],
+  jacob: ['Jacob Erson', 'Född i Holm 1811. Sågare i Lisefors när Anna Sofia föddes. Han dog i Christinedal den 20 februari 1878.', 'CE3 CE5 R124 R120'],
+  stina: ['Stina Larsdotter', 'Född den 10 mars 1816 i Nästorp i Edsleskog. Efter återkomsten från Tösse 1837 står det 1818 i husförhöret. Mor till Anna Sofia.', 'CE6 CE3 R124 R120'],
+  kristina: ['Kristina Jakobsson', 'Anna Sofias syster. Född den 19 november 1856 i Fröskog. Strykerska i Stockholm.', 'CE4 R113 R119'],
   bard: ['Bård Knutsen Skorgen', 'Bernts far. Född 1832, död 1914. Stenarbetare i Ålesund.', 'NB7'],
   berthe: ['Berthe Olsdatter', 'Bernts mor, född i Borgund omkring 1832–1833. Hon dog 1909.', 'NB7'],
   jorgen: ['Jørgen Paulsen Tronstad', 'Regines far, torpare på Valderhaugstrand. Dog 1859.', 'Regine1871'],
@@ -94,7 +94,7 @@ for (const id of janssonBoys) {
 siblings(janssonBoys.map(id=>[id,'Bror']));
 relate('annaSofia','jacob','Far');
 relate('annaSofia','stina','Mor');
-relate('annaSofia','kristina','Trolig syster',null,true);
+relate('annaSofia','kristina','Syster');
 
 relate('regine','bernt','Make','Maka');
 relate('regine','nille','Mor');

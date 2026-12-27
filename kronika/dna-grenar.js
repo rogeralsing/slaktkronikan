@@ -172,7 +172,7 @@ function setupDnaGrenar(leaf) {
    area.append(line)
    let desc=count+' träffar'
    if(j===2)desc+=' · '+(i===3||i===6?'Via Bernts sida':i===4||i===5?'Via Regines sida':'Via Bernt och Regine')
-   if(j===1)desc+=' · R. F. hos Doris och Maud kan vara samma person.'
+   if(j===1)desc+=' · De två raderna för R. F. avser samma DNA-profil.'
    area.append(el('div','context',desc))
    area.append(el('div','context','Heldragen linje för belagda led. Streckad linje för osäkra led.'))
    for(const tree of trees)area.append(drawTree(tree))

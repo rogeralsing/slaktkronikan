@@ -18,6 +18,10 @@ Kör `python3 kronika/packa.py` efter ändringar och kontrollera resultatet för
 | `#graf` | Släktgraf med sökning, fjädrar och källor |
 | `#graf/maj` | Börja vid Maj-Britt. Även personaktens ID fungerar. |
 | `#attlingar` | Bernt Olaus Baardsens efterkommande, med de åtta barnen med Regine och den möjliga grenen genom Laura |
+| `#attlingar/dna` | [Norska DNA-träffar](../NORSKA-DNA.md) för Doris och Maud. Sök och spara det filtrerade urvalet som CSV. |
+| `#attlingar/dna/okopplade` | Arbetslista över profiler utan väg i grenöversikten. |
+| `#attlingar/dna/thrulines` | Ancestrys förslag per ana i de norska grenarna. |
+| `#attlingar/dna/teorier` | Theory of Family Relativity i de norska spåren, med avvisade förslag markerade. |
 | `#attlingar/bernhard` | Bernhards efterkommande. Välj ett namn i trädet eller sök efter en startperson. |
 | `#slakttrad` | Maj-Britts antavla från vänster till höger. Båda föräldragrenarna visas samtidigt. |
 | `#slakttrad/astrid` | Astrid Karlssons antavla. Öppna en gren för att se föräldrarna. Streckade linjer markerar osäker härstamning. |

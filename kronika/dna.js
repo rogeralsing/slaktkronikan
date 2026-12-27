@@ -147,6 +147,7 @@ function dnaPage() {
     <div class="dna-opening">
       <div class="kicker ruled">Vem var Maj-Britts far?</div>
       <h1>DNA-spåren</h1>
+      ${typeof norskaPage==='function' ? `<a class="dna-branches-link" href="#attlingar/dna">Norska DNA-träffar ${svg('right')}</a>` : ''}
       <p>Rutan för fadern är tom i födelseboken. Ett sekel senare leder en DNA-träff oss till en flicka som döptes i Ålesund året före Maj-Britts födelse.</p>
       ${typeof dnaGrenarPage==='function' ? `<a class="dna-branches-link" href="#dna/grenar">Jämför kandidaternas släktträd ${svg('right')}</a>` : ''}
     </div>
@@ -304,7 +305,7 @@ function dnaPage() {
           <tbody>${dnaNotes.perAna.map(([name,branch,d,m])=>`<tr><th scope="row">${name}<br><small>${name==="Ragnhild Hellebostad"?"Via Paul ifrågasatt":name==="K. K."?"Troligen Kristian · via Rickard":"Förslag via "+branch}</small></th><td>${d ?? '–'}</td><td>${m ?? '–'}</td></tr>`).join('')}</tbody>
           <tfoot><tr><th scope="row">Antal träffar</th><td>${dnaNotes.perAna.filter(r=>r[2]!=null).length}</td><td>${dnaNotes.perAna.filter(r=>r[3]!=null).length}</td></tr></tfoot>
         </table>
-        <p>Streck betyder att vi inte såg namnet i de norska diagrammen för den systern. R. F. har olika könsmarkörer. Vi vet inte om initialerna avser samma person.</p>
+        <p>Streck betyder att vi inte såg namnet i de norska diagrammen för den systern. Länkarna för R. F. går till samma DNA-profil trots olika könsmarkörer. Ancestry förkortar andrea_haahjem till andrea_haa.</p>
         <p>Ragnhilds 14 cM är en träff hos Maud. Vägen till Paul är osäker. Två olika Magnus var gifta med var sin Brit, och i de norska böckerna går familjerna att skilja åt.</p>
         <p>${dnaNotes.jennyUSA}</p>
       </details>

@@ -52,7 +52,7 @@ function includeTreeAncestors(members,graph) {
       const role = attlingarAnroller[a] || 'Förälder';
       const relation = type==='fosterförälder' ? 'Foster'+role.toLowerCase() :
         type==='adoptivförälder' ? 'Adoptiv'+role.toLowerCase() : role;
-      const prefix = {öppen:'Möjlig',omstridd:'Omstridd',uppgift:'Uppgiven'}[status];
+      const prefix = {sannolik:'Sannolik',öppen:'Möjlig',omstridd:'Omstridd',uppgift:'Uppgiven'}[status];
       person.parents.set(id,prefix ? prefix+' '+relation.toLowerCase() : relation);
       if (!members.has(id)) {
         members.set(id,{name:node.name,years:node.years,graphId:a,parents:new Map(),groups:[]});
@@ -75,10 +75,11 @@ function treeParentRole(child,id,role,status,band,imported) {
     // Samma formulering som i biografins familjekrets, även vid flera fadersspår.
     const relative = kin[child]?.find(person=>person.id===id);
     if (relative) return relative.role;
-    if (child==='laura') return id==='ane' ? 'Mor' : 'Far';
+    if (child==='laura') return id==='ane' ? 'Mor' : 'Sannolik far';
     if (child==='oddPeder' && id==='oleanna') return 'Mor';
   }
   return ({
+    sannolik:'Sannolik '+noun,
     osäker:'Möjlig '+noun,
     olikaFäder:'Omstridd far',
     hushåll:role+' i hushållet'
@@ -204,7 +205,7 @@ function treeParents(members, root) {
   const order = role=>role.toLowerCase().includes('mor') ? 0 : 1;
   const links = [...parents].sort((a,b)=>order(a[1])-order(b[1])).map(([id,role])=>{
     const parent = members.get(id);
-    const tentative = /^(Möjlig|Trolig|Förmodad|Uppgiven|Omstridd)/.test(role);
+    const tentative = /^(Möjlig|Trolig|Sannolik|Förmodad|Uppgiven|Omstridd)/.test(role);
     return `<a class="tree-parent${tentative?' tentative':''}" href="${treeLink(id)}">
       ${treePortrait(id,parent)}
       <span><span class="tree-parent-role">${treeText(role)}</span> ${treeYears(parent)}
@@ -237,6 +238,7 @@ function attlingarPage(key) {
         const nested = repeated ? '' : branches(child,level+1);
         const details = [note,person.note,repeated?'Visas också i en annan gren.':''].filter(Boolean).join(' ');
         const label = {
+          sannolik:'Sannolikt föräldraskap',
           osäker:'Osäkert föräldraskap',
           omstridd:'Omstritt föräldraskap',
           olikaFäder:'Olika uppgifter om fadern',
@@ -279,6 +281,7 @@ function attlingarPage(key) {
       </div>
     </div>
     <p class="tree-error" role="alert"></p>
+    ${!fromFile && typeof norskaIngang==='function' ? norskaIngang() : ''}
     <div class="tree-root">
       ${treePortrait(root,start)}
       <div class="tree-root-info">

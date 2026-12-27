@@ -44,7 +44,7 @@ public_text = {
 
 html = (root / "index.html").read_text(encoding="utf-8")
 html = html.replace('  <script defer src="kronika/dna-privat.js"></script>\n', '')
-html = re.sub(r'  <(?:script|link) [^\n]*"kronika/(?:attlingar|graf|dna-grenar)[^\n]*\n', '', html)
+html = re.sub(r'  <(?:script|link) [^\n]*"kronika/(?:attlingar|graf|dna-grenar|norska)[^\n]*\n', '', html)
 if "kronika/graf" in html or any((dest / "kronika").glob("graf*")):
     raise ValueError("Den privata släktgrafen får inte ingå i den offentliga kopian.")
 if "dna-privat" in html or (dest / "kronika/dna-privat.js").exists():

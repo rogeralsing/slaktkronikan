@@ -2,12 +2,12 @@
 
 **Person-ID:** `jacob-erson`  
 **Livsdata:** 1811 – okänt  
-**Roll i utredningen:** Sågare i Fröskog. Sannolik far till Anna Sofia.  
-**Status:** Privat forskningsakt. Släktskapet till Anna Sofia är en sammanvägd bedömning.
+**Roll i utredningen:** Sågare i Fröskog. Far till Anna Sofia.  
+**Status:** Privat forskningsakt. Anna Sofias födelsenotis i [Fröskog C/5, s. 134 nr 11](https://sok.riksarkivet.se/bildvisning/C0045660_00079) anger båda föräldrarna. [R124]
 
 Jacob, även skriven Jakob, var född i Holm i Älvsborgs län enligt 1870 års utdrag. År 1860 kallas han sågare. Förnamnet är då förkortat till J. Hans hustru [Stina Larsdotter](stina-larsdotter.md) står närmast efter honom. De har [åtta barn i hushållet](../kronika/portratt/sagaren1860.jpg). [R120]
 
-År 1870 i Christinedal läses yrket som faktor. Då finns Lars Gustaf, Jonas, Betty, Johan, Christina och Mathilda kvar. Den äldsta dottern A., född 1843, kan med stor sannolikhet följas som [Anna Sofia](anna-sofia-jacobsdotter.md), som 1864 fick flyttattest till Stockholm. Barnet E., fött 1849, är ännu inte identifierat till fullt namn. [R120, R121]
+År 1870 i Christinedal läses yrket som faktor. Då finns Lars Gustaf, Jonas, Betty, Johan, Christina och Mathilda kvar. Den äldsta dottern A., född 1843, var [Anna Sofia](anna-sofia-jacobsdotter.md), som 1864 fick flyttattest till Stockholm. Barnet E., fött 1849, är ännu inte identifierat till fullt namn. [R120, R121]
 
 Stina anges som änka vid flytten 5 juli 1878. Sök Jacobs dödsnotis från tiden mellan folkräkningen 1870 och den flytten. Arbetsgivaren framgår inte av de granskade raderna. [R122]
 

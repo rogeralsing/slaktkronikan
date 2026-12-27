@@ -18,7 +18,7 @@ const nameIndex = (id)=>normalize([printName(id),labels[id],people[id]?.[0],live
 
 panels.aboutBook = () => heading('Om krönikan','Mormors släkt') +
   `<p>Vem var Maj-Britts far? Den frågan förde oss från Hammar vid Vättern till Stockholm och vidare till Norge. Här samlar vi berättelserna om människorna vi mött på vägen.</p>
-  <h3>Att läsa trädet</h3><p>Trädet utgår från Maj-Britt. Karl Evald Westman är hennes förmodade far enligt familjens bedömning. En streckad linje markerar ett obekräftat föräldraskap. För Karl Evalds egen far visar vi två hypoteser sida vid sida.</p>
+  <h3>Att läsa trädet</h3><p>Trädet utgår från Maj-Britt. Karl Evald Westman är hennes förmodade far. En streckad linje markerar ett obekräftat föräldraskap. För Karl Evalds egen far visar vi två hypoteser sida vid sida.</p>
   <h3>Bilder och källor</h3><p>De runda porträtten är AI-genererade akvareller efter fotografier i familjens album och släktträd. Bernts porträtt följer familjens identifiering av mannen bredvid Regine 1912. Där vi saknar porträtt visas initialer. Öppna porträttet mitt i en familjekrets för att se fotografiet som akvarellen bygger på. Vissa fotografier har koloriserats.</p><p>Under varje händelse kan du läsa vilka handlingar uppgifterna bygger på. Några arkiv kräver inloggning eller biblioteksbesök.</p>
   <p class="fineprint">${artInfo}</p><a class="source" href="#1890">Läs krönikan år för år, 1890–1951 ${svg('right')}</a>`;
 panels.gallery = id=>heading('Bilder och handlingar',printName(id))+imageList(photosOf(id));
@@ -168,59 +168,99 @@ function biography(id) {
   </div>`;
 }
 
-// Varje led upptar en egen rad. Båda fadershypoteserna syns från början.
+panels.ana = id=>{
+  const person = grafData.nodes.find(node=>node.id===id);
+  const evidence = person.evidence.map(text=>`<p>${treeText(text)}</p>`).join('');
+  const images = person.archive.map(([url,label])=>`<a class="source" href="${treeText(url)}"
+    target="_blank" rel="noopener noreferrer"><span>${treeText(label)}</span>${svg('out')}</a>`).join('');
+  return heading('Angranskning',treeText(person.name))+evidence+
+    (images ? '<h3>Riksarkivet</h3>'+images : '')+
+    `<a class="source" href="${treeText(grafSourceUrl(person.review || person.source))}"
+      target="_blank" rel="noopener noreferrer">Hela granskningen ${svg('out')}</a>`;
+};
+
+// Öppna föräldralänkar markeras även i de äldre leden.
+function astridAnor() {
+  const people = new Map(grafData.nodes.map(person=>[person.id,person]));
+  const parents = grafData.links.filter(link=>link.type==='förälder');
+  const root = people.get('astrid');
+  function branch(person, status, inherited) {
+    const links = parents.filter(link=>link.b===person.id);
+    const uncertain = status==='öppen';
+    const conditional = inherited || uncertain;
+    const mark = uncertain ? 'Möjlig förälder' : '';
+    const name = treeText(person.name);
+    const label = `<span>${name}</span> ${treeYears(person)} ${mark ? `<em>${mark}</em>` : ''}`;
+    const actions = `<span class="ana-actions">
+      <button data-ana="${person.id}" aria-label="Källor för ${name}">Källor</button>
+      <a href="#graf/${person.id}" aria-label="Visa ${name} i släktgrafen">Graf</a>
+    </span>`;
+    const missing = person.id==='amanda-karlsdotter' || person.id==='ana-maria-josefina-andersdotter'
+      ? '<li class="tree-marked"><div class="tree-row"><em>Far okänd</em></div></li>' : '';
+    const list = links.map(link=>branch(people.get(link.a),link.status,conditional)).join('');
+    const content = list ? `<details ${uncertain ? '' : 'open'}>
+      <summary class="tree-row">${label}</summary><ul>${missing}${list}</ul>
+    </details>` : `<div class="tree-row">${label}</div>`;
+    return `<li class="${conditional ? 'tree-marked' : ''}">${actions}${content}</li>`;
+  }
+  return `<div class="descendants antavla">
+    <a class="quiet" href="#slakttrad">${svg('left')}Släktträd</a>
+    <h1>Astrids anor</h1>
+    <div class="tree-key"><span>Belagt släktled</span><span>Osäker härstamning</span></div>
+    <div class="tree-branches"><ul>${branch(root,'belagd',false)}</ul></div>
+  </div>`;
+}
+
 // Den gamla länken #slakttrad/karl går till samma vy som #slakttrad.
 function ancestry(branch) {
+  if (branch==='astrid') return astridAnor();
   const older=branch==='norge';
-  const nodes=[
-    // Person, generation från roten, mittkolumn på en skala 0–20, år
-    ['maj',0,10], ['astrid',1,4], ['karl',1,14],
-    ['amanda',2,2], ['ferdinand',2,6], ['berntine',2,10],
-    ['johan',2,14], ['aldre',2,18],
-    ['regine',3,older?5:8], ['bernt',3,older?15:12]
-  ];
-  const paths=[
-    ['maj','astrid'],['maj','karl'],
-    ['astrid','amanda'],['astrid','ferdinand'],
-    ['karl','berntine'],['karl','johan'],['karl','aldre'],
-    ['berntine','regine'],['berntine','bernt']
-  ];
-  if (older) {
-    nodes.push(['nille',4,3,'ca 1815–1908'],['jorgen',4,7,'ca 1815–1859'],
-      ['berthe',4,13,'ca 1832–1909'],['bard',4,17,'1832–1914']);
-    paths.push(['regine','nille'],['regine','jorgen'],['bernt','berthe'],['bernt','bard']);
-  }
-  // Samma relation styr bildtexten i familjekretsen och markeringen i trädet.
-  const hypotheses=new Map();
-  const branches=paths.map(([child,parent])=>{
-    const relation=kin[child].find(member=>member.id===parent);
-    if (relation.uncertain) hypotheses.set(parent,relation.role);
-    return `<path ${relation.uncertain?'class="unproven"':''} data-child="${child}" data-parent="${parent}"/>`;
-  }).join('');
-  const cards=nodes.map(([id,generation,col,years])=>{
-    const role=hypotheses.get(id);
-    const tag=lives[id]?'a':'button';
-    const action=notices[id]?`data-notice="${id}"`:`href="#person/${id}"`;
-    const compact={johan:'Johan Emil Westman',aldre:'Carl Evald Jansson',ferdinand:'Ferdinand',
-      karl:'Karl Evald Westman',regine:'Regine Oline',bernt:'Bernt Olaus'}[id] || callName(id);
-    const name=printName(id);
-    const yearLabel=years || lives[id].years;
-    return `<${tag} ${action} data-ancestor="${id}" aria-label="${name}${role?', '+role:''}, ${yearLabel}"
-      style="grid-column:${col-1} / span 4;grid-row:${(older?5:4)-generation}"
-      class="ancestor ${role?'tentative':''} ${generation===0?'root':''} ${generation===1?'parent':''}">
-      ${portrait(id)}
-      <span class="lineage-name">${role?`<em>${role}</em>`:''}<span class="formal">${name}</span><span class="familiar">${compact}</span><small>${yearLabel}</small></span>
+  const generations=older ? 5 : 4;
+  const cards=[], branches=[];
+  let row=1;
+
+  // Varje person centreras över de rader som föräldrarna upptar.
+  function addPerson(id, generation, role='') {
+    const person=chronicleMembers.get(id);
+    const start=row;
+    const index=cards.length;
+    cards.push('');
+    if (generation<generations) {
+      for (const [parent,relation] of person.parents) {
+        // Översikten följer Maj-Britts två grenar i familjens träd.
+        if (id==='maj' && parent!=='astrid' && parent!=='karl') continue;
+        const uncertain=relation==='Mor' || relation==='Far' ? '' : relation;
+        addPerson(parent,generation+1,uncertain);
+        branches.push(`<path class="${uncertain?'unproven':''}" data-child="${id}" data-parent="${parent}"/>`);
+      }
+    }
+    if (row===start) row++;
+    const name=treeText(person.name);
+    const tag=notices[id] || person.graphId ? 'button' : 'a';
+    const action=notices[id] ? `data-notice="${id}"` :
+      person.graphId ? `data-ana="${person.graphId}"` :
+      `href="${lives[id] ? '#person/'+id : treeLink(id)}"`;
+    const size=generation===1?'root':generation===2?'parent':'';
+    cards[index]=`<${tag} ${action} data-ancestor="${id}"
+      style="grid-column:${generation};grid-row:${start} / ${row}"
+      class="ancestor ${role?'tentative':''} ${size}">
+      ${treePortrait(id,person)}
+      <span class="lineage-name">${role?`<em>${role}</em>`:''}${name}${treeYears(person)}</span>
     </${tag}>`;
-  }).join('');
+  }
+
+  addPerson('maj',1);
   return `<div class="tree">
     <div class="tree-heading"><h1>Släktträd</h1>
-      <a href="#slakttrad${older?'':'/norge'}">${svg(older?'chev':'up')}${older?'Dölj det äldsta ledet':'Visa Regines och Bernts föräldrar'}</a>
+      <a href="#slakttrad/astrid">${svg('right')}Visa Astrids anor</a>
+      <a href="#slakttrad${older?'':'/norge'}">${svg(older?'left':'right')}${older?'Visa färre generationer':'Visa fler generationer'}</a>
     </div>
-    <div class="grove">
+    <div class="grove" tabindex="0" role="region" aria-label="Maj-Britts släktträd">
       <img class="horizon" src="${water('hammar')}" alt="">
       <img class="horizon opposite" src="${water('alesund')}" alt="">
-      <div class="canvas"><svg class="branches" aria-hidden="true">${branches}</svg>
-        ${cards}
+      <div class="canvas" style="--generations:${generations}">
+        <svg class="branches" aria-hidden="true">${branches.join('')}</svg>
+        ${cards.join('')}
       </div>
     </div>
     <div class="tree-key"><span>Belagt släktskap</span><span>Hypotes</span></div>
@@ -239,17 +279,19 @@ function drawBranches() {
   const canvas=$('.canvas');
   if (!canvas) return;
   const edges=canvas.getBoundingClientRect();
-  const portraits={};
+  const cards=new Map();
   for (const node of canvas.querySelectorAll('.ancestor')) {
-    const face=node.querySelector('.likeness').getBoundingClientRect();
-    const tag=node.querySelector('.lineage-name').getBoundingClientRect();
-    portraits[node.dataset.ancestor]={x:face.x+face.width/2-edges.x,top:face.y-edges.y-3,bottom:tag.bottom-edges.y+5};
+    const box=node.getBoundingClientRect();
+    cards.set(node.dataset.ancestor,{
+      left:box.left-edges.left-5, right:box.right-edges.left+5,
+      y:box.top+box.height/2-edges.top
+    });
   }
   for (const path of canvas.querySelectorAll('.branches path')) {
-    const {x,top}=portraits[path.dataset.child];
-    const {x:x2,bottom}=portraits[path.dataset.parent];
-    const bend=(top-bottom)*.64;
-    path.setAttribute('d',`M${x} ${top} C${x} ${top-bend} ${x2} ${bottom+bend} ${x2} ${bottom}`);
+    const child=cards.get(path.dataset.child);
+    const parent=cards.get(path.dataset.parent);
+    const bend=(parent.left-child.right)*.55;
+    path.setAttribute('d',`M${child.right} ${child.y} C${child.right+bend} ${child.y} ${parent.left-bend} ${parent.y} ${parent.left} ${parent.y}`);
   }
 }
 const familySize = new ResizeObserver(drawBranches);
@@ -297,9 +339,9 @@ function navigate() {
     filterNames(searchText);
     $('#find').oninput=e=>filterNames(e.target.value);
   }
-  if (view==='slakttrad') {
+  if (view==='slakttrad' && key!=='astrid') {
     familySize.observe($('.canvas'));
-    for (const label of leaf.querySelectorAll('.lineage-name,.likeness')) familySize.observe(label);
+    for (const card of leaf.querySelectorAll('.ancestor')) familySize.observe(card);
   }
   if (view==='person' && saved?.turn) {
     $('.circle').dataset.current=saved.turn;
@@ -320,7 +362,7 @@ leaf.addEventListener('click',e=>{
     ring.innerHTML=familyRing(ring.dataset.family,Number(data.turn));
     ring.querySelector(`[aria-label="${which}"]`).focus({preventScroll:true});
   }
-  for(const key of ['citation','gallery','notice']) if(data[key]) show(key,data[key]);
+  for(const key of ['citation','gallery','notice','ana']) if(data[key]) show(key,data[key]);
   if ('story' in data || 'top' in data) {
     const dest='story' in data?$('.life-story'):leaf;
     dest.focus({preventScroll:true});

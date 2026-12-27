@@ -13,16 +13,17 @@ Anna Margaretha och [Carl Fredrik Westman](carl-fredrik-westman.md) gifte sig de
 
 När familjen flyttade från Nikolai till Hedvig Eleonora 1878 antecknades att Anna Margaretha var född i Wendel den 28 mars 1835. Samma datum och ort står vid flytten till Adolf Fredrik i april 1882 och vid återkomsten till Hedvig Eleonora i oktober. På alla tre uppslagen finns även Carl Fredrik, dottern Vendela och sonen Johan Emil. [R83]
 
-## Spåret till Vendel
+## Familjen i Vendel
 
-I familjens träd på MyHeritage har Anna Margreta Erngren samma födelsedatum och födelseort. Där uppges hennes far vara Per Erngren och hans mor Brita Wikström, även kallad Bengtsdotter. Stockholmsnotiserna namnger inte Anna Margarethas föräldrar.
+I födelseboken står **Anna Greta**, född den 28 mars 1835 och döpt den 30 mars. Föräldrarna var torparen **Per Erngren** och hans hustru **Greta Jansdotter** i Stubböl. Samma födelsedatum och föräldrar står i två husförhör. Där finns även syskonen Maja Stina och Carl Erik. [R123]
 
-Första steget är att kontrollera föräldrar och gård i [Vendels födelsebok C/7, 1829–1850](https://sok.riksarkivet.se/arkiv/btaTtTX9rH6cxG02H087k3) omkring den 28 mars 1835. Om husförhörslängden för gården visar att fadern föddes i Vendel 1808 bör han kunna följas i [C/6, 1792–1828](https://sok.riksarkivet.se/arkiv/bdaTtTX9rH6cxG02H087k3). Vi har kontrollerat Riksarkivets katalogposter för [C/7](https://data.riksarkivet.se/archive/btaTtTX9rH6cxG02H087k3.jsonld) och [C/6](https://data.riksarkivet.se/archive/bdaTtTX9rH6cxG02H087k3.jsonld). De två födelsenotiserna återstår att läsa.
+Husförhören anger att Per föddes i Dannemora 1808 och Greta i Vendel 1797. De kom från Dannemora 1834. Där föddes sonen Carl Erik den 25 december 1832. Födelsenotisen anger Pehr Erngren och Greta Jansdotter som föräldrar. [Dannemora C/3, bild 157 nr 31](https://sok.riksarkivet.se/bildvisning/C0003326_00157) Uppgiften om Brita Wikström som Pers mor behöver stöd i en källa som namnger hans föräldrar.
 
 ## Källor
 
 - **R12** – [Storkyrkoförsamlingen C I a 1/21, s. 435–436 nr 246](https://sok.riksarkivet.se/bildvisning/00007236_00220). Johan Emils födelse och dop.
 - **R83** – [Hedvig Eleonora B I a/22, s. 350 nr 2155, 1878](https://sok.riksarkivet.se/bildvisning/00012049_00124), [Adolf Fredrik B I a/16, s. 395, 18 april 1882](https://sok.riksarkivet.se/bildvisning/00027977_00372) och [Hedvig Eleonora B I a/26, bild 315, 31 oktober 1882](https://sok.riksarkivet.se/bildvisning/00012053_00315). Inflyttningsböcker.
+- **R123** – [Vendel C/7, s. 28 nr 16](https://sok.riksarkivet.se/bildvisning/C0005418_00036) · [A I/9a, s. 2](https://sok.riksarkivet.se/bildvisning/C0005384_00014) · [A I/10a, s. 2](https://sok.riksarkivet.se/bildvisning/C0005387_00014). Födelse och hushåll i Stubböl.
 - **NV** – [Oslo byfogd, borgerliga vigslar, protokoll II 6, s. 294 nr 2](https://media.digitalarkivet.no/view/50911/301). Sonens vigsel 1906.
 
 [Till personindex](../PERSONER.md) · [Källregister](../KÄLLOR.md) · [Utredningen](../UTREDNING.md)

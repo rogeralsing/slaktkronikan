@@ -15,9 +15,11 @@ const bookGroups = [
 const notices = {
   valborgLarsen: ['Valborg Bårdsen', 'Valborg Larsen föddes i Ålesund den 13 november 1902. Hon gifte sig med Arnljot Bjåstad 1930. I januari 1963 lystes det för Valborg Bjåstad och Karl Severin Bårdsen. Hon överlevde Karl med nästan tolv år och dog den 5 mars 1982.', 'ValborgLarsen SeverinLysning SeverinAnnons'],
   fredrik: ['Carl Fredrik Westman', 'Murarearbetare och far till Johan Emil. Familjen bodde vid Klockgjutaregränd i Gamla stan 1876.', 'R12'],
-  engren: ['Anna Margaretha Erngren', 'Född i Vendel den 28 mars 1835 enligt tre flyttböcker. Gift med Carl Fredrik Westman 1863. När hon födde Johan Emil i Stockholm 1876 var han hennes sjätte barn.', 'R12 R83'],
-  jacob: ['Jacob Erson', 'Sågare vid Christinedal i Fröskog. Troligen Anna Sofias far.', 'R120'],
-  stina: ['Stina Larsdotter', 'Troligen Anna Sofias mor. Familjen bodde vid Christinedal i Dalsland.', 'R120'],
+  engren: ['Anna Margaretha Erngren', 'Född i Vendel den 28 mars 1835 enligt tre flyttböcker. Gift med Carl Fredrik Westman 1863. När hon födde Johan Emil i Stockholm 1876 var han hennes sjätte barn.', 'R12 R83 R123'],
+  perErngren: ['Per Erngren', 'Torpare i Stubböl i Vendel. Husförhöret anger att han föddes i Dannemora 1808. Han och hustrun Greta Jansdotter kom därifrån 1834. Deras dotter Anna Greta föddes den 28 mars 1835.', 'R123'],
+  gretaJansdotterVendel: ['Greta Jansdotter', 'Född i Vendel 1797 enligt husförhöret. Hon bodde i Stubböl med maken Per Erngren och barnen Maja Stina, Carl Erik och Anna Greta.', 'R123'],
+  jacob: ['Jacob Erson', 'Sågare i Lisefors i Fröskog när dottern Anna Sofia föddes 1843. Familjen bodde senare vid Christinedal.', 'R124 R120'],
+  stina: ['Stina Larsdotter', 'Mor till Anna Sofia, född den 26 mars 1843 i Lisefors. Familjen bodde senare vid Christinedal i Dalsland.', 'R124 R120'],
   kristina: ['Kristina Jakobsson', 'Strykerska, född 1856. Sannolikt syster till Anna Sofia.', 'R113 R119'],
   bard: ['Bård Knutsen Skorgen', 'Bernts far. Född 1832, död 1914. Stenarbetare i Ålesund.', 'NB7'],
   berthe: ['Berthe Olsdatter', 'Bernts mor, född i Borgund omkring 1832–1833. Hon dog 1909.', 'NB7'],
@@ -73,8 +75,8 @@ for (const id of janssonBoys) {
   relate(id,'olofJ','Far','Son');
 }
 siblings(janssonBoys.map(id=>[id,'Bror']));
-relate('annaSofia','jacob','Trolig far',null,true);
-relate('annaSofia','stina','Trolig mor',null,true);
+relate('annaSofia','jacob','Far');
+relate('annaSofia','stina','Mor');
 relate('annaSofia','kristina','Trolig syster',null,true);
 
 relate('regine','bernt','Make','Maka');

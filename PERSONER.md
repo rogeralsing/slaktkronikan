@@ -64,8 +64,8 @@ Registret kompletterar [överlämningen](Westman-Codex-handoff.md). En person ha
 | [Karl Evald Jansson (den äldre)](personer/karl-evald-jansson-aldre.md) | 1876-10-03 – 1939-02-21 | Separat identitet; möjlig biologisk far till Bertines barn. |
 | [Olof Jansson](personer/olof-jansson.md) | 1838-07-21 – 1894-01-31 | Far till Carl Evald Jansson. Timmerman och snickare i Stockholm. |
 | [Anna Sofia Jacobsdotter](personer/anna-sofia-jacobsdotter.md) | 1843-03-26 – okänt | Mor till Carl Evald Jansson. |
-| [Jacob Erson](personer/jacob-erson.md) | 1811 – okänt | Sågare i Fröskog. Sannolik far till Anna Sofia. |
-| [Stina Larsdotter](personer/stina-larsdotter.md) | 1818 – okänt | Sannolik mor till Anna Sofia och mormor till Carl Evald. |
+| [Jacob Erson](personer/jacob-erson.md) | 1811 – okänt | Sågare i Fröskog. Far till Anna Sofia. |
+| [Stina Larsdotter](personer/stina-larsdotter.md) | 1818 – okänt | Mor till Anna Sofia och mormor till Carl Evald. |
 | [Kristina Jakobsson](personer/kristina-jakobsson.md) | 1856-11-19 – okänt | Strykerska. Sannolik syster till Anna Sofia. |
 | [Lars Gustaf Jakobsson](personer/lars-gustaf-jakobsson.md) | 1844-12-31 – möjligen 1915-02-10 | Arbetare. Sannolik bror till Anna Sofia. |
 | [Olof Albert Jansson](personer/olof-albert-jansson.md) | 1871-07-05 – 1887-03-02 | Äldre bror till Carl Evald Jansson. |

@@ -19,9 +19,10 @@ Kör `python3 kronika/packa.py` efter ändringar och kontrollera resultatet för
 | `#graf/maj` | Börja vid Maj-Britt. Även personaktens ID fungerar. |
 | `#attlingar` | Bernt Olaus Baardsens efterkommande, med de åtta barnen med Regine och den möjliga grenen genom Laura |
 | `#attlingar/bernhard` | Bernhards efterkommande. Välj ett namn i trädet eller sök efter en startperson. |
-| `#slakttrad` | Maj-Britt med Astrid och den förmodade fadern Karl Evald Westman samt de två hypoteserna om hans far |
+| `#slakttrad` | Maj-Britts antavla från vänster till höger. Båda föräldragrenarna visas samtidigt. |
+| `#slakttrad/astrid` | Astrid Karlssons antavla. Öppna en gren för att se föräldrarna. Streckade linjer markerar osäker härstamning. |
 | `#slakttrad/karl` | Äldre direktlänk som nu öppnar samma träd |
-| `#slakttrad/norge` | Samma hypotes med ytterligare en generation i Norge |
+| `#slakttrad/norge` | Ytterligare en generation på båda sidor av trädet. |
 | `#dna` | DNA-spåren, prövning av möjliga fäder, triangulering och källor |
 | `#dna/grenar` | Jämför kandidater och öppna släktvägarna via Bernt, Regine och Barbaras gren. En bock visar en möjlig väg. |
 | `#biografier` | Personregister med sökning på namn och plats |

@@ -56,8 +56,75 @@ const sources = {
   Johan1926: [["Bergen 1926, nr 921–922", "https://media.digitalarkivet.no/db50002956100007"]],
   Johan1928: [["Bremens passagerarlista, John och Katherine Baardsen", "https://www.public-juling.de/passagierlisten/listen.php?ArchivIdent=AIII15-19.09.1928_U&pass=Baardsen&abreisehafen=Bremen&ankunftshafen=New%20York&ID=329259&lang=de"]],
   Johan1972: [["Johan Nikolai, dödsregistret 1972", "https://www.digitalarkivet.no/en/view/387/pc00000002091570"]],
-  SeverinDop: [["Ålesund, dop 1896", "https://www.digitalarkivet.no/en/view/255/pd00000027014275"], ["Ålesund, dop 1896", "https://www.digitalarkivet.no/en/view/255/pd00000000371693"]],
-  Severin1910: [["Ålesund, konfirmation 1910", "https://www.digitalarkivet.no/en/view/279/pk00000001962387"]],
+  SeverinDop: [
+    ["Ålesund, klockarboken 1896, s. 127 nr 74. Född 15 mars", "https://media.digitalarkivet.no/kb20070822620132"],
+    ["Ministerialboken, s. 45 nr 74. Otydlig födelsemånad", "https://media.digitalarkivet.no/kb20050414010798"],
+    ["Dopet i avskrift, födelsedag 15 mars", "https://www.digitalarkivet.no/en/view/255/pd00000027014275"],
+    ["Andra avskriften anger 15 maj", "https://www.digitalarkivet.no/en/view/255/pd00000000371693"]
+  ],
+  Severin1910: [["Konfirmationen den 3 april 1910, s. 88 nr 36", "https://media.digitalarkivet.no/kb10051101273091"], ["Ålesund, konfirmation 1910", "https://www.digitalarkivet.no/en/view/279/pk00000001962387"]],
+  Severin1918: [
+    ["Polititidende 1918, s. 243, B nr 5. Gripandet och domen", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2022021681012_001_0249/full/0,2400/0/native.jpg"],
+    ["Adressboken 1917–18, Ålesund s. 9, hjälparbetare", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2015110981014_001_0041/full/0,2400/0/native.jpg"]
+  ],
+  SeverinFoto: [
+    ["Oslo politikammer, Forbryteralbum I nr 19, 1920–21, s. 27. Övre raden, femte bilden", "https://media.digitalarkivet.no/db60075647000027"],
+    ["Porträtt nr 17394 med födelsedag och födelseort", "https://www.digitalarkivet.no/view/84/pc00000003945099"],
+    ["Hela albumsidan", "@severin-album"], ["Familjens kolorerade version", "@severin-farg"]
+  ],
+  Severin1921: [
+    ["Polititidende 1921 nr 26, s. 274, B nr 18. Signalement och gripande", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2022021581034_001_0280/full/0,2400/0/native.jpg"],
+    ["Polititidende 1921 nr 78, s. 548, D 1. Straffstart och planerad frigivning", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2022021581034_001_0554/full/0,2400/0/native.jpg"]
+  ],
+  Severin1922: [
+    ["Polititidende 1922 nr 38, s. 322, B nr 60. Född 15 mars 1896", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2022021581032_001_0330/full/0,2400/0/native.jpg"],
+    ["Ålesund kretsfengsel, häktesboken nr 74. Samma namn, yrke och datum för häktestiden. Födelsedagen ser ut som 5 mars", "https://media.digitalarkivet.no/db60160918000011"]
+  ],
+  Severin1923: [
+    ["Polititidende 1923 nr 71, s. 582, C nr 12. Domen och transporten", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2022021681006_001_0588/full/0,2400/0/native.jpg"],
+    ["Polititidende 1923 nr 59, s. 516, B nr 33. Frikänd i juni, gripen i augusti", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2022021681006_001_0522/full/0,2400/0/native.jpg"],
+    ["Polititidende 1924 nr 11, s. 232. Frigivningslistan hänvisar till domen", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2022021581036_001_0238/full/0,2400/0/native.jpg"],
+    ["Polisens notis om de två besluten", "@severin-frikand"]
+  ],
+  SeverinOl: [["Romsdals Budstikke 5 september 1923, s. 3", "https://www.nb.no/items/9c85677191d813e58cbf10b2dec39dd1?page=2"], ["Tidens Krav 6 september 1923, s. 2", "https://www.nb.no/items/c2dfd1f4d14c280195fb00333e8fec87?page=1"]],
+  Severin1927: [
+    ["Polititidende 1927, s. 386 nr 19. Dom den 20 maj", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2022021881022_001_0392/full/0,2400/0/native.jpg"],
+    ["Polititidende 1927, s. 366 nr 19. Gripandet den 1 maj", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2022021881022_001_0372/full/0,2400/0/native.jpg"]
+  ],
+  SeverinGata: [
+    ["Adressboken 1940–41, Ålesund s. 33. Karl S. Baardsen på nummer 6", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2015110981025_001_0029/full/0,2400/0/native.jpg"],
+    ["Samma bok, s. 36. Valborg Bjaastad på nummer 17 c", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2015110981025_001_0032/full/0,2400/0/native.jpg"],
+    ["Karls adress i samma bok", "@severin-1940"]
+  ],
+  SeverinPress: [
+    ["Sunnmøre Arbeideravis 25 juni 1945, s. 2. Förhöret med Karl Severin Bårdsen", "https://www.nb.no/items/e08162d679a17663070a8c346fce36e9?page=1&searchText=%22Karl%20Severin%20B%C3%A5rdsen%22"],
+    ["Sunnmørsposten 22 juni 1945, s. 3. Karl Sevrin Bårdsen", "https://www.nb.no/items/aba7e01c630c202e6dfed33964800371?page=2&searchText=%22Karl%20Sevrin%20B%C3%A5rdsen%22"],
+    ["Familjens klipp från 25 juni. Text saknas mellan delarna", "@severin-1945"]
+  ],
+  SeverinSak: [
+    ["Sunnmøre poliskammare, landssvikregistret. Karl Sevrin Baardsen, född 15 mars 1896, Anr. 412", "https://www.digitalarkivet.no/view/487/pc00000004763204"],
+    ["Sunnmørsposten, s. 3. Sök på uppgiften om häktningsbeslut för hela gruppen", "https://www.nb.no/items/aba7e01c630c202e6dfed33964800371?page=2&searchText=%22Over%20samtlige%20siktede%22"],
+    ["Nasjonalarkivet om landssvikärenden och hur man får se en akt", "https://www.nasjonalarkivet.no/veiledere/landssvik/"]
+  ],
+  SeverinAdress: [
+    ["Adressboken 1946–47, Ålesund s. 44. Karl och Knuts firma", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2015110981027_001_0052/full/0,2400/0/native.jpg"],
+    ["Adressboken 1944–45, Ålesund s. 44", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2015110981026_001_0064/full/0,2400/0/native.jpg"],
+    ["Adressboken 1956–57, Ålesund s. 49", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2015110981034_001_0057/full/0,2400/0/native.jpg"]
+  ],
+  SeverinLysning: [
+    ["Norsk Lysingsblad 3 januari 1963, s. 2. Karl Severin Bårdsen och Valborg Bjåstad", "https://www.nb.no/items/bff8e9bcce58361cb56fe3b30072f140?page=1&searchText=%22Karl%20Severin%22"],
+    ["Sunnmørsposten 22 januari 1963, s. 4", "https://www.nb.no/items/5080263e4027bf8b187881135ac7dd1e?page=3&searchText=%22Valborg%20Bj%C3%A5stad%22"],
+    ["Sunnmøre Arbeideravis 23 januari 1963, s. 3", "https://www.nb.no/items/196633b7db8ce5b9aea16defd8ce4b1a?page=2&searchText=%22Valborg%20Bj%C3%A5stad%22"]
+  ],
+  ValborgLarsen: [
+    ["Valborgs dop i Ålesund 1903", "https://www.digitalarkivet.no/en/view/255/pd00000000389459"],
+    ["Valborg Larsen och Arnljot Ingebjørn Bjåstad, vigsel 1930", "https://www.digitalarkivet.no/en/view/327/pv00000006145662"],
+    ["Vigsel i Borgund, 29 augusti 1930, s. 223 nr 35", "https://media.digitalarkivet.no/kb20050414010666"],
+    ["Arnljot Bjåstads dödsanmälan 1934, nr 30", "https://www.digitalarkivet.no/view/433/pc00000004475219"],
+    ["Valborg Baardsen, dödsregistret 1982", "https://www.digitalarkivet.no/en/view/387/pc00000003790693"]
+  ],
+  SeverinPension: [["Adressboken 1965–66, Ålesund s. 27. Karl och Knut", "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digitidsskrift_2015110981043_001_0035/full/0,2400/0/native.jpg"]],
+  SeverinAnnons: [["Sunnmørsposten 28 mars 1970, s. 8", "https://www.nb.no/items/cbc0256c625a70c005f5bc61757f67c3?page=7&searchText=B%C3%A5rdsen"], ["Sunnmørsposten 31 mars 1970, s. 12", "https://www.nb.no/items/4e887596720d4802ac8901433f89c951?page=11&searchText=B%C3%A5rdsen"]],
   Severin1970: [["Karl Severin, dödsregistret 1970", "https://www.digitalarkivet.no/en/view/387/pc00000001797904"]],
   PeterDop: [["Ålesund, dop 1882", "https://www.digitalarkivet.no/en/view/255/pd00000000592541"]],
   Peter1897: [["Ålesund, konfirmation 1897", "https://www.digitalarkivet.no/en/view/279/pk00000000811836"]],

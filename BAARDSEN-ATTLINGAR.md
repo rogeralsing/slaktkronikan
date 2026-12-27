@@ -13,7 +13,7 @@ Den kända linjen genom Bernhard och Jenny går vidare till systrarna [Barbara o
 | [Knut Anton Martin](personer/knud-anton-martin-baardsen.md), 1890 | [Ragnhild Mary](personer/ragnhild-mary-baardsen.md) och [Bjarne Perry](personer/bjarne-perry-baardsen.md) i folkräkningen 1920. Roger uppger ytterligare en son. | Enligt Roger och B04 verkar den biologiska grenen ha upphört. Dottern adopterade. Inga egna barn är kända för sönerna. |
 | [Peder Johan](personer/johan-peder-baardsen.md), 1892 | Utvandrade 1909 till en bror i Amerika. En vigsel 1915 i New York gäller en namne. Gift med systerdottern Marianne den 17 januari 1948. [R34] | Inga belagda barn. Mariannes son Bertil föddes 1918 och hade Gustaf Helmer Andersson som far. [R10, R11] |
 | [Marie Karoline](personer/marie-karoline-baardsen.md), 1894–1927 | [Ruth Bergljot Brekke](personer/ruth-bergljot-jangaard-baardsen.md), 1917–1993, och [Bernt Reidar Petter Søvik](personer/bernt-reidar-petter-sovik.md), 1925–2009. | Ruth gifte sig med Leon Arnold Brekke 1936. Bernt har ett möjligt vigselspår 1952. Inga barn är belagda. |
-| [Karl Severin](personer/karl-severin-baardsen.md), 1896 | Ogift 1920, död i Ålesund 1970. | Inga belagda barn. |
+| [Karl Severin](personer/karl-severin-baardsen.md), 1896 | Ogift 1920. Lysning med [Valborg Bjåstad, född Larsen](personer/valborg-larsen.md) 1963. Hon står som hustru i [dödsannonsen](kronika/portratt/severin-annons.jpg) 1970. | Inga belagda barn. |
 
 ## Vilka släktled går att följa?
 

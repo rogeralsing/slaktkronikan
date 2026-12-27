@@ -200,7 +200,7 @@ const attlingarNotiser = {
   peter: 'Inga barn belagda.',
   nikolai: 'Gift med Katherine Marie Baardsen. Inga barn belagda.',
   peder: 'Gift med systerdottern Marianne 1948. Inga gemensamma barn belagda.',
-  severin: 'Inga barn belagda.',
+  severin: 'Gift med Valborg Bårdsen, född Larsen. Lysning i januari 1963. Inga barn belagda.',
   anita: 'Johansson-trädet anger Anita som Ragnhilds adoptivdotter.',
   bjarne: 'Inga egna barn kända enligt familjen.',
   birger: 'I Queens 1950 står Birger och Mildred med en treårig son. Johansson-trädet anger två söner.',

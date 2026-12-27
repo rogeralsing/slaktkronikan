@@ -371,3 +371,9 @@ Det går nu att jämföra två person-ID:n i [källkontrollen](kontrollera-kusin
 ### Samma dag · Ålesund byfogd
 
 [Sökningen efter arvingar](KUSINER-KAROLINE-BARNBARN.md#skiftearkivet-i-ålesund) gav tre volymer för 1951. Namnregistren och de tre ingångarna för året är spärrade. Digitalarkivets skannade skiftesmaterial för Ålesund gav inga träffar för 1968, 1977 eller 1990. Volymhänvisningar, skanningsintervall och ett oskickat norskt frågeutkast finns i rapporten. Inga nya föräldrauppgifter kom från de spärrade handlingarna.
+
+## 2026-12-27 – Karl Severin Baardsen och Valborg Larsen
+
+- **Rättelse till den första läsningen av B04.** Sökning på Karl Severin respektive Sevrin Bårdsen i Nasjonalbiblioteket och jämförelse med MyHeritage 14502171. [Förhöret](personer/karl-severin-baardsen.md#kipperviktorget-och-rättsuppgörelsen-1945) gällde en folksamling 1943 och möjliga följder för andra personer. Karl uppgav i sitt svar att han köpt sprit och tobak. Texten om sex månader förekommer bland äldre straff. Häktningsbeslut omnämns för gruppen. Kontrollera utfallet i Sunnmøre politikammer, Anr. 412. [NB123]
+- [Polisalbumet och rättsfallen](personer/karl-severin-baardsen.md#polisfotot-och-de-äldre-rättsfallen). Karl har bildnummer 17394 i albumet från 1920–21. Polititidende bekräftar 15 mars som födelsedag och häktningen 16 april–8 maj 1922. Ingen av de funna perioderna täcker mars. [NB122]
+- [Valborg](personer/valborg-larsen.md) identifierad genom Karls dödsannons, lysning, första vigseln och födelsedatumet i dödsregistret. Äktenskapet är belagt. Vigseldagen och eventuella barn återstår att kontrollera. Alla femton bilder i Johansson-profilen genomgångna. Inga ändringar i MyHeritage. [NB124, MH28]

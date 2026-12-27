@@ -135,6 +135,7 @@ Privat. Se [källregistret](KÄLLOR.md) och de länkade personakterna för origi
 | 1917-06-10 | Birger Emil Baardsen | Född i New York. | Personakt |
 | 1917-10-02 | Ruth Bergljot | Född, dotter till Marie Karoline och Petter Jangaard. | [Dop](https://goto.digitalarkivet.no/kb10051101282023) |
 | 1918-01-28 | Margareta | Flytt till Matteus. Åter i Solna 3 juli. | R10, R15 |
+| 1918-02-09 | [Karl Severin](personer/karl-severin-baardsen.md) | Dömd till 60 dagars fängelse efter gripande för misstänkt inbrottsstöld. | NB122 |
 | 1918-07-29 | Lina, sannolikt Johan Nikolais hustru | Död i Seattle enligt [annonsen](kronika/portratt/lina1918.jpg) den 10 oktober. | NB71 |
 | 1918-09-03 | [Bertil Torbjörn Andersson](personer/bertil-torbjorn-andersson.md) | Född i Stockholm, son till Marianne | R10, R11 |
 | 1919-08-14 | Karl Evald Westman | Första ankomsten till Svartsjö, 16 år gammal. | R37 |
@@ -149,11 +150,15 @@ Privat. Se [källregistret](KÄLLOR.md) och de länkade personakterna för origi
 | 1920-12-01 | Bernt, Regine och barnen | Familjen hade tre av de sju lägenheterna på Øvre Strandgate 6 i Ålesund. Bernt arbetade för Oljekompaniet Norrøna. Johan, Bernhard och Karl arbetade för Knut. | NB16, NB20, NB21 |
 | 1920-10-29 | [Nelly Marie Paulsen](personer/nelly-marie-paulsen.md) | Född | Personakt |
 | 1921 och 1922 | Augusta Lothigius | Döbelnsgatan 35, två trappor. Adressen finns även i kalendrarna 1920 och 1923. På nr 52 låg plåtslageriet A. Thomanders efterträdare. | A11, A13, A14, A18 |
+| 1921-03-28 och 31 | Karl Severin | Greps i Kristiania och fördes till Ålesund. | [Polititidende](kronika/portratt/severin-1921.jpg) |
+| 1921-05-19 | Karl Severin | Straffstart. Planerad frigivning 24 oktober. | NB122 |
 | **1921-07-22** | Karl Evald Westman | **Lämnade Svartsjö för hemorten.** Under friheten 1921–1922 gick han hemma arbetslös och fick löfte om arbete hos en plåtslagare i Stockholm. | R37 |
 | 1921-10-07 | [Jenny Regine](personer/jenny-r-baardsen.md) | Född i Ålesund, dotter till Bernhard och Jensine | Personakt |
+| 1922-01-10–11 | Sannolikt Karl Severin | Häktesboken i Ålesund, nr 51. Avvikande födelsedag. | NB122 |
 | **ca mars 1922** | Astrid | **Beräknad konceptionsperiod för Maj-Britt, ej exakt daterad** | B05; uppskattning |
 | 1922-03-12, 19, 26 | Marianne och Gustaf Helmer | Lysningar i Solna. Hagavägen 34 respektive 25. | R24 |
 | 1922-03-27 | Knut Baardsen | Annons för rörläggarfirman på Storgaten 18 i Ålesund. | NB51 |
+| 1922-04-16–05-08 | Karl Severin | 22 dygn i häkte i Ålesund, frigiven med hänsyn till bevisläget. | [Polititidende](kronika/portratt/severin-1922.jpg), NB122 |
 | 1922-04-20 | Karl Evald Westman | Fyller 19 år | R07/H |
 | 1922-07-09 | Marianne och Gustaf Helmer Andersson | Vigsel. Hushållet på Nya Hagalund nr 55. | R10, R11, R24 |
 | **1922-07-20** | Karl Evald Westman | **Åter på Svartsjö** för sex månader efter beslut 12 juli. | R37 |
@@ -164,6 +169,7 @@ Privat. Se [källregistret](KÄLLOR.md) och de länkade personakterna för origi
 | 1923-04-20 | Maj-Britt | Dop enligt Adolf Fredriks dopbok. | R51 |
 | 1923-05-19–06-01 | Astrid och Maj-Britt | Flyttbevis 19 maj. Flytt 1 juni till morföräldrarna på Norrtorp i Långvik, Åmmeberg. | R49, R52, R53 |
 | 1923 | Karl Evald | Värnpliktskort klass 1923, Hagavägen 58, Hagalund | H |
+| 1923-09-05 | Karl Severin | Møre lagmannsrett dömde honom till åtta månaders fängelse för grov stöld. | [Polititidende](kronika/portratt/severin-1923.jpg), NB122 |
 | 1923-11-09–1924-11-09 | Karl Evald | Uppgivet tvångsarbete | H |
 | 1925-01-22 | Karl Evald | Ankomst till Stockholms stads rannsakningsfängelse. | R39 |
 | 1925-01-24 | Karl Evald | Aftonbladet rapporterar att han erkände stöld av drygt 300 kronor vid Drottninggatan och fick fem månaders straffarbete. | S52 |
@@ -180,6 +186,7 @@ Privat. Se [källregistret](KÄLLOR.md) och de länkade personakterna för origi
 | 1926-11-28 | Karl Evald | Strafftiden började. Två år och två dagar. | R27, R38 |
 | 1926-12-03 | Karl Evald | Ankomst till Långholmen från rannsakningsfängelset. | R38, H |
 | 1927-03-08 | Marie Karoline och Sigvart Kornelius Lauritz Søvig | Vigsel i Molde. Regine var vittne. | [Vigselbok](https://media.digitalarkivet.no/view/39479/94) |
+| 1927-05-20 | Karl Severin | Sju månaders fängelse för grov stöld och fylleri. | [Polititidende](kronika/portratt/severin-1927.jpg), NB122 |
 | 1927-08-26 | Marie Karoline Søvik, född Baardsen | Död i Ålesund. Ruth och Bernt anges som efterlevande barn. | [Dödsanmälan](https://media.digitalarkivet.no/view/147310/10) · [Dödsannons](https://www.nb.no/items/37eba831585984242f134d24aca1eb34?page=2) |
 | 1928-09-10 | John och Kathrine Baardsen | Registrerade i Kristiansand med USA som hemvist och resmål. | [Emigrantprotokoll](https://www.digitalarkivet.no/en/view/557/pe00000000330282) |
 | 1928-09-19 | Johan Nikolai och Katherine | Möjlig träff på resan Bremen–New York. | Personakt |
@@ -221,7 +228,7 @@ Privat. Se [källregistret](KÄLLOR.md) och de länkade personakterna för origi
 | 1944-02-11–17 | Karl Evald | Häktning för försök till grov stöld på Alströmergatan. | S52 |
 | 1944-06-30 | Karl Evald | Aftonbladet uppger ett år och sex månaders straffarbete och att en annan åtgärd skulle ersätta straffet. | S52 |
 | 1944-07-19–1946-09-26 | Karl Evald | Uppgiven straffperiod, Hall; utskriven på prov, förpassad Stockholm | H |
-| 1945 | Karl Severin Baardsen | Uppgiven dom i Norge; original saknas | B04 |
+| 1945-06-22 och 25 | [Karl Severin Baardsen](personer/karl-severin-baardsen.md) | Pressreferat om förhöret rörande Kipperviktorget 1943. Ärende 412. Utgången är okänd. | [Tidningsklipp](kronika/portratt/severin-1945.jpg), NB123 |
 | 1947-11-23, 30 och 12-07 | Margareta Westman och Nils Artur Larsson | Lysningar i Solna. | R33 |
 | 1947-12-08–09 | Marianne Andersson och Peder | Två tidningssidor med namnträffar i Ålesund. Möjlig förlovning. | S47 |
 | 1947-12-13 | Margareta Westman och [Nils Artur Larsson](personer/nils-artur-larsson.md) | Borgerlig vigsel. | R33 |
@@ -239,8 +246,9 @@ Privat. Se [källregistret](KÄLLOR.md) och de länkade personakterna för origi
 | 1955-10-28 | Karl Evald | DN nämner Bassen i samband med lägenhetsinbrott i Stockholm. | S52 |
 | 1957–1960 | Marianne Baardsen | Röda boken upptar henne som fru i Solna. | A09 |
 | 1962-08-01 | Laura Konstanse | Död i Ålesund | Personakt |
+| 1963-01-03 | Karl Severin och [Valborg Bjåstad](personer/valborg-larsen.md) | Lysning i Norsk Lysingsblad. Vigseldagen är okänd. | NB124 |
 | 1965-08-02 | Knud Anton Martin | Död i Ålesund | Personakt |
-| 1970-03-26 | Karl Severin | Död | Personakt |
+| 1970-03-26 | Karl Severin | Död, 74 år gammal. Valborg undertecknade dödsannonsen. | [Dödsannons](kronika/portratt/severin-annons.jpg), NB124 |
 | 1971-12-13 | Margareta Larsson | Död. Gravsatt i Solna 29 februari 1972. | G01 |
 | 1972-03-12 | Johan Nikolai Severin | Död | Personakt |
 | 1972-09-30 | Marianne Baardsen | Död som änka. Gravsatt i Solna 19 oktober. | G01 |

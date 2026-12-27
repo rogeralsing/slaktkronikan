@@ -40,7 +40,7 @@ Registret kompletterar [överlämningen](Westman-Codex-handoff.md). En person ha
 - [Källregister](KÄLLOR.md)
 - [Forskningslogg](FORSKNINGSLOGG.md)
 
-**667 personakter** inklusive hänvisningar, oidentifierade uppslag och privata DNA-matchningar. Samma person kan förekomma under flera visningsnamn. [Källkontroll av släktavstånden](LEDKONTROLL.md).
+**668 personakter** inklusive hänvisningar, oidentifierade uppslag och privata DNA-matchningar. Samma person kan förekomma under flera visningsnamn. [Källkontroll av släktavstånden](LEDKONTROLL.md).
 
 ## Mormor och hennes närmaste
 
@@ -95,7 +95,8 @@ Registret kompletterar [överlämningen](Westman-Codex-handoff.md). En person ha
 | [Knud Anton Martin Baardsen](personer/knud-anton-martin-baardsen.md) | 1890-03-23 – 1965-08-02 | Rörläggarmästare i Ålesund. Två barn födda i Stockholm. |
 | [Magdalene Charlotte Tronsen](personer/magdalene-charlotte-tronsen.md) | 1889-04-08 – okänt | Knud Antons hustru. |
 | [Peder Johan Baardsen (Johan Peder i B04)](personer/johan-peder-baardsen.md) | 1892-04-04 – okänt | Rörläggare. Emigrantprotokoll till Brooklyn 1909. Anges i Amerika 1923. Fiskare. Gift med systerdottern Marianne 1948. |
-| [Karl Severin Baardsen](personer/karl-severin-baardsen.md) | 1896-03-15 – 1970-03-26 | Rörläggare. Registrerad i landssvikarkivet. |
+| [Karl Severin Baardsen](personer/karl-severin-baardsen.md) | 1896-03-15 – 1970-03-26 | Rörläggare i Ålesund. Förhörd 1945 om Kipperviktorget. Gift med Valborg Larsen. |
+| [Valborg Larsen, gift Bjåstad och senare Bårdsen](personer/valborg-larsen.md) | 1902-11-13 – 1982-03-05 | Gift med Arnljot Bjåstad 1930. Lysning med Karl Severin Baardsen 1963. |
 | [Marie Karoline Baardsen](personer/marie-karoline-baardsen.md) | 1894-07-24 – 1927-08-26 | Berntines yngre syster. Gift med Sigvart Kornelius Lauritz Søvig. |
 | [Sigvart Kornelius Lauritz Søvig](personer/sigvart-kornelius-lauritz-sovig.md) | 1892-03-08 – 1940-05-03 | Marie Karolines make från 1927. |
 | [Ruth Bergljot Bårdsen, gift Brekke](personer/ruth-bergljot-jangaard-baardsen.md) | 1917-10-02 – 1993-06-09 | Dotter till Marie Karoline och Petter Jangaard. |

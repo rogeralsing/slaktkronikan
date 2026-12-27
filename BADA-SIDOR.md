@@ -68,7 +68,7 @@ Att ett par fick barn tillsammans gör inte deras släkter genetiskt besläktade
 | [Johan Nikolai Severin](personer/johan-nikolai-severin-baardsen.md) | 36 | Rörläggare i Knuts firma i Ålesund 1920. Johan Baardsen står som fadder vid Jennys dop 1921. Ålesund 1923. |
 | [Knut Anton Martin](personer/knud-anton-martin-baardsen.md) | 31–32 | Tidigare familj i Stockholm. [Annonsen 27 mars 1922](https://www.nb.no/items/c823b87c6e090a65535535a419be1a33?page=5) gäller hans firma i Ålesund. Den utesluter ingen resa. |
 | [Peder Johan](personer/johan-peder-baardsen.md) | 29 | Anges i Amerika 1923. [Vigsel med Marianne 1948](https://sok.riksarkivet.se/bildvisning/00045062_00221) belägger inte Sverige 1922. |
-| [Karl Severin](personer/karl-severin-baardsen.md) | 25–26 | Rörläggare i Ålesund 1920, bosatt där 1923. Uppgiften om fängelse saknar säkra datum. |
+| [Karl Severin](personer/karl-severin-baardsen.md) | 25–26 | Rörläggare i Ålesund. Troligen i häkte 10–11 januari och belagt 16 april–8 maj 1922. Vistelsen i mars är okänd. |
 
 [Bernts dödsanmälan den 31 mars 1923](https://media.digitalarkivet.no/view/147309/109) anger åtta barn. Berntine bodde i Stockholm, Peder i Amerika och de övriga sex i Ålesund. Det var ett år efter den relevanta våren. [Övriga kända söner i nästa generation](BAARDSEN-ATTLINGAR.md) var barn eller ännu ofödda. Vi kan inte utesluta okända barn.
 

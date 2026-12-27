@@ -13,6 +13,7 @@ const bookGroups = [
 
 // Kortare notiser om anhöriga som ännu saknar egen livsberättelse.
 const notices = {
+  valborgLarsen: ['Valborg Bårdsen', 'Valborg Larsen föddes i Ålesund den 13 november 1902. Hon gifte sig med Arnljot Bjåstad 1930. I januari 1963 lystes det för Valborg Bjåstad och Karl Severin Bårdsen. Hon överlevde Karl med nästan tolv år och dog den 5 mars 1982.', 'ValborgLarsen SeverinLysning SeverinAnnons'],
   fredrik: ['Carl Fredrik Westman', 'Murarearbetare och far till Johan Emil. Familjen bodde vid Klockgjutaregränd i Gamla stan 1876.', 'R12'],
   engren: ['Anna Margaretha Erngren', 'Född i Vendel den 28 mars 1835 enligt tre flyttböcker. Gift med Carl Fredrik Westman 1863. När hon födde Johan Emil i Stockholm 1876 var han hennes sjätte barn.', 'R12 R83'],
   jacob: ['Jacob Erson', 'Sågare vid Christinedal i Fröskog. Troligen Anna Sofias far.', 'R120'],
@@ -92,6 +93,7 @@ relate('knut','magdalena','Maka');
 relate('knut','ragnhild','Dotter');
 relate('knut','bjarne','Son');
 relate('nikolai','katherine','Maka');
+relate('severin','valborgLarsen','Maka');
 const baardsen = ['berntine','peter','nikolai','bernhard','knut','peder','marie','severin'];
 const sister = id=>id==='berntine'||id==='marie';
 for (const id of baardsen) {

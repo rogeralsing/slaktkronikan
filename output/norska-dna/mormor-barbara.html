@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Mormor och Barbara · Släktkrönikan</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#193831;--muted:#526963;--green:#096456;--pine:#173f39;--pale:#e2f0e9;--line:#c6d9d1;--bg:#f4f8f6;--serif:Georgia,'Times New Roman',serif}
+body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+::selection{background:#b4e1d1;color:#0f362d}
+:focus-visible{outline:3px solid #3476cf;outline-offset:3px}
+a{color:var(--green);text-underline-offset:3px}
+button,select{font:inherit;color:inherit;min-height:36px;border-radius:6px;padding:6px 11px;cursor:pointer;background:white;border:1px solid #a6bfb7}
+select{max-width:100%;font-size:14px}
+svg{fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+h1,h2,p,figure{margin:0}
+h1,h2{font:normal 30px/1.15 var(--serif);text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(34px,3.8vw,48px)}
+.wrap{width:min(1216px,92%);margin:auto}
+header{background:var(--pine);color:white}
+header .wrap,.heading,footer{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap}
+header .wrap{padding:10px 0}
+.brand{font:24px/1.2 var(--serif);display:flex;gap:10px;align-items:center}
+.brand svg{height:28px;width:28px;stroke-width:1.4;color:#b9e2d4}
+header a,header button{font-size:14px;color:#fff;text-decoration:none}
+header a:hover{text-decoration:underline}
+header button{border-color:#72918b;background:transparent}
+header button:hover{background:#28554c}
+header button svg{width:17px;height:17px;vertical-align:-3px}
+header nav{display:flex;align-items:center;gap:23px}
+.heading{padding:26px 0 23px;border-bottom:1px solid #c8d9d3;align-items:center}
+.heading p{margin-top:7px;max-width:75ch;color:#37594f}
+.jump{max-width:100%;display:flex;align-items:center;flex-wrap:wrap;gap:8px 11px}
+.jump label{font-size:14px;font-weight:600}
+article{scroll-margin:20px;margin-top:27px}
+article+article{margin-top:34px}
+.top{display:flex;flex-direction:column;gap:5px;margin-bottom:16px}
+h2{font-size:clamp(23px,2.4vw,30px)}
+h2 span{color:var(--muted);font:500 17px system-ui,sans-serif;white-space:nowrap;letter-spacing:0}
+.top p{font-size:16px}
+figure{background:white;border-radius:14px;border:1px solid var(--line);overflow:hidden}
+.tree{display:grid;grid-template-columns:minmax(0,1fr) 6% 23%;padding-left:2.1%}
+.branches{display:grid;grid-template-rows:1fr 1fr}
+.line{display:flex;align-items:center;padding:18px 0;min-height:146px;min-width:0}
+.line.upper{border-bottom:1px solid #e6eeea}
+.person{flex:1 1 0;display:flex;align-items:center;gap:12px;min-width:0;padding:0 4px;justify-content:center;text-align:left}
+.person.start{justify-content:flex-start}
+.person strong,.pair strong{font:600 18px/1.18 var(--serif);display:block;text-wrap:balance}
+.person.start strong{font-size:20px}
+.person small,figcaption small,.pair .subtitle{display:block;color:var(--muted);font-size:13px;line-height:1.4;margin-top:4px}
+.person.father small{color:#874217;font-weight:650}
+.photo{width:clamp(52px,5vw,68px);height:clamp(52px,5vw,68px);background-size:cover;background-position:50% 34%;background-repeat:no-repeat;display:block;flex-shrink:0;border-radius:50%}
+.monogram{background-color:#e6eeed;color:#335f56;font:26px var(--serif);display:grid;place-items:center}
+.monogram.blue{background-color:#e8eef5;color:#365a87}
+.edge{width:4.7%;border-top:1.5px solid #799a90;margin-inline:1.25%;flex-shrink:0}
+.edge.dashed{border-top:2px dashed #aa6e42}
+.line:not(.len2) .person:last-child,.line.len4 .person,.line.len5 .person{flex-direction:column;text-align:center;gap:5px;justify-content:center}
+.line:not(.len2) .person:last-child .photo,.line.len4 .photo,.line.len5 .photo{width:46px;height:46px;font-size:20px}
+.line.len3 .person:last-child .img-berntine{width:min(98%,165px);height:40px;border-radius:0;background-size:contain;background-position:center}
+.len2 .person{flex:0 1 41%}
+.len2 .edge{flex:1;margin-inline:3%}
+.len4 .edge,.len5 .edge{width:3.5%;margin-inline:.5%}
+.len4 .person strong,.len5 .person strong{font-size:16px}
+.len4 .person small,.len5 .person small{font-size:12px}
+.join,.mobilejoin{width:100%;height:100%;align-self:stretch;color:#63877d;overflow:visible}
+.join path,.mobilejoin path{vector-effect:non-scaling-stroke;stroke-width:1.5}
+.mobilejoin{display:none}
+.pair{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;background:#e4efe9;padding:20px 10px}
+.pairlabel{font-weight:600;font-size:14px;color:#316156}
+.duo{display:block;width:clamp(88px,8.5vw,110px);aspect-ratio:1006/1563;background-size:cover;border-radius:4px;margin:4px 0 3px}
+.pair strong{font-size:22px;font-weight:normal}
+.pair .subtitle{margin:0}
+.distance{margin-top:6px;font-size:14px;line-height:1.4}
+.twins{display:flex;align-items:center;justify-content:center;margin:14px 0}
+.twins .monogram{background:#c9e0d6;color:#285d50;font-size:22px}
+.twins .photo+.photo{margin-left:-7px;background:#d6e5ec;color:#34506a;outline:3px solid #e4efe9}
+figcaption{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:12px 24px;align-items:center;padding:16px 3%;border-top:1px solid var(--line)}
+.kind strong{font:21px/1.18 var(--serif)}
+.value{display:flex;align-items:center;gap:10px}
+.value b{font-size:16px;font-weight:650}
+.value svg{height:24px;width:24px;flex-shrink:0;color:#096450}
+figcaption small{margin-top:2px}
+details{font-size:14px;color:#425b53}
+summary{cursor:pointer;min-height:36px;padding:9px 0 5px;width:fit-content;color:var(--green);font-weight:550}
+summary:hover{text-decoration:underline;text-underline-offset:4px}
+details p{max-width:80ch;margin:5px 0 6px}
+.notes{margin-top:28px;border-top:1px solid var(--line);padding-top:15px}
+.notes p{max-width:90ch}
+footer{padding:20px 0 35px;font-size:14px}
+@media(min-width:1000px){.line.len3 .person:last-child{flex-grow:1.04}.line.len3 .person.father strong{max-width:155px}.line.len3 .person.start .label{max-width:134px}.len3 .person:nth-child(3){flex-grow:1.04}}
+@media(max-width:1110px){
+ .person{gap:7px}.line .person strong{font-size:16px}.line .person small{font-size:12px}.person .monogram{font-size:21px}
+ .len5 .person strong{font-size:15px}.pair strong{font-size:20px}
+ .top p{font-size:15px}.heading{gap:12px}.line.len3 .person{flex-direction:column;text-align:center}
+}
+@media(min-width:760px) and (max-width:930px){
+ .tree{grid-template-columns:minmax(0,1fr) 4% 24%;padding-left:1%}
+ .line .person{flex-direction:column;text-align:center;padding:0 2px;justify-content:center}
+ .line .edge{width:3%;margin-inline:.3%}.len4 .person strong,.len5 .person strong{font-size:14px;hyphens:manual;text-wrap:pretty}
+ .len5 .person small,.len4 .person small{font-size:12px}.line.len5 .person{padding-inline:0}.line.len5 .person strong{letter-spacing:-.02em}.line.len5 .edge{margin-inline:0;width:2.1%}
+ figcaption{gap:12px;padding:14px}.value{gap:6px}.value b{font-size:14px}
+ .value svg{width:20px;height:20px}.kind strong{font-size:18px}figcaption small{font-size:12px}
+ .pair{padding:15px 7px}.pair .distance{font-size:13px}.twins .photo{width:44px;height:44px;font-size:17px}
+}
+@media(max-width:759px){
+ header .wrap{gap:9px}.brand{font-size:22px}.brand svg{width:24px;height:24px}
+ header nav{gap:15px}header nav a:first-child{display:none}header button{padding:6px 9px}
+ .heading{padding:18px 0 16px}.jump label{font-size:13px}.jump{gap:5px 10px}
+ article{margin-top:20px}article+article{margin-top:23px}.top{margin-bottom:13px}
+ h2 span{font-size:15px}
+ .tree{display:flex;flex-direction:column;padding:0}
+ .branches{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;padding-top:12px}
+ .line{flex-direction:column;align-items:center;padding:0 3px;min-height:0}
+ .line.upper{border-bottom:0}
+ .line .person,.line.len2 .person,.line.len3 .person,.line.len4 .person,.line.len5 .person{flex:0 0 auto;flex-direction:column;gap:4px;justify-content:center;text-align:center;width:100%;min-height:100px;padding:6px 2px}
+ .line .person small{margin-top:1px;font-size:12px}.line .person strong{font-size:16px}
+ .line .person .photo{width:50px;height:50px}
+ .line.len3 .person:last-child .img-berntine{width:95%;height:42px}
+ .line .edge{border-top:0;border-left:1.5px solid #799a90;width:0;min-height:21px;margin:3px 0;flex:1 0 21px}
+ .line .edge.dashed{border-left:2px dashed #aa6e42}
+ .join{display:none}.mobilejoin{display:block;height:37px}
+ .pair{display:grid;grid-template-columns:auto auto;gap:2px 14px;text-align:left;padding:14px 10px;align-items:center}
+ .pairlabel{font-size:12px}.duo,.twins{grid-column:1;grid-row:1/5;margin:0}.duo{width:clamp(62px,17vw,80px)}
+ .twins .photo{height:43px;width:43px;font-size:16px}
+ .pair strong{font-size:18px}.pair .distance{margin:0;font-size:12px}.pair .subtitle{font-size:12px}
+ figcaption{grid-template-columns:1fr 1fr;gap:12px;padding:14px}.kind{grid-column:1/3}.kind strong{font-size:19px}
+ .value{align-items:flex-start;gap:4px}.value b{font-size:14px}.value svg{margin-top:2px;width:17px;height:17px}
+ .value small,.kind small{font-size:12px}
+}
+@media(max-width:450px){
+ header nav a{display:none}.value small{font-size:12px}.value b{font-size:13px}.kind small{font-size:12px}
+ .heading p{font-size:14px}.pair strong{font-size:17px}figcaption{gap:10px 5px;padding:12px}
+}
+@media(max-width:370px){.line .person strong{font-size:15px}.pair{gap:3px 8px}.value b{font-size:12px}.value svg{width:15px;height:15px}}
+@media print{
+ @page{size:A4 landscape;margin:12mm}
+ header,.heading,.jump,details,footer{display:none!important}
+ .wrap{width:100%}article,article+article{break-inside:avoid;margin:0}article+article{break-before:page}
+ .top{padding:14px 0}.tree{min-height:330px}.value b{font-size:15px}figcaption small{font-size:12px}
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+.img-maj-ung{background-image:url("../../kronika/portratt/maj-ung.jpg")}
+.img-karl-1{background-image:url("../../kronika/portratt/karl-1.jpg")}
+.img-berntine{background-image:url("../../kronika/portratt/berntine.jpg")}
+.img-jenny{background-image:url("../../kronika/portratt/jenny.jpg")}
+.img-bernhard{background-image:url("../../kronika/portratt/bernhard.jpg")}
+.img-bernt{background-image:url("../../kronika/portratt/bernt.jpg")}
+.img-knut{background-image:url("../../kronika/portratt/knut.jpg")}
+.img-peter{background-image:url("../../kronika/portratt/peter.jpg")}
+.img-nikolai{background-image:url("../../kronika/portratt/nikolai.jpg")}
+.img-severin{background-image:url("../../kronika/portratt/severin.jpg")}
+.img-regine{background-image:url("../../kronika/portratt/regine.jpg")}
+.img-context-10{background-image:url("../../kronika/attlingar-portratt/context-10.png")}
+.img-context-11{background-image:url("../../kronika/attlingar-portratt/context-11.png")}
+.photo[data-person-id="bernhard-rickard-emil-baardsen"]{background-size:141.79104%;background-position:100.00000% 53.57143%}
+.photo[data-person-id="berent-olaus-baardsen"]{background-size:236.70588%;background-position:25.90361% 9.27065%}
+.photo[data-person-id="knut-rasmus-valderhaug"]{background-size:2139.62264%;background-position:50.46253% 40.94017%}
+.photo[data-person-id="hans-gustav-knutsen-giske"]{background-size:2577.27273%;background-position:22.01835% 40.90909%}
+.photo[data-person-id="karl-herman-knutsen-giske"]{background-size:2139.62264%;background-position:26.31822% 52.05128%}
+</style>
+</head>
+<body id="matris">
+<header><div class="wrap">
+<div class="brand"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="5" cy="5" r="3"/><circle cx="23" cy="5" r="3"/><circle cx="14" cy="23" r="3"/><path d="M5 8v3q0 3 3 3h12q3 0 3-3V8M14 14v6"/></svg>Släktkrönikan</div>
+<nav aria-label="Sidans länkar"><a href="../../#dna/grenar">Släktgrenarna</a><a href="#kallor">Källor</a>
+<button id="print" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h1"/></svg> Skriv ut</button></nav>
+</div></header>
+<main class="wrap">
+<div class="heading">
+ <div><h1>Mormor och Barbara</h1>
+ <p>De här 18 männen var 15–65 år i mars 1922. Deras släktvägar passar både Doris 135&nbsp;cM och Mauds 175&nbsp;cM med Barbara. Maj-Britts far är fortfarande okänd.</p>
+ </div>
+ <div class="jump"><label for="jump">Gå till</label><select id="jump"><option value="">Välj en person</option><option value="karl-evald-westman-1903">Karl Evald Westman · 18 år</option>
+<option value="knud-anton-martin-baardsen">Knut Anton Martin Baardsen · 31–32 år</option>
+<option value="peter-knud-andreas-baardsen">Peter Knud Andreas Baardsen · 39 år</option>
+<option value="johan-nikolai-severin-baardsen">Johan Nikolai Severin Baardsen · 36 år</option>
+<option value="johan-peder-baardsen">Peder Johan Baardsen · 29 år</option>
+<option value="karl-severin-baardsen">Karl Severin Baardsen · 25–26 år</option>
+<option value="johan-andreas-baardsen-1869">Johan Andreas Baardsen · 53 år</option>
+<option value="harald-overland-olsen">Harald Øverland Olsen · 31 år</option>
+<option value="gjert-nikolai-kvalsvik">Gjert Nikolai Kvalsvik · 23 år</option>
+<option value="johan-olav-kvalsvik">Johan Olav Kvalsvik · 27 år</option>
+<option value="ole-joakim-kvalsvik">Ole Joakim Kvalsvik · 32 år</option>
+<option value="severin-johan-kvalsvik">Severin Johan Kvalsvik · 44 år</option>
+<option value="johan-peder-kornelius-giske">Johan Peder Kornelius Giske · 38 år</option>
+<option value="hans-gustav-knutsen-giske">Hans Gustav Giske · 37 år</option>
+<option value="karl-herman-knutsen-giske">Karl Herman Giske · 35 år</option>
+<option value="peter-lauritz-uggedal">Peter Lauritz Uggedal · 46 år</option>
+<option value="karl-bretanus-uggedal">Karl Bretanus Uggedal · 55 år</option>
+<option value="carl-johan-eliasen-molnes">Karl Johan Eliassen Molnes · 65 år</option></select></div>
+</div>
+<article id="karl-evald-westman-1903" data-age="18" data-years="1903-04-20" aria-labelledby="n1">
+      <div class="top"><h2 id="n1">Karl Evald Westman <span>· 18 år</span></h2><p>Om Karl Evald var mormors far skulle hon och Barbara vara sysslingar.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len3"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo img-karl-1" data-person-id="karl-evald-westman-1903" aria-hidden="true"></span><div class="label"><strong>Karl Evald Westman</strong><small>Möjlig far · 1903</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-berntine" data-person-id="bertine-baardsen" title="Berntines namnteckning" aria-hidden="true"></span><div class="label"><strong>Berntine Baardsen</strong><small>Karls mor · 1877</small></div></div></div>
+         <div class="line lower len3"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="berent-olaus-baardsen regine-oline-valderhaug"><span class="pairlabel">Gemensamt anpar</span><span class="duo img-bernt" role="img" aria-label="Familjens parporträtt från Ålesund 1912"></span>
+      <strong>Bernt och Regine</strong><span class="subtitle">1857–1923 · 1856–1936</span><span class="distance">3 led från vardera</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Syssling, ett led förskjutet · 4 + 3 led · 14–353&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Karl?</summary>
+       <p>Född 1903-04-20. Son till Berntine, som var dotter till Bernt och Regine. Karl hade hemadress i Hagalund i Solna. Han lämnade Svartsjö i juli 1921 och kom tillbaka i juli 1922. Var han befann sig i mars är okänt. </p>
+       <p>Grenarna möts hos Bernt Olaus Baardsen och Regine Oline Valderhaug. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/karl-evald-westman-1903.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/BADA-SIDOR.md">Källor för grenen</a></p>
+      </details>
+     </article>
+<article id="knud-anton-martin-baardsen" data-age="31–32" data-years="1890-03-23" aria-labelledby="n2">
+      <div class="top"><h2 id="n2">Knut Anton Martin Baardsen <span>· 31–32 år</span></h2><p>Mormor skulle vara kusin till Barbaras mamma Janet.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len2"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo img-knut" data-person-id="knud-anton-martin-baardsen" aria-hidden="true"></span><div class="label"><strong>Knut Anton Martin Baardsen</strong><small>Möjlig far · 1890</small></div></div></div>
+         <div class="line lower len3"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="berent-olaus-baardsen regine-oline-valderhaug"><span class="pairlabel">Gemensamt anpar</span><span class="duo img-bernt" role="img" aria-label="Familjens parporträtt från Ålesund 1912"></span>
+      <strong>Bernt och Regine</strong><span class="subtitle">1857–1923 · 1856–1936</span><span class="distance">Mormor 2 led · Barbara 3 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Syssling · 3 + 3 led · 41–592&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Knut?</summary>
+       <p>Född 1890-03-23. Son till Bernt och Regine. Båda hans barn i folkräkningen 1920 föddes i Stockholm. Hans firma annonserade i Ålesund den 27 mars 1922. </p>
+       <p>Grenarna möts hos Bernt Olaus Baardsen och Regine Oline Valderhaug. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/knud-anton-martin-baardsen.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/BADA-SIDOR.md">Källor för grenen</a></p>
+      </details>
+     </article>
+<article id="peter-knud-andreas-baardsen" data-age="39" data-years="1882-10-03" aria-labelledby="n3">
+      <div class="top"><h2 id="n3">Peter Knud Andreas Baardsen <span>· 39 år</span></h2><p>Mormor skulle vara kusin till Barbaras mamma Janet.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len2"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo img-peter" data-person-id="peter-knud-andreas-baardsen" aria-hidden="true"></span><div class="label"><strong>Peter Knud Andreas Baardsen</strong><small>Möjlig far · 1882</small></div></div></div>
+         <div class="line lower len3"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="berent-olaus-baardsen regine-oline-valderhaug"><span class="pairlabel">Gemensamt anpar</span><span class="duo img-bernt" role="img" aria-label="Familjens parporträtt från Ålesund 1912"></span>
+      <strong>Bernt och Regine</strong><span class="subtitle">1857–1923 · 1856–1936</span><span class="distance">Mormor 2 led · Barbara 3 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Syssling · 3 + 3 led · 41–592&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Peter?</summary>
+       <p>Född 1882-10-03. Son till Bernt och Regine. Peter arbetade som typograf i Ålesund 1920 och bodde där 1923. </p>
+       <p>Grenarna möts hos Bernt Olaus Baardsen och Regine Oline Valderhaug. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/peter-knud-andreas-baardsen.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/BADA-SIDOR.md">Källor för grenen</a></p>
+      </details>
+     </article>
+<article id="johan-nikolai-severin-baardsen" data-age="36" data-years="1885-08-09" aria-labelledby="n4">
+      <div class="top"><h2 id="n4">Johan Nikolai Severin Baardsen <span>· 36 år</span></h2><p>Mormor skulle vara kusin till Barbaras mamma Janet.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len2"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo img-nikolai" data-person-id="johan-nikolai-severin-baardsen" aria-hidden="true"></span><div class="label"><strong>Johan Nikolai Severin Baardsen</strong><small>Möjlig far · 1885</small></div></div></div>
+         <div class="line lower len3"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="berent-olaus-baardsen regine-oline-valderhaug"><span class="pairlabel">Gemensamt anpar</span><span class="duo img-bernt" role="img" aria-label="Familjens parporträtt från Ålesund 1912"></span>
+      <strong>Bernt och Regine</strong><span class="subtitle">1857–1923 · 1856–1936</span><span class="distance">Mormor 2 led · Barbara 3 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Syssling · 3 + 3 led · 41–592&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Johan?</summary>
+       <p>Född 1885-08-09. Son till Bernt och Regine. Johan arbetade i Knuts firma i Ålesund 1920 och bodde i Ålesund 1923. </p>
+       <p>Grenarna möts hos Bernt Olaus Baardsen och Regine Oline Valderhaug. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/johan-nikolai-severin-baardsen.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/BADA-SIDOR.md">Källor för grenen</a></p>
+      </details>
+     </article>
+<article id="johan-peder-baardsen" data-age="29" data-years="1892-04-04" aria-labelledby="n5">
+      <div class="top"><h2 id="n5">Peder Johan Baardsen <span>· 29 år</span></h2><p>Mormor skulle vara kusin till Barbaras mamma Janet.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len2"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo monogram" data-person-id="johan-peder-baardsen" aria-hidden="true">PB</span><div class="label"><strong>Peder Johan Baardsen</strong><small>Möjlig far · 1892</small></div></div></div>
+         <div class="line lower len3"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="berent-olaus-baardsen regine-oline-valderhaug"><span class="pairlabel">Gemensamt anpar</span><span class="duo img-bernt" role="img" aria-label="Familjens parporträtt från Ålesund 1912"></span>
+      <strong>Bernt och Regine</strong><span class="subtitle">1857–1923 · 1856–1936</span><span class="distance">Mormor 2 led · Barbara 3 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Syssling · 3 + 3 led · 41–592&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Peder?</summary>
+       <p>Född 1892-04-04. Son till Bernt och Regine. Peder står som bosatt i Amerika i sin fars dödsanmälan 1923. Hans vigsel i Solna ägde rum först 1948. </p>
+       <p>Grenarna möts hos Bernt Olaus Baardsen och Regine Oline Valderhaug. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/johan-peder-baardsen.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/BADA-SIDOR.md">Källor för grenen</a></p>
+      </details>
+     </article>
+<article id="karl-severin-baardsen" data-age="25–26" data-years="1896-03-15" aria-labelledby="n6">
+      <div class="top"><h2 id="n6">Karl Severin Baardsen <span>· 25–26 år</span></h2><p>Mormor skulle vara kusin till Barbaras mamma Janet.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len2"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo img-severin" data-person-id="karl-severin-baardsen" aria-hidden="true"></span><div class="label"><strong>Karl Severin Baardsen</strong><small>Möjlig far · 1896</small></div></div></div>
+         <div class="line lower len3"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="berent-olaus-baardsen regine-oline-valderhaug"><span class="pairlabel">Gemensamt anpar</span><span class="duo img-bernt" role="img" aria-label="Familjens parporträtt från Ålesund 1912"></span>
+      <strong>Bernt och Regine</strong><span class="subtitle">1857–1923 · 1856–1936</span><span class="distance">Mormor 2 led · Barbara 3 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Syssling · 3 + 3 led · 41–592&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Karl?</summary>
+       <p>Född 1896-03-15. Son till Bernt och Regine. Ålesunds häkte registrerade honom den 16 april 1922. Vi saknar uppgift för mars. </p>
+       <p>Grenarna möts hos Bernt Olaus Baardsen och Regine Oline Valderhaug. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/karl-severin-baardsen.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/BADA-SIDOR.md">Källor för grenen</a></p>
+      </details>
+     </article>
+<article id="johan-andreas-baardsen-1869" data-age="53" data-years="1869-02-21" aria-labelledby="n7">
+      <div class="top"><h2 id="n7">Johan Andreas Baardsen <span>· 53 år</span></h2><p>Maj-Britt och Barbara skulle vara kusiner med två leds förskjutning.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len2"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo monogram" data-person-id="johan-andreas-baardsen-1869" aria-hidden="true">JB</span><div class="label"><strong>Johan Andreas Baardsen</strong><small>Möjlig far · 1869</small></div></div></div>
+         <div class="line lower len4"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernt" data-person-id="berent-olaus-baardsen" title="Troligen Bernt, enligt familjens identifiering av paret 1912" aria-hidden="true"></span><div class="label"><strong>Bernt Baardsen</strong><small>Född 1857</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="bard-knutsen-skorgen berthe-olsdatter"><span class="pairlabel">Gemensamt anpar</span><div class="twins"><span class="photo monogram" data-person-id="bard-knutsen-skorgen" aria-hidden="true">BS</span><span class="photo monogram" data-person-id="berthe-olsdatter" aria-hidden="true">BO</span></div>
+      <strong>Bård och Berthe</strong><span class="subtitle">Båda födda 1832</span><span class="distance">Mormor 2 led · Barbara 4 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Syssling, ett led förskjutet · 3 + 4 led · 14–353&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Johan?</summary>
+       <p>Född 1869-02-21. Bror till Bernt. De hade föräldrarna Bård Knutsen och Berthe Olsdatter. Johan Andreas arbetade i livsmedelshandeln i Ålesund 1920. Han tillhör generationen före Berntine. </p>
+       <p>Grenarna möts hos Bård Knutsen Skorgen och Berthe Olsdatter. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/johan-andreas-baardsen-1869.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/KUSINER-AALESUND-ARKIV.md">Källor för grenen</a></p>
+      </details>
+     </article>
+<article id="harald-overland-olsen" data-age="31" data-years="1890-05-04" aria-labelledby="n8">
+      <div class="top"><h2 id="n8">Harald Øverland Olsen <span>· 31 år</span></h2><p>Mormor skulle vara syssling till Barbaras mamma Janet.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len3"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo monogram" data-person-id="harald-overland-olsen" aria-hidden="true">HO</span><div class="label"><strong>Harald Øverland Olsen</strong><small>Möjlig far · 1890</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo monogram" data-person-id="karoline-sevrine-baardsdatter" aria-hidden="true">KS</span><div class="label"><strong>Karoline Sevrine</strong><small>Bernts syster · 1861</small></div></div></div>
+         <div class="line lower len4"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernt" data-person-id="berent-olaus-baardsen" title="Troligen Bernt, enligt familjens identifiering av paret 1912" aria-hidden="true"></span><div class="label"><strong>Bernt Baardsen</strong><small>Född 1857</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="bard-knutsen-skorgen berthe-olsdatter"><span class="pairlabel">Gemensamt anpar</span><div class="twins"><span class="photo monogram" data-person-id="bard-knutsen-skorgen" aria-hidden="true">BS</span><span class="photo monogram" data-person-id="berthe-olsdatter" aria-hidden="true">BO</span></div>
+      <strong>Bård och Berthe</strong><span class="subtitle">Båda födda 1832</span><span class="distance">Mormor 3 led · Barbara 4 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Brylling · 4 + 4 led · 0–234&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Harald?</summary>
+       <p>Född 1890-05-04. Son till Bernts syster Karoline Sevrine. Harald var andre styrman på Malmanger 1920. Hans resor våren 1922 är okända. </p>
+       <p>Grenarna möts hos Bård Knutsen Skorgen och Berthe Olsdatter. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/harald-overland-olsen.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/KUSINER-HARALD-ARKIV.md">Källor för grenen</a></p>
+      </details>
+     </article>
+<article id="gjert-nikolai-kvalsvik" data-age="23" data-years="1898-08-12" aria-labelledby="n9">
+      <div class="top"><h2 id="n9">Gjert Nikolai Kvalsvik <span>· 23 år</span></h2><p>Mormor skulle vara syssling till Barbaras mamma Janet.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len3"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo monogram" data-person-id="gjert-nikolai-kvalsvik" aria-hidden="true">GK</span><div class="label"><strong>Gjert Nikolai Kvalsvik</strong><small>Möjlig far · 1898</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo monogram" data-person-id="andreas-karl-severin-kvalsvik" aria-hidden="true">AS</span><div class="label"><strong>Andreas Karl Severin</strong><small>Regines bror · 1850</small></div></div></div>
+         <div class="line lower len4"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-regine" data-person-id="regine-oline-valderhaug" aria-hidden="true"></span><div class="label"><strong>Regine Valderhaug</strong><small>Född 1856</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="jp-paulsen-tronstad nille-o-arnesdatter-molnes"><span class="pairlabel">Gemensamt anpar</span><div class="twins"><span class="photo monogram" data-person-id="jp-paulsen-tronstad" aria-hidden="true">JT</span><span class="photo monogram" data-person-id="nille-o-arnesdatter-molnes" aria-hidden="true">NA</span></div>
+      <strong>Jørgen och Nille</strong><span class="subtitle">Valderhaugstrand</span><span class="distance">Mormor 3 led · Barbara 4 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Brylling · 4 + 4 led · 0–234&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Gjert?</summary>
+       <p>Född 1898-08-12. Son till Regines bror Andreas Karl Severin. Gjert var sjöman. Det finns en lucka i hans resor kring 1922. </p>
+       <p>Grenarna möts hos Jørgen Paulsen Tronstad och Nille Oline Arnesdatter. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/gjert-nikolai-kvalsvik.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/KUSINER-ANDREAS-ARKIV.md">Källor för grenen</a></p>
+      </details>
+     </article>
+<article id="johan-olav-kvalsvik" data-age="27" data-years="1894-09-01" aria-labelledby="n10">
+      <div class="top"><h2 id="n10">Johan Olav Kvalsvik <span>· 27 år</span></h2><p>Mormor skulle vara syssling till Barbaras mamma Janet.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len3"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo monogram" data-person-id="johan-olav-kvalsvik" aria-hidden="true">JK</span><div class="label"><strong>Johan Olav Kvalsvik</strong><small>Möjlig far · 1894</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo monogram" data-person-id="andreas-karl-severin-kvalsvik" aria-hidden="true">AS</span><div class="label"><strong>Andreas Karl Severin</strong><small>Regines bror · 1850</small></div></div></div>
+         <div class="line lower len4"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-regine" data-person-id="regine-oline-valderhaug" aria-hidden="true"></span><div class="label"><strong>Regine Valderhaug</strong><small>Född 1856</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="jp-paulsen-tronstad nille-o-arnesdatter-molnes"><span class="pairlabel">Gemensamt anpar</span><div class="twins"><span class="photo monogram" data-person-id="jp-paulsen-tronstad" aria-hidden="true">JT</span><span class="photo monogram" data-person-id="nille-o-arnesdatter-molnes" aria-hidden="true">NA</span></div>
+      <strong>Jørgen och Nille</strong><span class="subtitle">Valderhaugstrand</span><span class="distance">Mormor 3 led · Barbara 4 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Brylling · 4 + 4 led · 0–234&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Johan?</summary>
+       <p>Född 1894-09-01. Son till Regines bror Andreas Karl Severin. Johan Olav hade anknytning till Landsverk. Hans dotter Anna Nelly anmäldes i april 1922. </p>
+       <p>Grenarna möts hos Jørgen Paulsen Tronstad och Nille Oline Arnesdatter. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/johan-olav-kvalsvik.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/KUSINER-ANDREAS-ARKIV.md">Källor för grenen</a></p>
+      </details>
+     </article>
+<article id="ole-joakim-kvalsvik" data-age="32" data-years="1890-02-05" aria-labelledby="n11">
+      <div class="top"><h2 id="n11">Ole Joakim Kvalsvik <span>· 32 år</span></h2><p>Mormor skulle vara syssling till Barbaras mamma Janet.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len3"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo monogram" data-person-id="ole-joakim-kvalsvik" aria-hidden="true">OK</span><div class="label"><strong>Ole Joakim Kvalsvik</strong><small>Möjlig far · 1890</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo monogram" data-person-id="andreas-karl-severin-kvalsvik" aria-hidden="true">AS</span><div class="label"><strong>Andreas Karl Severin</strong><small>Regines bror · 1850</small></div></div></div>
+         <div class="line lower len4"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-regine" data-person-id="regine-oline-valderhaug" aria-hidden="true"></span><div class="label"><strong>Regine Valderhaug</strong><small>Född 1856</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="jp-paulsen-tronstad nille-o-arnesdatter-molnes"><span class="pairlabel">Gemensamt anpar</span><div class="twins"><span class="photo monogram" data-person-id="jp-paulsen-tronstad" aria-hidden="true">JT</span><span class="photo monogram" data-person-id="nille-o-arnesdatter-molnes" aria-hidden="true">NA</span></div>
+      <strong>Jørgen och Nille</strong><span class="subtitle">Valderhaugstrand</span><span class="distance">Mormor 3 led · Barbara 4 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Brylling · 4 + 4 led · 0–234&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Ole?</summary>
+       <p>Född 1890-02-05. Son till Regines bror Andreas Karl Severin. Ole Joakim och Marie Olivia fick sonen Osvald i juni 1922. Mauds 108,4 cM med Audun talar emot Ole om Auduns släktled stämmer.</p>
+       <p>Grenarna möts hos Jørgen Paulsen Tronstad och Nille Oline Arnesdatter. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/ole-joakim-kvalsvik.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/KUSINER-ANDREAS-ARKIV.md">Källor för grenen</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/NORSKA-GRENAR.md">Andra DNA-träffar</a></p>
+      </details>
+     </article>
+<article id="severin-johan-kvalsvik" data-age="44" data-years="1878-01-25" aria-labelledby="n12">
+      <div class="top"><h2 id="n12">Severin Johan Kvalsvik <span>· 44 år</span></h2><p>Mormor skulle vara syssling till Barbaras mamma Janet.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len3"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo monogram" data-person-id="severin-johan-kvalsvik" aria-hidden="true">SK</span><div class="label"><strong>Severin Johan Kvalsvik</strong><small>Möjlig far · 1878</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo monogram" data-person-id="petter-jorgensson-kvalsvik" aria-hidden="true">PR</span><div class="label"><strong>Peter Andreas Rasmus</strong><small>Regines bror · 1848</small></div></div></div>
+         <div class="line lower len4"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-regine" data-person-id="regine-oline-valderhaug" aria-hidden="true"></span><div class="label"><strong>Regine Valderhaug</strong><small>Född 1856</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="jp-paulsen-tronstad nille-o-arnesdatter-molnes"><span class="pairlabel">Gemensamt anpar</span><div class="twins"><span class="photo monogram" data-person-id="jp-paulsen-tronstad" aria-hidden="true">JT</span><span class="photo monogram" data-person-id="nille-o-arnesdatter-molnes" aria-hidden="true">NA</span></div>
+      <strong>Jørgen och Nille</strong><span class="subtitle">Valderhaugstrand</span><span class="distance">Mormor 3 led · Barbara 4 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Brylling · 4 + 4 led · 0–234&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Severin?</summary>
+       <p>Född 1878-01-25. Son till Regines bror Peter Andreas Rasmus. Severin och Mina fick tre döttrar mellan 1922 och 1926. Doris och Maud delar 54,7 och 56,8 cM med Turid. Det talar emot Severin om Turids släktled stämmer.</p>
+       <p>Grenarna möts hos Jørgen Paulsen Tronstad och Nille Oline Arnesdatter. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/severin-johan-kvalsvik.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/KUSINER-PETER-ARKIV.md">Källor för grenen</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/NORSKA-GRENAR.md">Andra DNA-träffar</a></p>
+      </details>
+     </article>
+<article id="johan-peder-kornelius-giske" data-age="38" data-years="1883-10-03" aria-labelledby="n13">
+      <div class="top"><h2 id="n13">Johan Peder Kornelius Giske <span>· 38 år</span></h2><p>Mormor skulle vara syssling till Barbaras mamma Janet.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len3"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo monogram" data-person-id="johan-peder-kornelius-giske" aria-hidden="true">JG</span><div class="label"><strong>Johan Peder Kornelius Giske</strong><small>Möjlig far · 1883</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-context-10" data-person-id="knut-rasmus-valderhaug" aria-hidden="true"></span><div class="label"><strong>Knut Rasmus</strong><small>Regines bror · 1853</small></div></div></div>
+         <div class="line lower len4"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-regine" data-person-id="regine-oline-valderhaug" aria-hidden="true"></span><div class="label"><strong>Regine Valderhaug</strong><small>Född 1856</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="jp-paulsen-tronstad nille-o-arnesdatter-molnes"><span class="pairlabel">Gemensamt anpar</span><div class="twins"><span class="photo monogram" data-person-id="jp-paulsen-tronstad" aria-hidden="true">JT</span><span class="photo monogram" data-person-id="nille-o-arnesdatter-molnes" aria-hidden="true">NA</span></div>
+      <strong>Jørgen och Nille</strong><span class="subtitle">Valderhaugstrand</span><span class="distance">Mormor 3 led · Barbara 4 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Brylling · 4 + 4 led · 0–234&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Johan?</summary>
+       <p>Född 1883-10-03. Son till Regines bror Knut Rasmus. Han drev import- och exporthandel i Ålesund. De låga värdena med både Kjell Arne och Asbjørg försvagar spåret.</p>
+       <p>Grenarna möts hos Jørgen Paulsen Tronstad och Nille Oline Arnesdatter. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/johan-peder-kornelius-giske.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/KUSINER-GISKE-ARKIV.md">Källor för grenen</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/NORSKA-GRENAR.md">Andra DNA-träffar</a></p>
+      </details>
+     </article>
+<article id="hans-gustav-knutsen-giske" data-age="37" data-years="1885-02-01" aria-labelledby="n14">
+      <div class="top"><h2 id="n14">Hans Gustav Giske <span>· 37 år</span></h2><p>Mormor skulle vara syssling till Barbaras mamma Janet.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len3"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo img-context-11" data-person-id="hans-gustav-knutsen-giske" aria-hidden="true"></span><div class="label"><strong>Hans Gustav Giske</strong><small>Möjlig far · 1885</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-context-10" data-person-id="knut-rasmus-valderhaug" aria-hidden="true"></span><div class="label"><strong>Knut Rasmus</strong><small>Regines bror · 1853</small></div></div></div>
+         <div class="line lower len4"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-regine" data-person-id="regine-oline-valderhaug" aria-hidden="true"></span><div class="label"><strong>Regine Valderhaug</strong><small>Född 1856</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="jp-paulsen-tronstad nille-o-arnesdatter-molnes"><span class="pairlabel">Gemensamt anpar</span><div class="twins"><span class="photo monogram" data-person-id="jp-paulsen-tronstad" aria-hidden="true">JT</span><span class="photo monogram" data-person-id="nille-o-arnesdatter-molnes" aria-hidden="true">NA</span></div>
+      <strong>Jørgen och Nille</strong><span class="subtitle">Valderhaugstrand</span><span class="distance">Mormor 3 led · Barbara 4 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Brylling · 4 + 4 led · 0–234&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Hans?</summary>
+       <p>Född 1885-02-01. Son till Regines bror Knut Rasmus. Hans Gustav bodde på Giske 1920. Doris och Maud delar 41,3 och 34,9 cM med Line. Det talar emot Hans Gustav om Lines släktled stämmer.</p>
+       <p>Grenarna möts hos Jørgen Paulsen Tronstad och Nille Oline Arnesdatter. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/hans-gustav-knutsen-giske.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/KUSINER-GISKE-ARKIV.md">Källor för grenen</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/NORSKA-GRENAR.md">Andra DNA-träffar</a></p>
+      </details>
+     </article>
+<article id="karl-herman-knutsen-giske" data-age="35" data-years="1886-12-13" aria-labelledby="n15">
+      <div class="top"><h2 id="n15">Karl Herman Giske <span>· 35 år</span></h2><p>Mormor skulle vara syssling till Barbaras mamma Janet.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len3"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo img-context-10" data-person-id="karl-herman-knutsen-giske" aria-hidden="true"></span><div class="label"><strong>Karl Herman Giske</strong><small>Möjlig far · 1886</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-context-10" data-person-id="knut-rasmus-valderhaug" aria-hidden="true"></span><div class="label"><strong>Knut Rasmus</strong><small>Regines bror · 1853</small></div></div></div>
+         <div class="line lower len4"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-regine" data-person-id="regine-oline-valderhaug" aria-hidden="true"></span><div class="label"><strong>Regine Valderhaug</strong><small>Född 1856</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="jp-paulsen-tronstad nille-o-arnesdatter-molnes"><span class="pairlabel">Gemensamt anpar</span><div class="twins"><span class="photo monogram" data-person-id="jp-paulsen-tronstad" aria-hidden="true">JT</span><span class="photo monogram" data-person-id="nille-o-arnesdatter-molnes" aria-hidden="true">NA</span></div>
+      <strong>Jørgen och Nille</strong><span class="subtitle">Valderhaugstrand</span><span class="distance">Mormor 3 led · Barbara 4 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Brylling · 4 + 4 led · 0–234&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Karl?</summary>
+       <p>Född 1886-12-13. Son till Regines bror Knut Rasmus. Karl Herman bodde på Giske 1920. Doris och Maud delar 117,2 och 47,8 cM med Kjell Arne. Det talar emot Karl Herman om Kjell Arnes släktled stämmer.</p>
+       <p>Grenarna möts hos Jørgen Paulsen Tronstad och Nille Oline Arnesdatter. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/karl-herman-knutsen-giske.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/KUSINER-GISKE-ARKIV.md">Källor för grenen</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/NORSKA-GRENAR.md">Andra DNA-träffar</a></p>
+      </details>
+     </article>
+<article id="peter-lauritz-uggedal" data-age="46" data-years="1875-05-31" aria-labelledby="n16">
+      <div class="top"><h2 id="n16">Peter Lauritz Uggedal <span>· 46 år</span></h2><p>Maj-Britt och Barbara skulle vara sysslingar med två leds förskjutning.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len3"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo monogram" data-person-id="peter-lauritz-uggedal" aria-hidden="true">PU</span><div class="label"><strong>Peter Lauritz Uggedal</strong><small>Möjlig far · 1875</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo monogram" data-person-id="knud-olavus-iver-molnes" aria-hidden="true">KI</span><div class="label"><strong>Knud Olavus Iver</strong><small>Nilles bror · 1826</small></div></div></div>
+         <div class="line lower len5"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-regine" data-person-id="regine-oline-valderhaug" aria-hidden="true"></span><div class="label"><strong>Regine Valderhaug</strong><small>Född 1856</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo monogram" data-person-id="nille-o-arnesdatter-molnes" aria-hidden="true">NA</span><div class="label"><strong>Nille Oline Arnesdatter</strong><small>Döpt 1815</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="arne-eriksen-valderhaug-molnes massi-tomasine-knutsdatter"><span class="pairlabel">Gemensamt anpar</span><div class="twins"><span class="photo monogram" data-person-id="arne-eriksen-valderhaug-molnes" aria-hidden="true">AM</span><span class="photo monogram" data-person-id="massi-tomasine-knutsdatter" aria-hidden="true">MK</span></div>
+      <strong>Arne och Massi</strong><span class="subtitle">Molnes</span><span class="distance">Mormor 3 led · Barbara 5 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Brylling, ett led förskjutet · 4 + 5 led · 0–192&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Peter?</summary>
+       <p>Född 1875-05-31. Kusin till Regine. Hans far Knud och Regines mor Nille var syskon. Peter var fiskare. Han och Lovise finns i folkräkningen 1920 med sina fyra söner. Peter dog 1929. </p>
+       <p>Grenarna möts hos Arne Eriksen Molnes och Massi Tomasine Knudsdatter. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/peter-lauritz-uggedal.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/KNUT-UGGEDAL.md">Källor för grenen</a></p>
+      </details>
+     </article>
+<article id="karl-bretanus-uggedal" data-age="55" data-years="1866-04-21" aria-labelledby="n17">
+      <div class="top"><h2 id="n17">Karl Bretanus Uggedal <span>· 55 år</span></h2><p>Maj-Britt och Barbara skulle vara sysslingar med två leds förskjutning.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len3"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo monogram" data-person-id="karl-bretanus-uggedal" aria-hidden="true">KU</span><div class="label"><strong>Karl Bretanus Uggedal</strong><small>Möjlig far · 1866</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo monogram" data-person-id="knud-olavus-iver-molnes" aria-hidden="true">KI</span><div class="label"><strong>Knud Olavus Iver</strong><small>Nilles bror · 1826</small></div></div></div>
+         <div class="line lower len5"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-regine" data-person-id="regine-oline-valderhaug" aria-hidden="true"></span><div class="label"><strong>Regine Valderhaug</strong><small>Född 1856</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo monogram" data-person-id="nille-o-arnesdatter-molnes" aria-hidden="true">NA</span><div class="label"><strong>Nille Oline Arnesdatter</strong><small>Döpt 1815</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="arne-eriksen-valderhaug-molnes massi-tomasine-knutsdatter"><span class="pairlabel">Gemensamt anpar</span><div class="twins"><span class="photo monogram" data-person-id="arne-eriksen-valderhaug-molnes" aria-hidden="true">AM</span><span class="photo monogram" data-person-id="massi-tomasine-knutsdatter" aria-hidden="true">MK</span></div>
+      <strong>Arne och Massi</strong><span class="subtitle">Molnes</span><span class="distance">Mormor 3 led · Barbara 5 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Brylling, ett led förskjutet · 4 + 5 led · 0–192&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Karl?</summary>
+       <p>Född 1866-04-21. Kusin till Regine. Hans far Knud och Regines mor Nille var syskon. Karl finns med hustru och son i folkräkningen 1920. Han dog 1936. </p>
+       <p>Grenarna möts hos Arne Eriksen Molnes och Massi Tomasine Knudsdatter. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/karl-bretanus-uggedal.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/KNUT-UGGEDAL.md">Källor för grenen</a></p>
+      </details>
+     </article>
+<article id="carl-johan-eliasen-molnes" data-age="65" data-years="1856-06-30" aria-labelledby="n18">
+      <div class="top"><h2 id="n18">Karl Johan Eliassen Molnes <span>· 65 år</span></h2><p>Maj-Britt och Barbara skulle vara sysslingar med två leds förskjutning.</p></div>
+      <figure>
+       <div class="tree">
+        <div class="branches">
+         <div class="line upper len3"><div class="person start"><span class="photo img-maj-ung" data-person-id="maj-britt-monica-karlsson" aria-hidden="true"></span><div class="label"><strong>Maj-Britt Karlsson</strong><small>Mormor · 1922</small></div></div><span aria-hidden="true" class="edge dashed"></span><div class="person father"><span class="photo monogram" data-person-id="carl-johan-eliasen-molnes" aria-hidden="true">KM</span><div class="label"><strong>Karl Johan Eliassen Molnes</strong><small>Möjlig far · 1856</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo monogram" data-person-id="elias-rasmus-arnesen-molnes" aria-hidden="true">ER</span><div class="label"><strong>Elias Rasmus</strong><small>Nilles bror · ca 1817</small></div></div></div>
+         <div class="line lower len5"><div class="person start"><span class="photo monogram blue" data-person-id="barbara-jensen" aria-hidden="true">BJ</span><div class="label"><strong>Barbara Jensen</strong><small>DNA-match</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-jenny" data-person-id="jenny-r-baardsen" aria-hidden="true"></span><div class="label"><strong>Janet Baardsen</strong><small>Jenny Regine · 1921</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-bernhard" data-person-id="bernhard-rickard-emil-baardsen" aria-hidden="true"></span><div class="label"><strong>Rickard Baardsen</strong><small>Janets far i trädet</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo img-regine" data-person-id="regine-oline-valderhaug" aria-hidden="true"></span><div class="label"><strong>Regine Valderhaug</strong><small>Född 1856</small></div></div><span aria-hidden="true" class="edge"></span><div class="person"><span class="photo monogram" data-person-id="nille-o-arnesdatter-molnes" aria-hidden="true">NA</span><div class="label"><strong>Nille Oline Arnesdatter</strong><small>Döpt 1815</small></div></div></div>
+        </div>
+        <svg viewBox="0 0 70 200" preserveAspectRatio="none" class="join" aria-hidden="true"><path d="M0 50H18Q32 50 32 60V140Q32 150 18 150H0M32 100H70"/></svg>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="mobilejoin" aria-hidden="true"><path d="M25 0V10Q25 20 29 20H71Q75 20 75 10V0M50 20V40"/></svg>
+        <div class="pair" data-person-ids="arne-eriksen-valderhaug-molnes massi-tomasine-knutsdatter"><span class="pairlabel">Gemensamt anpar</span><div class="twins"><span class="photo monogram" data-person-id="arne-eriksen-valderhaug-molnes" aria-hidden="true">AM</span><span class="photo monogram" data-person-id="massi-tomasine-knutsdatter" aria-hidden="true">MK</span></div>
+      <strong>Arne och Massi</strong><span class="subtitle">Molnes</span><span class="distance">Mormor 3 led · Barbara 5 led</span></div>
+       </div>
+       <figcaption>
+        <div class="kind"><strong>Döttrarna och Barbara</strong><small>Brylling, ett led förskjutet · 4 + 5 led · 0–192&nbsp;cM</small></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Doris · 135 cM</b><small>7 segment · längsta 43 cM</small></div></div>
+        <div class="value"><svg viewBox="0 0 24 24" aria-label="Inom intervallet" role="img"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg><div><b>Maud · 175 cM</b><small>9 segment · längsta 45 cM</small></div></div>
+       </figcaption>
+      </figure>
+      <details class="evidence"><summary>Vad vet vi om Karl?</summary>
+       <p>Född 1856-06-30. Kusin till Regine. Hans far Elias och Regines mor Nille var syskon. Karl Johan var 65 år i mars och fyllde 66 i juni. Födelsedatumet stämmer med dödsregistret 1938. Identifieringen är mycket sannolik. </p>
+       <p>Grenarna möts hos Arne Eriksen Molnes och Massi Tomasine Knudsdatter. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/carl-johan-eliasen-molnes.md">Personakt</a> · <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/ELIAS-MOLNES.md">Källor för grenen</a></p>
+      </details>
+     </article>
+<details id="kallor" class="notes"><summary>Urval och källor</summary>
+ <p><a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/maj-britt-monica-karlsson.md">Maj-Britt föddes den 2 december 1922</a>. Astrid Karlsson var hennes mor. Vi söker fadern omkring mars 1922, då Astrid var 22 år. Den streckade linjen visar den osäkra länken. Inget möte med Astrid är belagt för någon av männen.</p>
+ <p>Vi utgår från Barbaras kända släktled. De andra grenarna bygger på <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/BAARDSEN-ATTLINGAR.md">familjen Baardsen</a> och <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/KUSINER-ARKIV.md">de dokumenterade sidogrenarna</a>. Vi tar med män med kända födelsedatum och stöd för att de levde i mars 1922. Två åldrar betyder att personen fyllde år under månaden.</p>
+ <p><a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/barbara-jensen.md">Ancestrys mätningar</a> gäller Doris och Maud var för sig. Vi har inget mätvärde mellan Maj-Britt och Barbara. Antalet led under varje bild räknas först från en dotter och sedan från Barbara. Båda värdena måste rymmas i samma intervall i <a href="https://thegeneticgenealogist.com/wp-content/uploads/2020/03/Shared-cM-Project-Version-4.pdf#page=52">Shared cM Project v4, s. 52–53</a>.</p>
+ <p>Bockarna gäller bara matchningen med Barbara. De statistiska intervallen förutsätter en gemensam släktväg. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/NORSKA-GRENAR.md">Andra DNA-träffar</a> talar emot vissa namn. Läs mer under varje bild.</p>
+ <p>Porträtten kommer från familjens album och släktträd. För Knut Rasmus, Karl Herman och Hans Gustav visas utsnitt från sidorna 10–11 i familjens Baardsen-utredning. För Berntine visas hennes namnteckning. Initialer betyder att vi saknar ett identifierat porträtt. Familjen identifierar paret på Johannes Sponlands bild från 1912 som Bernt och Regine. <a href="https://github.com/rogeralsing/slaktkronikan/blob/main/personer/berent-olaus-baardsen.md">Identifieringen av Bernt är osäkrare.</a></p>
+</details>
+<footer><a href="#matris">Till början</a><a href="../../#dna">Till DNA-spåren</a></footer>
+</main>
+<script>
+document.getElementById('print').addEventListener('click',()=>window.print());
+document.getElementById('jump').addEventListener('change',e=>{
+ const id=e.target.value;
+ if(!id)return;
+ location.hash=id;
+ document.getElementById(id).scrollIntoView({block:'start'});
+ e.target.selectedIndex=0;
+});
+document.querySelector('a[href="#kallor"]').addEventListener('click',()=>document.getElementById('kallor').open=true);
+</script>
+</body>
+</html>

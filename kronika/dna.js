@@ -150,6 +150,7 @@ function dnaPage() {
       ${typeof norskaPage==='function' ? `<a class="dna-branches-link" href="#attlingar/dna">Norska DNA-träffar ${svg('right')}</a>` : ''}
       <p>Rutan för fadern är tom i födelseboken. Ett sekel senare leder en DNA-träff oss till en flicka som döptes i Ålesund året före Maj-Britts födelse.</p>
       ${typeof dnaGrenarPage==='function' ? `<a class="dna-branches-link" href="#dna/grenar">Jämför kandidaternas släktträd ${svg('right')}</a>` : ''}
+      <a class="dna-branches-link" href="output/norska-dna/mormor-barbara.html">Mormor och Barbara ${svg('right')}</a>
     </div>
 
     <section class="dna-start">

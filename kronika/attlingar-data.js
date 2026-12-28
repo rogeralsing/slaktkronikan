@@ -796,3 +796,22 @@ const attlingarAnroller = {
   'sjur-nilsen-gjelsten': 'Far',
   'synnove-jonsdatter-sorsylte': 'Mor',
 };
+
+// Personkort i Johansson-trädet och profilbilder i familjens sparade diagram.
+// För diagrammen anges bildens bredd, porträttets mittpunkt och diameter i pixlar.
+const treePhotos = {
+  pederRodseth:'pederRodseth.jpg', magdalena:'magdalena.jpg', anitaKarlsson:'anitaKarlsson.jpg',
+  doris:'doris.jpg', maud:'maud.jpg', johnBertil:'johnBertil.jpg', katherine:'katherine.jpg',
+  ragnhild:'ragnhild.jpg', anita:'anita.jpg', oddPeder:'oddPeder.jpg', bjarne:'bjarne.jpg',
+  arneMagnus:'arneMagnus.jpg', myre:'myre.jpg', paulsen:'paulsen.jpg', petter:'petter.jpg',
+  nelly:['context-09',1134,273,371,45], kristin:['context-09',1134,46,484,45],
+  karlHerman:['context-10',1134,311,331,53], knutRasmus:['context-10',1134,572,266,53],
+  hansGustav:['context-11',1134,262,265,44], jorgine:['context-12',1134,529,363,49],
+  carlMartin:['ancestry-per-ana-volsdal',1986,691,633,68],
+  richard:['ancestry-per-ana-volsdal',1986,691,778,68],
+  winnie:['ancestry-per-ana-volsdal',1986,513,951,68],
+  robert:['ancestry-per-ana-volsdal',1986,513,1096,68],
+  gail:['ancestry-per-ana-volsdal',1986,870,951,68],
+  naomi:['ancestry-per-ana-volsdal',1986,870,1096,68],
+  sigurdBerg:['ancestry-per-ana-volsdal',1986,1446,633,68]
+};

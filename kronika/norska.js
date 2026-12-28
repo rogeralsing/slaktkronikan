@@ -103,6 +103,7 @@ function setupNorska(leaf) {
     const visaGren = vy && chronicleMembers.has(vy);
     const extra = {'rf-ancestry-maud':'Akt för Mauds träff','kk-ancestry':'Akt för K. K.','andrea-haahjem':'Akt för andrea_haahjem'};
     const knappar = [
+      rad.id === 'barbara-jensen' && `<a href="output/norska-dna/mormor-barbara.html">Mormor och Barbara ${svg('right')}</a>`,
       visaGren && attlingarDna[vy] && `<button data-tree-dna="${treeText(vy)}">DNA och segment ${svg('right')}</button>`,
       visaGren && `<a href="${treeLink(vy)}">Visa i trädet ${svg('right')}</a>`,
       person?.source?.startsWith('personer/') && lank(person.source,rad.extraId==='rf-ancestry-maud'?'Akt för Doris träff':'Personakt'),

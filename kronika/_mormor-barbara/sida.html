@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Mormor och Barbara · Släktkrönikan</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#193831;--muted:#526963;--green:#096456;--pine:#173f39;--pale:#e2f0e9;--line:#c6d9d1;--bg:#f4f8f6;--serif:Georgia,'Times New Roman',serif}
+body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+::selection{background:#b4e1d1;color:#0f362d}
+:focus-visible{outline:3px solid #3476cf;outline-offset:3px}
+a{color:var(--green);text-underline-offset:3px}
+button,select{font:inherit;color:inherit;min-height:36px;border-radius:6px;padding:6px 11px;cursor:pointer;background:white;border:1px solid #a6bfb7}
+select{max-width:100%;font-size:14px}
+svg{fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+h1,h2,p,figure{margin:0}
+h1,h2{font:normal 30px/1.15 var(--serif);text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(34px,3.8vw,48px)}
+.wrap{width:min(1216px,92%);margin:auto}
+header{background:var(--pine);color:white}
+header .wrap,.heading,footer{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap}
+header .wrap{padding:10px 0}
+.brand{font:24px/1.2 var(--serif);display:flex;gap:10px;align-items:center}
+.brand svg{height:28px;width:28px;stroke-width:1.4;color:#b9e2d4}
+header a,header button{font-size:14px;color:#fff;text-decoration:none}
+header a:hover{text-decoration:underline}
+header button{border-color:#72918b;background:transparent}
+header button:hover{background:#28554c}
+header button svg{width:17px;height:17px;vertical-align:-3px}
+header nav{display:flex;align-items:center;gap:23px}
+.heading{padding:26px 0 23px;border-bottom:1px solid #c8d9d3;align-items:center}
+.heading p{margin-top:7px;max-width:75ch;color:#37594f}
+.jump{max-width:100%;display:flex;align-items:center;flex-wrap:wrap;gap:8px 11px}
+.jump label{font-size:14px;font-weight:600}
+article{scroll-margin:20px;margin-top:27px}
+article+article{margin-top:34px}
+.top{display:flex;flex-direction:column;gap:5px;margin-bottom:16px}
+h2{font-size:clamp(23px,2.4vw,30px)}
+h2 span{color:var(--muted);font:500 17px system-ui,sans-serif;white-space:nowrap;letter-spacing:0}
+.top p{font-size:16px}
+figure{background:white;border-radius:14px;border:1px solid var(--line);overflow:hidden}
+.tree{display:grid;grid-template-columns:minmax(0,1fr) 6% 23%;padding-left:2.1%}
+.branches{display:grid;grid-template-rows:1fr 1fr}
+.line{display:flex;align-items:center;padding:18px 0;min-height:146px;min-width:0}
+.line.upper{border-bottom:1px solid #e6eeea}
+.person{flex:1 1 0;display:flex;align-items:center;gap:12px;min-width:0;padding:0 4px;justify-content:center;text-align:left}
+.person.start{justify-content:flex-start}
+.person strong,.pair strong{font:600 18px/1.18 var(--serif);display:block;text-wrap:balance}
+.person.start strong{font-size:20px}
+.person small,figcaption small,.pair .subtitle{display:block;color:var(--muted);font-size:13px;line-height:1.4;margin-top:4px}
+.person.father small{color:#874217;font-weight:650}
+.photo{width:clamp(52px,5vw,68px);height:clamp(52px,5vw,68px);background-size:cover;background-position:50% 34%;background-repeat:no-repeat;display:block;flex-shrink:0;border-radius:50%}
+.monogram{background-color:#e6eeed;color:#335f56;font:26px var(--serif);display:grid;place-items:center}
+.monogram.blue{background-color:#e8eef5;color:#365a87}
+.edge{width:4.7%;border-top:1.5px solid #799a90;margin-inline:1.25%;flex-shrink:0}
+.edge.dashed{border-top:2px dashed #aa6e42}
+.line:not(.len2) .person:last-child,.line.len4 .person,.line.len5 .person{flex-direction:column;text-align:center;gap:5px;justify-content:center}
+.line:not(.len2) .person:last-child .photo,.line.len4 .photo,.line.len5 .photo{width:46px;height:46px;font-size:20px}
+.line.len3 .person:last-child .img-berntine{width:min(98%,165px);height:40px;border-radius:0;background-size:contain;background-position:center}
+.len2 .person{flex:0 1 41%}
+.len2 .edge{flex:1;margin-inline:3%}
+.len4 .edge,.len5 .edge{width:3.5%;margin-inline:.5%}
+.len4 .person strong,.len5 .person strong{font-size:16px}
+.len4 .person small,.len5 .person small{font-size:12px}
+.join,.mobilejoin{width:100%;height:100%;align-self:stretch;color:#63877d;overflow:visible}
+.join path,.mobilejoin path{vector-effect:non-scaling-stroke;stroke-width:1.5}
+.mobilejoin{display:none}
+.pair{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;background:#e4efe9;padding:20px 10px}
+.pairlabel{font-weight:600;font-size:14px;color:#316156}
+.duo{display:block;width:clamp(88px,8.5vw,110px);aspect-ratio:1006/1563;background-size:cover;border-radius:4px;margin:4px 0 3px}
+.pair strong{font-size:22px;font-weight:normal}
+.pair .subtitle{margin:0}
+.distance{margin-top:6px;font-size:14px;line-height:1.4}
+.twins{display:flex;align-items:center;justify-content:center;margin:14px 0}
+.twins .monogram{background:#c9e0d6;color:#285d50;font-size:22px}
+.twins .photo+.photo{margin-left:-7px;background:#d6e5ec;color:#34506a;outline:3px solid #e4efe9}
+figcaption{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:12px 24px;align-items:center;padding:16px 3%;border-top:1px solid var(--line)}
+.kind strong{font:21px/1.18 var(--serif)}
+.value{display:flex;align-items:center;gap:10px}
+.value b{font-size:16px;font-weight:650}
+.value svg{height:24px;width:24px;flex-shrink:0;color:#096450}
+figcaption small{margin-top:2px}
+details{font-size:14px;color:#425b53}
+summary{cursor:pointer;min-height:36px;padding:9px 0 5px;width:fit-content;color:var(--green);font-weight:550}
+summary:hover{text-decoration:underline;text-underline-offset:4px}
+details p{max-width:80ch;margin:5px 0 6px}
+.notes{margin-top:28px;border-top:1px solid var(--line);padding-top:15px}
+.notes p{max-width:90ch}
+footer{padding:20px 0 35px;font-size:14px}
+@media(min-width:1000px){.line.len3 .person:last-child{flex-grow:1.04}.line.len3 .person.father strong{max-width:155px}.line.len3 .person.start .label{max-width:134px}.len3 .person:nth-child(3){flex-grow:1.04}}
+@media(max-width:1110px){
+ .person{gap:7px}.line .person strong{font-size:16px}.line .person small{font-size:12px}.person .monogram{font-size:21px}
+ .len5 .person strong{font-size:15px}.pair strong{font-size:20px}
+ .top p{font-size:15px}.heading{gap:12px}.line.len3 .person{flex-direction:column;text-align:center}
+}
+@media(min-width:760px) and (max-width:930px){
+ .tree{grid-template-columns:minmax(0,1fr) 4% 24%;padding-left:1%}
+ .line .person{flex-direction:column;text-align:center;padding:0 2px;justify-content:center}
+ .line .edge{width:3%;margin-inline:.3%}.len4 .person strong,.len5 .person strong{font-size:14px;hyphens:manual;text-wrap:pretty}
+ .len5 .person small,.len4 .person small{font-size:12px}.line.len5 .person{padding-inline:0}.line.len5 .person strong{letter-spacing:-.02em}.line.len5 .edge{margin-inline:0;width:2.1%}
+ figcaption{gap:12px;padding:14px}.value{gap:6px}.value b{font-size:14px}
+ .value svg{width:20px;height:20px}.kind strong{font-size:18px}figcaption small{font-size:12px}
+ .pair{padding:15px 7px}.pair .distance{font-size:13px}.twins .photo{width:44px;height:44px;font-size:17px}
+}
+@media(max-width:759px){
+ header .wrap{gap:9px}.brand{font-size:22px}.brand svg{width:24px;height:24px}
+ header nav{gap:15px}header nav a:first-child{display:none}header button{padding:6px 9px}
+ .heading{padding:18px 0 16px}.jump label{font-size:13px}.jump{gap:5px 10px}
+ article{margin-top:20px}article+article{margin-top:23px}.top{margin-bottom:13px}
+ h2 span{font-size:15px}
+ .tree{display:flex;flex-direction:column;padding:0}
+ .branches{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;padding-top:12px}
+ .line{flex-direction:column;align-items:center;padding:0 3px;min-height:0}
+ .line.upper{border-bottom:0}
+ .line .person,.line.len2 .person,.line.len3 .person,.line.len4 .person,.line.len5 .person{flex:0 0 auto;flex-direction:column;gap:4px;justify-content:center;text-align:center;width:100%;min-height:100px;padding:6px 2px}
+ .line .person small{margin-top:1px;font-size:12px}.line .person strong{font-size:16px}
+ .line .person .photo{width:50px;height:50px}
+ .line.len3 .person:last-child .img-berntine{width:95%;height:42px}
+ .line .edge{border-top:0;border-left:1.5px solid #799a90;width:0;min-height:21px;margin:3px 0;flex:1 0 21px}
+ .line .edge.dashed{border-left:2px dashed #aa6e42}
+ .join{display:none}.mobilejoin{display:block;height:37px}
+ .pair{display:grid;grid-template-columns:auto auto;gap:2px 14px;text-align:left;padding:14px 10px;align-items:center}
+ .pairlabel{font-size:12px}.duo,.twins{grid-column:1;grid-row:1/5;margin:0}.duo{width:clamp(62px,17vw,80px)}
+ .twins .photo{height:43px;width:43px;font-size:16px}
+ .pair strong{font-size:18px}.pair .distance{margin:0;font-size:12px}.pair .subtitle{font-size:12px}
+ figcaption{grid-template-columns:1fr 1fr;gap:12px;padding:14px}.kind{grid-column:1/3}.kind strong{font-size:19px}
+ .value{align-items:flex-start;gap:4px}.value b{font-size:14px}.value svg{margin-top:2px;width:17px;height:17px}
+ .value small,.kind small{font-size:12px}
+}
+@media(max-width:450px){
+ header nav a{display:none}.value small{font-size:12px}.value b{font-size:13px}.kind small{font-size:12px}
+ .heading p{font-size:14px}.pair strong{font-size:17px}figcaption{gap:10px 5px;padding:12px}
+}
+@media(max-width:370px){.line .person strong{font-size:15px}.pair{gap:3px 8px}.value b{font-size:12px}.value svg{width:15px;height:15px}}
+@media print{
+ @page{size:A4 landscape;margin:12mm}
+ header,.heading,.jump,details,footer{display:none!important}
+ .wrap{width:100%}article,article+article{break-inside:avoid;margin:0}article+article{break-before:page}
+ .top{padding:14px 0}.tree{min-height:330px}.value b{font-size:15px}figcaption small{font-size:12px}
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+@bilder@
+</style>
+</head>
+<body id="matris">
+<header><div class="wrap">
+<div class="brand"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="5" cy="5" r="3"/><circle cx="23" cy="5" r="3"/><circle cx="14" cy="23" r="3"/><path d="M5 8v3q0 3 3 3h12q3 0 3-3V8M14 14v6"/></svg>Släktkrönikan</div>
+<nav aria-label="Sidans länkar"><a href="@start@">@starttext@</a><a href="#kallor">Källor</a>
+<button id="print" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h1"/></svg> Skriv ut</button></nav>
+</div></header>
+<main class="wrap">
+<div class="heading">
+ <div><h1>Mormor och Barbara</h1>
+ <p>De här @antal@ männen var 15–65 år i mars 1922. Deras släktvägar passar både Doris 135&nbsp;cM och Mauds 175&nbsp;cM med Barbara. Maj-Britts far är fortfarande okänd.</p>
+ </div>
+ <div class="jump"><label for="jump">Gå till</label><select id="jump"><option value="">Välj en person</option>@val@</select></div>
+</div>
+@kort@
+<details id="kallor" class="notes"><summary>Urval och källor</summary>
+ <p><a href="../../personer/maj-britt-monica-karlsson.md">Maj-Britt föddes den 2 december 1922</a>. Astrid Karlsson var hennes mor. Vi söker fadern omkring mars 1922, då Astrid var 22 år. Den streckade linjen visar den osäkra länken. Inget möte med Astrid är belagt för någon av männen.</p>
+ <p>Vi utgår från Barbaras kända släktled. De andra grenarna bygger på <a href="../../BAARDSEN-ATTLINGAR.md">familjen Baardsen</a> och <a href="../../KUSINER-ARKIV.md">de dokumenterade sidogrenarna</a>. Vi tar med män med kända födelsedatum och stöd för att de levde i mars 1922. Två åldrar betyder att personen fyllde år under månaden.</p>
+ <p><a href="../../personer/barbara-jensen.md">Ancestrys mätningar</a> gäller Doris och Maud var för sig. Vi har inget mätvärde mellan Maj-Britt och Barbara. Antalet led under varje bild räknas först från en dotter och sedan från Barbara. Båda värdena måste rymmas i samma intervall i <a href="https://thegeneticgenealogist.com/wp-content/uploads/2020/03/Shared-cM-Project-Version-4.pdf#page=52">Shared cM Project v4, s. 52–53</a>.</p>
+ <p>Bockarna gäller bara matchningen med Barbara. De statistiska intervallen förutsätter en gemensam släktväg. <a href="../../NORSKA-GRENAR.md">Andra DNA-träffar</a> talar emot vissa namn. Läs mer under varje bild.</p>
+ <p>Porträtten kommer från familjens album och släktträd. För Knut Rasmus, Karl Herman och Hans Gustav visas utsnitt från sidorna 10–11 i familjens Baardsen-utredning. För Berntine visas hennes namnteckning. Initialer betyder att vi saknar ett identifierat porträtt. Familjen identifierar paret på Johannes Sponlands bild från 1912 som Bernt och Regine. <a href="../../personer/berent-olaus-baardsen.md">Identifieringen av Bernt är osäkrare.</a></p>
+</details>
+<footer><a href="#matris">Till början</a><a href="@slut@">@sluttext@</a></footer>
+</main>
+<script>
+document.getElementById('print').addEventListener('click',()=>window.print());
+document.getElementById('jump').addEventListener('change',e=>{
+ const id=e.target.value;
+ if(!id)return;
+ location.hash=id;
+ document.getElementById(id).scrollIntoView({block:'start'});
+ e.target.selectedIndex=0;
+});
+document.querySelector('a[href="#kallor"]').addEventListener('click',()=>document.getElementById('kallor').open=true);
+</script>
+</body>
+</html>

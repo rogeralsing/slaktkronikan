@@ -9,7 +9,7 @@ function dnaGrenarPage() {
     <h1 class="main-title">Vem passar in på båda sidor?</h1>
     <div class="vine">${ornament('dna-grenar')}</div>
     </div>
-    <div class="legend"><span>Visa möjlig släktväg</span><span>Ingen känd väg</span></div>
+    <div class="legend"><span>Visa möjlig släktväg</span><span>Ingen känd väg</span><a href="output/norska-dna/mormor-barbara.html">Mormor och Barbara</a></div>
     <div class="sheet">
     <table class="mb-compare" aria-label="Kandidater och släktgrenar">
     <colgroup><col class="mb-people"><col><col><col></colgroup>

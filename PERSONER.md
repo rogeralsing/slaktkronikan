@@ -845,7 +845,7 @@ Dessa 22 akter beskriver vad som står i Johanssons träd. Siffran i kolumnen **
 | [Gerhard Laurits Martinus Larsen Kvalsvik](personer/gerhard-laurits-martinus-kvalsvik.md) | döpt 1836 – levde 1865 | Son i Gjertruds första äktenskap. |
 | [Kanutta Maria Petrine Monsdatter Kvalsvik](personer/kanutta-maria-petrine-kvalsvik.md) | döpt 1850 – levde 1865 | Dotter i Gjertruds tredje äktenskap. |
 | [Hanna Martha Nilsdatter Kvalsvik](personer/hanna-martha-kvalsvik.md) | döpt 1854 – sannolikt i hushållet 1900 | Dotter till Nils och Gjertrud. |
-| [Kornelius Martinus Nilsen Kvalsvik](personer/kornelius-martinus-kvalsvik.md) | 1858 – levde 1900 | Son till Nils och Gjertrud. |
+| [Kornelius Martinus Nilsen Kvalsvik](personer/kornelius-martinus-kvalsvik.md) | 1858-11-23 – 1928-07-15 | Son till Nils och Gjertrud. |
 
 ## Elias på Molnes · tre grenar i träd 46
 

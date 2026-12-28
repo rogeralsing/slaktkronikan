@@ -291,3 +291,12 @@ add(
     'ELIAS-MOLNES.md',
     'Karl Johan var 65 år i mars och fyllde 66 i juni. Födelsedatumet stämmer med dödsregistret 1938. Identifieringen är mycket sannolik.',
 )
+add(
+    'kornelius-martinus-kvalsvik',
+    'Kornelius Martinus Nilsen Kvalsvik',
+    'nils-lorents-arnesen-molnes',
+    molnes,
+    'Kusin till Regine. Hans far Nils och Regines mor Nille var syskon.',
+    'GJERTRUD-KVALSVIK.md',
+    'Kornelius var lots och jordbrukare på Kvalsvik øvre 1920. Han dog i juli 1928. Vi vet inte var han var i mars 1922.',
+)

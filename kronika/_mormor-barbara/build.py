@@ -71,6 +71,7 @@ people = {
     'petter-jorgensson-kvalsvik': ('Peter Andreas Rasmus', 'Regines bror · 1848'),
     'knut-rasmus-valderhaug': ('Knut Rasmus', 'Regines bror · 1853'),
     'knud-olavus-iver-molnes': ('Knud Olavus Iver', 'Nilles bror · 1826'),
+    'nils-lorents-arnesen-molnes': ('Nils Lorents Arnesen', 'Nilles bror · döpt 1823'),
     'elias-rasmus-arnesen-molnes': ('Elias Rasmus', 'Nilles bror · ca 1817'),
 }
 

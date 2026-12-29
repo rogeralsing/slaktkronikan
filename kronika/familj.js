@@ -62,6 +62,10 @@ function mast(view) {
       `<a href="#${path}" ${currentPage===path?'aria-current="page"':''}>${label}</a>`).join('');
 }
 function cover() {
+  const film = (file,title,duration) => `<a href="output/norska-dna/${file}.html">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="currentColor"/><path d="M11 8.5 20 14l-9 5.5Z" fill="currentColor"/></svg>
+    <span>${title}</span><small>${duration}</small>
+  </a>`;
   const plate = (link,art,title,line) => `<a class="plate" href="#${link}">
     ${art ? `<img alt="" fetchpriority="high" src="${water(art)}">` : dnaVignette(link)}
     <h2>${title}</h2><p>${line}</p><span class="enter">${svg('right')}</span>
@@ -72,6 +76,10 @@ function cover() {
       <div class="kicker ruled">Sverige <i></i> Norge</div>
       <h1>Mormors släkt</h1>
       ${ornament('cover')}
+    </div>
+    <div class="cover-films" role="navigation" aria-label="Filmer">
+      ${film('dna-traden','Vem var Maj-Britts far?','6:09')}
+      ${film('anekdoter','Roliga anekdoter','3:37')}
     </div>
     <div class="plates">
       ${plate('slakttrad','slakttrad','Släktträd','Följ Maj-Britts anor bakåt i tiden.')}
